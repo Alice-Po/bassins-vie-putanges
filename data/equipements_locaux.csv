@@ -1,0 +1,9 @@
+action,type,nom,commune_insee,lon,lat,source,date_maj,commentaire
+supprimer,B210,Épicerie du Lac,61339,-0.24583,48.76382,information de l'utilisateur,2026-12-06,"fermée ; codée B210 dans la BPE 2025, donc déjà hors calcul : ligne gardée pour la liste des corrections"
+ajouter,B105,U Utile (DISTRICOLLET),61339,-0.24324,48.76349,information de l'utilisateur ; position BPE,2026-12-06,"codé B210 dans la BPE 2025, donc absent du calcul : reclassé supermarché"
+ajouter,B201,U Utile (DISTRICOLLET),61339,-0.24324,48.76349,information de l'utilisateur ; position BPE,2026-12-06,"même commerce : fonction supérette (besoin épicerie)"
+supprimer,B210,Cinq de Trèfle,61063,-0.36828,48.69886,information de l'utilisateur,2026-12-06,"fermé ; codé B210 dans la BPE 2025, donc déjà hors calcul : ligne gardée pour la liste des corrections"
+ajouter,MARCHE,Marché de Putanges,61339,-0.24528,48.76403,information de l'utilisateur ; position BAN (place de l'Hôtel de Ville),2026-12-06,"position à confirmer (lieu exact du marché)"
+ajouter,MARCHE,Marché de Falaise,14258,-0.19963,48.89587,information de l'utilisateur ; position BAN (rue du Marché Couvert),2026-12-06,"position à confirmer (lieu exact du marché)"
+ajouter,MARCHE,Marché de Briouze,61063,-0.36697,48.69819,information de l'utilisateur ; position BAN (place du Général Leclerc),2026-12-06,"position à confirmer (lieu exact du marché)"
+ajouter,MARCHE,Marché d'Athis,61007,-0.49914,48.81112,information de l'utilisateur ; position BAN (place Saint-Vigor),2026-12-06,"position à confirmer (lieu exact du marché)"

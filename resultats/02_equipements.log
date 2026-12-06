@@ -1,0 +1,85 @@
+BPE, départements 14, 61 : 13104 équipements retenus
+  sans coordonnées, écartés : 287
+  à moins de 30 km de la commune : 2408
+
+Code  Type                    14+61  rayon  commune
+B207  Boulangerie               845    154        2
+B202  Épicerie                  333     60        0
+B201  Supérette                  71     13        0
+B105  Supermarché               243     38        0
+B104  Hypermarché                51      5        0
+B204  Boucherie                 360     78        0
+A504  Restaurant               2831    383        3
+B316  Station-service           186     40        0
+A206  Bureau de poste           105     22        1
+A207  Relais poste               84     31        0
+A208  Agence postale            125     32        0
+A203  Banque                    345     64        1
+A128  France services            65     19        1
+A501  Coiffure                 1402    266        4
+A301  Garage                   1398    316        4
+D265  Médecin généraliste       869    150        3
+D281  Infirmier                1293    290        4
+D307  Pharmacie                 286     61        1
+D279  Kinésithérapeute          995    122        1
+D277  Dentiste                  415     61        1
+D502  Accueil jeune enfant      113     24        0
+C107  École maternelle           49     11        0
+C108  École primaire            452    117        2
+C109  École élémentaire          65     19        0
+C201  Collège                   123     32        1
+  noms de communes (geo.api.gouv.fr) : 907
+
+Couche locale : 8 ligne(s)
+  ligne 2 (supprimer B210 Épicerie du Lac) : type hors calcul, correction notée sans effet
+  ligne 3 (ajouter B105 U Utile (DISTRICOLLET)) : ajouté
+  ligne 4 (ajouter B201 U Utile (DISTRICOLLET)) : ajouté
+  ligne 5 (supprimer B210 Cinq de Trèfle) : type hors calcul, correction notée sans effet
+  ligne 6 (ajouter MARCHE Marché de Putanges) : ajouté
+  ligne 7 (ajouter MARCHE Marché de Falaise) : ajouté
+  ligne 8 (ajouter MARCHE Marché de Briouze) : ajouté
+  ligne 9 (ajouter MARCHE Marché d'Athis) : ajouté
+
+Écrit : /home/user/bassins_vie_cd/resultats/equipements.csv (2414 équipements)
+
+Équipements de Putanges-le-Lac, par commune déléguée (32) :
+
+  Ménil-Jean
+    A501 Coiffure             BRIERE VALERIE                             LA PETITE BRUYERE
+
+  Putanges-Pont-Écrepin
+    A128 France services      FRANCE SERVICES LA POSTE DE PUTANGES-LE-LA 2 RUE DU DOCTEUR PROD HOMME
+    A203 Banque               CAISSE REG CREDIT AGRIC MUT NORMANDIE (CRE PL NOTRE DAME
+    A206 Bureau de poste      PUTANGES PONT ECREPIN BP                   2 RUE DU DOCTEUR PRODHOMME
+    A301 Garage               LEDUC BEATRICE                             13 RUE DU BUISSON PUTANGES PON
+    A301 Garage               GARAGE LEBON CONSTANTIN                    34 AV DU 18 JUIN
+    A301 Garage               DELAUNAY SONIA (SOSO WASH)                 4 RTE D ARGENTAN
+    A301 Garage               GARAGE DU LAC                              RTE D ARGENTAN
+    A501 Coiffure             PLOURDEAU CELINE (NOUVEL ECLAT)            2 GR GRANDE RUE
+    A501 Coiffure             DUVAL ISABELLE (ID CREATIONS)              6 RUE ARISTIDE BRIAND
+    A501 Coiffure             PLOURDEAU CELINE (A LA GARCONNE)           2 RTE DE FALAISE
+    A504 Restaurant           MABEL RESTAURATION (AU BORD DE L'ORNE)     9 GR GRANDE RUE
+    A504 Restaurant           AU TACOS NORMAND                           9 GR GRANDE RUE
+    A504 Restaurant           LE LION VERD CABARET PUTANGES RESTAURANT   2 PL DE L HOTEL DE VILLE
+    B105 Supermarché          U Utile (DISTRICOLLET)                       [local]
+    B201 Supérette            U Utile (DISTRICOLLET)                       [local]
+    B207 Boulangerie          LEFEBVRE FLORIAN                           PL NOTRE DAME
+    B207 Boulangerie          QUINETTE KOFFI (FLORIAN QUINETTE BOULANGER 15 PL DE L HOTEL DE VILLE PUTA
+    C108 École primaire       ECOLE PRIMAIRE PUBLIQUE (PUTANGES PONT ECR RUE GIOVANNONI
+    C108 École primaire       ECOLE PRIMAIRE PRIVEE SAINTE THERESE (PUTA 40 RUE DE LA ROCHE
+    C201 Collège              COLLEGE GASTON LEFAVRAIS                   RUE PIERRE RAGUIDEAU
+    D265 Médecin généraliste  CATHERINE CASTEL, MÉDECIN (CABINET DU DR C RUE DE LA ROCHE  [MAL GÉOLOCALISÉ]
+    D265 Médecin généraliste  CATHERINE DELANOE-DAREAU, MÉDECIN (CABINET 9 RUE DE LA FORGE
+    D265 Médecin généraliste  ELODIE MORICE, MÉDECIN (CABINET DU DR ELOD 9 RUE DE LA FORGE
+    D277 Dentiste             CHARLY GAIGNON, CHIRURGIEN-DENTISTE (CABIN 9 RUE DE LA FORGE
+    D279 Kinésithérapeute     CAROLE CHASTAGNOL LE GOFF, MASSEUR-KINÉSIT 9 RUE DE LA FORGE
+    D281 Infirmier            LAURE PRINSAUD, INFIRMIER (SCP D'INFIRMIER 9 RUE DE LA FORGE
+    D281 Infirmier            ANNE-SOPHIE TINOIS, INFIRMIER (SCP D'INFIR 9 RUE DE LA FORGE
+    D281 Infirmier            ISABELLE DEBONS, INFIRMIER (SCP D'INFIRMIE 9 RUE DE LA FORGE
+    D281 Infirmier            NELLY HAPPIETTE, INFIRMIER (SCP D'INFIRMIE 9 RUE DE LA FORGE
+    D307 Pharmacie            PHARMACIE PLAINFOSSE                       PL NOTRE DAME
+    MARCHE Marché               Marché de Putanges                           [local]
+
+À corriger : 1 équipement(s) de la commune mal géolocalisé(s)
+  D265 Médecin généraliste  CATHERINE CASTEL, MÉDECIN (CABINET DU DR CATHERINE CASTEL) | RUE DE LA ROCHE | qualité M, géoloc 12, erreur >= 500 | -0.24365, 48.76499
+  (dans le rayon, toutes communes : 217)

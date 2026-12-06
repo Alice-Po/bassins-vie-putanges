@@ -1,0 +1,14 @@
+# Environnement Python
+__pycache__/
+.venv/
+
+# Données téléchargées (volumineuses, à retélécharger : voir README, section Données)
+data/bpe.csv
+data/adresses-61.csv.gz
+data/adresses-14.csv.gz
+
+# Réseau routier OSRM (extrait OSM + fichiers préparés, à refaire : voir README)
+osrm/
+
+# Matrices de temps et de distances (régénérées par 03_osrm_matrice.py)
+resultats/*.npy

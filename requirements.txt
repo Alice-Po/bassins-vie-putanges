@@ -1,0 +1,9 @@
+pandas
+numpy
+scipy
+pyproj
+requests
+folium
+matplotlib
+osmnx
+openpyxl

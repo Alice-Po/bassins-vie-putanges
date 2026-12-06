@@ -1,0 +1,38 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bassins de vie de Putanges-le-Lac</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700&family=Red+Hat+Text:wght@400;600&display=swap">
+<style>
+/* VOICE: rapport de travail sobre, pour élus. IDEA: dossier de conseil municipal.
+   PICTURE: le graphique de synthèse puis la carte. COLOUR and TYPE: blanc, encre sombre, palette des destinations ; Red Hat.
+   LAYOUT: une colonne, sections titrées par leur constat. */
+:root{color-scheme:light;--bg:#fff;--ink:#191919;--mute:#5c5c5c;--line:#e3e3e3}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px);max-width:1240px;margin:auto}
+h1,h2{font-family:"Red Hat Display",sans-serif;line-height:1.1;text-wrap:balance;margin:0 0 .4em}
+h1{font-size:clamp(28px,4vw,44px)} h2{font-size:24px;margin-top:1.6em}
+.sub{color:var(--mute);max-width:70ch}
+img{width:100%;max-width:1000px;height:auto;display:block;border:1px solid var(--line);border-radius:6px}
+ul.ph{padding-left:1.1em;max-width:75ch} ul.ph li{margin:.45em 0}
+.carte{width:100%;height:min(80vh,760px);border:1px solid var(--line);border-radius:6px}
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:6px}
+table{border-collapse:separate;border-spacing:2px;font-size:13px;min-width:1100px}
+th{text-align:left;font-weight:600;padding:6px 8px;background:#f4f4f4;vertical-align:bottom}
+td{padding:6px 8px;border-radius:3px}
+tbody th{position:sticky;left:0;background:#f4f4f4}
+.leg{display:flex;flex-wrap:wrap;gap:6px 16px;margin:10px 0;font-size:14px}
+.leg i{display:inline-block;width:12px;height:12px;border-radius:6px;margin-right:6px;vertical-align:-1px}
+.note{font-size:13px;color:var(--mute);max-width:80ch}
+</style></head><body><main class="band">
+<h1>Plus on s'éloigne du bourg, plus l'équipement le plus proche est hors de Putanges-le-Lac</h1>
+<p class="sub">Équipement le plus proche par la route, adresse par adresse, pour 19 besoins du quotidien, résumé par commune déléguée. Brouillon de travail.</p>
+<img src="synthese.png" alt="Part moyenne des adresses selon le lieu de l'équipement le plus proche, par commune déléguée">
+<h2>Une phrase par commune déléguée</h2><ul class="ph">{{PHRASES}}</ul>
+<h2>La carte : survolez un point, cochez un besoin</h2>
+<p class="note">Petits points : adresses, colorées selon la commune de l'équipement le plus proche. Gros points cerclés : équipements. <a href="carte.html">Ouvrir la carte en plein écran</a>.</p>
+<iframe class="carte" src="carte.html" title="Carte des bassins de vie par besoin"></iframe>
+<h2>Destination majoritaire, par besoin et par commune déléguée</h2>
+<div class="leg">{{LEGENDE}}</div>
+<div class="scroll"><table><thead><tr><th>Besoin</th>{{TETE}}</tr></thead><tbody>{{LIGNES}}</tbody></table></div>
+<p class="note">Sources : Insee, Base permanente des équipements 2025 (fichier-détail) ; Base Adresse Nationale ; temps de trajet en voiture calculés avec OSRM sur le réseau OpenStreetMap du 5 décembre 2026. Même règle que l'Insee pour ses bassins de vie, appliquée aux communes déléguées. Ce calcul décrit où sont les équipements, pas où vont les gens.</p>
+</main></body></html>

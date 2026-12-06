@@ -1,0 +1,6 @@
+action,type,nom,commune_insee,lon,lat,source,date_maj,commentaire
+ajouter,B202,Épi-service (EXEMPLE FICTIF),61339,-0.230386,48.736928,mairie déléguée,2026-12-05,commerce multiservices : fonction épicerie
+ajouter,B203,Épi-service (EXEMPLE FICTIF),61339,-0.230386,48.736928,mairie déléguée,2026-12-05,"même commerce : dépôt de pain (type local, absent de la BPE 2025)"
+ajouter,A504,Épi-service (EXEMPLE FICTIF),61339,-0.230386,48.736928,mairie déléguée,2026-12-05,même commerce : restauration
+supprimer,B207,Boulangerie fermée (EXEMPLE),61339,-0.2437,48.7636,conseil municipal,2026-12-05,fermée en 2026 ; coordonnées approximatives suffisent (< 2 km)
+deplacer,D307,Pharmacie (EXEMPLE),61339,-0.244,48.763,OpenStreetMap,2026-12-05,BPE la place au centre de la commune ; position relevée sur OSM
