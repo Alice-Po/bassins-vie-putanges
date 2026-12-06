@@ -1,25 +1,23 @@
-depcom,nom,lon,lat,note
-61339,Putanges-Pont-Écrepin,-0.24528,48.76403,le bourg (place de l'Hôtel de Ville) : le centre de la commune nouvelle tombe en pleine campagne
-61063,Briouze,,,
-61153,Écouché-les-Vallées,,,
-61007,Athis-Val de Rouvre,-0.49914,48.81112,bourg d'Athis (place Saint-Vigor) plutôt que le centre de la commune nouvelle
-14258,Falaise,,,
-61006,Argentan,,,
-14516,Potigny,,,
-61169,Flers,,,
-61168,La Ferté Macé,,,
-61391,Saint-Georges-des-Groseillers,,,
-61483,Bagnoles de l'Orne Normandie,,,
-61163,La Ferrière-aux-Étangs,,,
-61474,Gouffern en Auge,,,
-61464,Sées,,,
-14100,Bretteville-sur-Laize,,,
-14174,Condé-en-Normandie,,,
-61096,Rives d'Andaine,,,
-14341,Ifs,,,
-14408,Saint-Martin-de-May,,,
-14092,Bourguébus,,,
-14675,Soliers,,,
-61145,Domfront en Poiraie,,,
-14181,Cormelles-le-Royal,,,
-14277,Fontenay-le-Marmion,,,
+pole,depcom,commune,lon,lat,note
+Putanges-Pont-Écrepin,61339,Putanges-le-Lac,-0.24528,48.76403,"le bourg de Putanges (place de l'Hôtel de Ville) : le centre de la commune nouvelle tombe en pleine campagne ; équipements et population de toute la commune nouvelle"
+Briouze,61063,Briouze,,,liste de départ
+Écouché-les-Vallées,61153,Écouché-les-Vallées,,,critère gamme intermédiaire et population
+Athis-Val de Rouvre,61007,Athis-Val de Rouvre,-0.49914,48.81112,bourg d'Athis (place Saint-Vigor) plutôt que le centre de la commune nouvelle
+Falaise,14258,Falaise,,,liste de départ
+Argentan,61006,Argentan,,,liste de départ
+Flers,61169,Flers,,,liste de départ
+La Ferté-Macé,61168,La Ferté Macé,,,critère gamme intermédiaire et population
+Saint-Georges-des-Groseillers,61391,Saint-Georges-des-Groseillers,,,critère gamme intermédiaire et population
+Bagnoles de l'Orne Normandie,61483,Bagnoles de l'Orne Normandie,,,critère gamme intermédiaire et population
+La Ferrière-aux-Étangs,61163,La Ferrière-aux-Étangs,,,critère gamme intermédiaire
+Sées,61464,Sées,,,critère gamme intermédiaire et population
+Bretteville-sur-Laize,14100,Bretteville-sur-Laize,,,critère gamme intermédiaire
+Condé-en-Normandie,14174,Condé-en-Normandie,,,critère gamme intermédiaire et population
+Saint-Martin-de-May,14408,Saint-Martin-de-May,,,critère gamme intermédiaire et population
+Domfront en Poiraie,61145,Domfront en Poiraie,,,critère gamme intermédiaire et population
+Caen et sa banlieue,14118,Caen,,,"pôle regroupé (décision du 6/12) : point visé au centre de Caen, à 50 min ; équipements et population additionnés"
+Caen et sa banlieue,14341,Ifs,,,
+Caen et sa banlieue,14181,Cormelles-le-Royal,,,
+Caen et sa banlieue,14675,Soliers,,,
+Caen et sa banlieue,14092,Bourguébus,,,
+Caen et sa banlieue,14277,Fontenay-le-Marmion,,,

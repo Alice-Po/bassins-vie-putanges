@@ -34,6 +34,7 @@ le plus proche par la route), appliquée ici aux communes déléguées.
 9. [Pièges connus](#pièges-connus)
 10. [Limites à écrire noir sur blanc dans le livrable](#limites-à-écrire-noir-sur-blanc-dans-le-livrable)
 11. [Premiers résultats (5 décembre 2026)](#premiers-résultats-5-décembre-2026)
+12. [Étape 7 : l'effet de masse des villes (modèle de Huff)](#étape-7--leffet-de-masse-des-villes-modèle-de-huff)
 
 ---
 
@@ -453,3 +454,64 @@ Avec le U Utile (6/12, 19 besoins) : La Forêt-Auvray 10 au bourg, 9 hors commun
 U Utile compté à tort aussi en supermarché (6/12, 20 besoins) : le bourg couvrait
 17 besoins sur place, La Forêt-Auvray 11 au bourg et 9 hors commune ; corrigé le
 même jour (supérette seulement).
+
+---
+
+## Étape 7 : l'effet de masse des villes (modèle de Huff)
+
+**État (6/12) : calculé, section prête, pas encore sur le site public** (branche
+`emprise-huff`) : deux vérifications ne passent qu'en partie, voir plus bas.
+
+Le calcul des étapes 1 à 6 retient l'équipement le plus proche. L'étape 7 partage
+la fréquentation de chaque adresse entre des pôles selon leur taille A et le temps
+de trajet t : P(i,j) = (A_j^α / t_ij^β) / Σ_k (A_k^α / t_ik^β), avec α = 1 et β = 2
+(conventions, `config_emprise.py`). Temps plancher : 2 minutes.
+
+```bash
+python 07_emprise.py candidats   # liste des pôles candidats -> resultats/poles_candidats.csv
+python 07_emprise.py             # modèle, avec les pôles de data/poles.csv
+python 06_page.py                # insère la section dans la page
+```
+
+- **Pôles** (`data/poles.csv`, validés le 6/12) : liste de départ (bourg, Briouze,
+  Flers, Argentan, Falaise) et communes à moins de 45 min de l'adresse médiane
+  ayant au moins 18 types de la gamme intermédiaire Insee
+  (`data/nomenclature_bpe/BPE_gammes_equipements_2025.xlsx`, un regroupement Insee
+  compte pour un type). Les communes retenues sur la seule population sont
+  écartées ; Caen et sa banlieue (Ifs, Cormelles-le-Royal, Soliers, Bourguébus,
+  Fontenay-le-Marmion) forment un seul pôle, visé au centre de Caen. 17 pôles.
+- **Point visé** : centre de la commune (geo.api.gouv.fr), sauf le bourg (place de
+  l'Hôtel de Ville : le centre de Putanges-le-Lac tombe en pleine campagne) et
+  Athis (place Saint-Vigor). Colonnes `lon`, `lat` de `data/poles.csv`.
+- **Taille** : nombre d'équipements BPE de la commune par domaine (commerces B,
+  santé D, sports-loisirs-culture F, services aux particuliers A ; écoles exclues),
+  ou population municipale. Comptes BPE bruts : la couche locale n'y est pas
+  appliquée (écart d'un équipement pour le bourg et pour Briouze). Pour le bourg,
+  équipements et population sont ceux de toute la commune nouvelle.
+- **Sorties** (`resultats/`) : `emprise_adresses.csv`, `emprise_cd.csv`,
+  `emprise_sensibilite.csv` (β de 1,5 à 3, plus 5 et 10 en contrôle),
+  `facteur_rattrapage.csv`, `poles.csv`, `carte_emprise.html`,
+  `emprise_section.html` ; graphiques `page/emprise_*.png`.
+- **Calibration** : déposer `data/enquete_frequentation.csv` (colonnes
+  `commune_deleguee, pole, part_declaree`, modèle dans
+  `data/enquete_frequentation_EXEMPLE.csv`) ; β est cherché de 0,5 à 5 par pas de
+  0,1 (`resultats/emprise_calibration.csv`). Testé sur des données fictives tirées
+  de β = 2,6 avec 2 points de bruit : β retrouvé = 2,6.
+
+Vérifications (6/12) :
+
+- [x] Les probabilités somment à 1 par adresse (contrôlé dans le script).
+- [~] **β grand → pôle le plus proche** : part des adresses dont le premier pôle est
+  le plus proche, selon β : 8 à 21 % (1,5), 16 à 65 % (2), 35 à 87 % (2,5),
+  **60 à 95 % (3)**, 92 à 99 % (5), 99 à 100 % (10). La convergence est réelle mais
+  lente : à β = 3, elle n'est pas « presque partout » pour les commerces (60 %),
+  parce que Caen et sa banlieue (938 commerces) reste fort à 50 minutes.
+- [~] **Temps La Forêt-Auvray** (adresse médiane, 55 route de Briouze) : bourg
+  15,5 min (14,2 km), Flers 28,4 min (24,8 km). Plausibles ; à comparer à un
+  calculateur d'itinéraire.
+- [~] **Bourg et santé** : 97 % des adresses de Putanges-Pont-Écrepin ont le bourg
+  pour premier pôle de santé ; 22 adresses (écarts et impasses à 5 à 8 min du
+  centre) ont Caen. Raison : 25 équipements de santé au bourg contre 2 065 pour
+  Caen et sa banlieue ; à β = 2, le bourg ne l'emporte que si son temps est
+  inférieur à 0,11 fois celui de Caen, soit environ 5 min pour 48 min.
+

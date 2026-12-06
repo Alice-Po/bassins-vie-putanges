@@ -87,7 +87,9 @@ def main():
     page = (RACINE / "modeles" / "page.html").read_text(encoding="utf-8")
     for k, v in {"{{PHRASES}}": li, "{{LEGENDE}}": leg, "{{TETE}}": tete,
                  "{{LIGNES}}": lignes,
-                 "{{FAM_TETE}}": fam_tete, "{{FAM_LIGNES}}": fam_lignes}.items():
+                 "{{FAM_TETE}}": fam_tete, "{{FAM_LIGNES}}": fam_lignes,
+                 "{{EMPRISE}}": (RESULTATS / "emprise_section.html").read_text(encoding="utf-8")
+                 if (RESULTATS / "emprise_section.html").exists() else ""}.items():
         page = page.replace(k, v)
     (PAGE / "index.html").write_text(page, encoding="utf-8")
     print(f"Écrit : {PAGE / 'index.html'}")
