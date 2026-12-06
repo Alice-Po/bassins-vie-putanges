@@ -34,6 +34,7 @@ le plus proche par la route), appliquée ici aux communes déléguées.
 9. [Pièges connus](#pièges-connus)
 10. [Limites à écrire noir sur blanc dans le livrable](#limites-à-écrire-noir-sur-blanc-dans-le-livrable)
 11. [Premiers résultats (5 décembre 2026)](#premiers-résultats-5-décembre-2026)
+12. [Étape 7 : l'effet de masse des villes (modèle de Huff)](#étape-7--leffet-de-masse-des-villes-modèle-de-huff)
 
 ---
 
@@ -453,3 +454,69 @@ Avec le U Utile (6/12, 19 besoins) : La Forêt-Auvray 10 au bourg, 9 hors commun
 U Utile compté à tort aussi en supermarché (6/12, 20 besoins) : le bourg couvrait
 17 besoins sur place, La Forêt-Auvray 11 au bourg et 9 hors commune ; corrigé le
 même jour (supérette seulement).
+
+---
+
+## Étape 7 : l'effet de masse des villes (modèle de Huff)
+
+**État (6/12) : calculé, section prête, pas encore sur le site public** (branche
+`emprise-huff`, aperçu privé sur claude.ai).
+
+Le calcul des étapes 1 à 6 retient l'équipement le plus proche. L'étape 7 partage
+la fréquentation de chaque adresse entre des pôles selon leur taille A et le temps
+de trajet t : P(i,j) = (A_j^α / t_ij^β) / Σ_k (A_k^α / t_ik^β), avec α = 1 et β = 2
+(conventions, `config_emprise.py`). Temps plancher : 2 minutes.
+
+```bash
+python 07_emprise.py candidats   # liste des pôles candidats -> resultats/poles_candidats.csv
+python 07_emprise.py             # modèle, avec les pôles de data/poles.csv
+python 06_page.py                # insère la section dans la page
+```
+
+- **Pôles retenus : Flers, Argentan, Falaise** (`data/poles.csv`, décision du 6/12).
+  Une première version à 17 pôles (critère : moins de 45 min et au moins 18 types
+  de la gamme intermédiaire Insee, plus la liste de départ) faisait apparaître un
+  duel entre Caen et sa banlieue (2 000 équipements de santé, 938 commerces) et le
+  bourg, qui ne correspond pas à la réalité locale : le bourg et Caen sont
+  écartés. La question devient : entre les trois villes moyennes, laquelle attire
+  chaque adresse ? Les parts se lisent entre ces trois villes seulement. La liste
+  des candidats reste produite par `07_emprise.py candidats` ; la version à 17
+  pôles est dans l'historique git.
+- **Sans le bourg dans la liste**, le script ne calcule ni indice d'emprise ni
+  facteur de rattrapage (`facteur_rattrapage.csv` n'est pas écrit) ; il les
+  calcule de nouveau si le bourg est remis en première ligne de `data/poles.csv`.
+- **Point visé** : centre de la commune (geo.api.gouv.fr), surchargeable par les
+  colonnes `lon`, `lat`.
+- **Taille** : nombre d'équipements BPE de la commune par domaine (commerces B,
+  santé D, sports-loisirs-culture F, services aux particuliers A ; écoles exclues),
+  ou population municipale. Flers 173 commerces, Argentan 128, Falaise 105.
+- **Sorties** (`resultats/`) : `emprise_adresses.csv`, `emprise_cd.csv`,
+  `emprise_sensibilite.csv` (β de 1,5 à 3, plus 5 et 10 en contrôle), `poles.csv`,
+  `carte_emprise.html`, `emprise_section.html` ; graphiques `page/emprise_*.png`.
+- **Calibration** : déposer `data/enquete_frequentation.csv` (colonnes
+  `commune_deleguee, pole, part_declaree`, modèle dans
+  `data/enquete_frequentation_EXEMPLE.csv`) ; β est cherché de 0,5 à 5 par pas de
+  0,1 (`resultats/emprise_calibration.csv`). Testé sur des données fictives tirées
+  de β = 2,6 avec 2 points de bruit : β retrouvé = 2,6.
+
+Résultat (commerces, β = 2) : Flers est le premier pôle de Chênedouit, La
+Forêt-Auvray, Saint-Aubert-sur-Orne et Sainte-Croix-sur-Orne (de justesse :
+37 % contre 35 % à Falaise) ; Falaise celui du bourg, des Rotours et de
+Rabodanges ; Argentan celui de Ménil-Jean et de La Fresnaye-au-Sauvage. Sur 20
+variantes (5 mesures de taille × 4 valeurs de β), le premier pôle ne change jamais
+pour Ménil-Jean, La Fresnaye-au-Sauvage et Rabodanges ; il hésite entre deux villes
+ailleurs, entre trois à Saint-Aubert-sur-Orne.
+
+Vérifications (6/12, version à trois pôles) :
+
+- [x] Les probabilités somment à 1 par adresse (contrôlé dans le script).
+- [x] **β grand → pôle le plus proche** : part des adresses dont le premier pôle est
+  le plus proche, selon β : 50 à 98 % (1,5), 64 à 98 % (2), 73 à 99 % (3),
+  82 à 99 % (5), 96 à 100 % (10). La population comme taille converge le plus
+  lentement (Falaise a deux fois moins d'habitants que Flers ou Argentan).
+- [~] **Temps La Forêt-Auvray** (adresse médiane, 55 route de Briouze) : Flers
+  28,4 min (24,8 km), bourg 15,5 min (14,2 km). Plausibles ; à comparer à un
+  calculateur d'itinéraire.
+- [–] **Bourg et santé** : sans objet, le bourg n'est plus un pôle du modèle. (Dans
+  la version à 17 pôles : 97 % des adresses du bourg l'avaient pour premier pôle
+  de santé, 22 écarts à 5-8 min du centre allaient à Caen.)
