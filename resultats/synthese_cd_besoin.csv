@@ -1,7 +1,7 @@
 commune_deleguee,besoin,adresses,destination_majoritaire,part_majoritaire,categorie_majoritaire,part_sur_place,part_bourg,part_autre_commune_déléguée,part_hors_commune,minutes_mediane,km_mediane
 Chênedouit,Boulangerie,143,Briouze,0.566,hors commune,0.0,0.434,0.0,0.566,8.9,8.3
 Chênedouit,"Épicerie, supérette",143,Sainte-Honorine-la-Guillaume,1.0,hors commune,0.0,0.0,0.0,1.0,4.6,4.5
-Chênedouit,Supermarché,143,Briouze,0.587,hors commune,0.0,0.413,0.0,0.587,9.2,8.5
+Chênedouit,Supermarché,143,Briouze,1.0,hors commune,0.0,0.0,0.0,1.0,10.2,8.6
 Chênedouit,Boucherie,143,Athis-Val de Rouvre,0.874,hors commune,0.0,0.0,0.0,1.0,7.7,7.3
 Chênedouit,Poste,143,Sainte-Honorine-la-Guillaume,0.979,hors commune,0.0,0.021,0.0,0.979,5.3,4.7
 Chênedouit,Banque,143,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,10.3,9.8
@@ -21,7 +21,7 @@ Chênedouit,Collège,143,Briouze,0.552,hors commune,0.0,0.448,0.0,0.552,9.0,8.4
 Chênedouit,Marché,143,Briouze,0.552,hors commune,0.0,0.448,0.0,0.552,9.1,8.6
 La Forêt-Auvray,Boulangerie,204,Putanges-Pont-Écrepin,0.647,bourg,0.0,0.647,0.0,0.353,15.6,12.8
 La Forêt-Auvray,"Épicerie, supérette",204,Sainte-Honorine-la-Guillaume,0.902,hors commune,0.0,0.0,0.0,1.0,7.2,4.7
-La Forêt-Auvray,Supermarché,204,Putanges-Pont-Écrepin,0.912,bourg,0.0,0.912,0.0,0.088,16.2,14.5
+La Forêt-Auvray,Supermarché,204,Briouze,0.892,hors commune,0.0,0.0,0.0,1.0,17.5,14.4
 La Forêt-Auvray,Boucherie,204,Athis-Val de Rouvre,0.98,hors commune,0.0,0.0,0.0,1.0,9.8,6.6
 La Forêt-Auvray,Poste,204,Sainte-Honorine-la-Guillaume,0.868,hors commune,0.0,0.0,0.0,1.0,7.9,4.9
 La Forêt-Auvray,Banque,204,Putanges-Pont-Écrepin,0.907,bourg,0.0,0.907,0.0,0.093,16.0,14.4
@@ -41,7 +41,7 @@ La Forêt-Auvray,Collège,204,Putanges-Pont-Écrepin,0.912,bourg,0.0,0.912,0.0,0
 La Forêt-Auvray,Marché,204,Putanges-Pont-Écrepin,0.912,bourg,0.0,0.912,0.0,0.088,15.8,14.3
 La Fresnaye-au-Sauvage,Boulangerie,158,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,6.3,5.1
 La Fresnaye-au-Sauvage,"Épicerie, supérette",158,Putanges-Pont-Écrepin,0.696,bourg,0.0,0.696,0.0,0.304,6.4,5.3
-La Fresnaye-au-Sauvage,Supermarché,158,Putanges-Pont-Écrepin,0.994,bourg,0.0,0.994,0.0,0.006,6.7,5.3
+La Fresnaye-au-Sauvage,Supermarché,158,Briouze,0.994,hors commune,0.0,0.0,0.0,1.0,11.2,10.5
 La Fresnaye-au-Sauvage,Boucherie,158,Briouze,1.0,hors commune,0.0,0.0,0.0,1.0,11.2,10.7
 La Fresnaye-au-Sauvage,Poste,158,Putanges-Pont-Écrepin,0.987,bourg,0.0,0.987,0.0,0.013,5.6,4.6
 La Fresnaye-au-Sauvage,Banque,158,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,6.6,5.3
@@ -61,7 +61,7 @@ La Fresnaye-au-Sauvage,Collège,158,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0
 La Fresnaye-au-Sauvage,Marché,158,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,6.3,5.1
 Les Rotours,Boulangerie,105,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,5.8,4.5
 Les Rotours,"Épicerie, supérette",105,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,6.0,4.5
-Les Rotours,Supermarché,105,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,6.0,4.5
+Les Rotours,Supermarché,105,Falaise,0.59,hors commune,0.0,0.0,0.0,1.0,17.7,14.4
 Les Rotours,Boucherie,105,Saint-Pierre-du-Bû,0.762,hors commune,0.0,0.0,0.0,1.0,12.3,11.3
 Les Rotours,Poste,105,Putanges-Pont-Écrepin,0.733,bourg,0.0,0.733,0.0,0.267,6.5,4.5
 Les Rotours,Banque,105,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,5.8,4.5
@@ -81,7 +81,7 @@ Les Rotours,Collège,105,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,7.0,5.
 Les Rotours,Marché,105,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,5.8,4.6
 Ménil-Jean,Boulangerie,89,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,7.6,6.1
 Ménil-Jean,"Épicerie, supérette",89,Putanges-Pont-Écrepin,0.966,bourg,0.0,0.966,0.0,0.034,8.0,6.3
-Ménil-Jean,Supermarché,89,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,8.0,6.3
+Ménil-Jean,Supermarché,89,Briouze,0.764,hors commune,0.0,0.0,0.0,1.0,13.4,12.0
 Ménil-Jean,Boucherie,89,Briouze,0.989,hors commune,0.0,0.0,0.0,1.0,13.7,12.7
 Ménil-Jean,Poste,89,Putanges-Pont-Écrepin,0.966,bourg,0.0,0.966,0.0,0.034,6.9,5.5
 Ménil-Jean,Banque,89,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,7.9,6.2
@@ -101,7 +101,7 @@ Ménil-Jean,Collège,89,Putanges-Pont-Écrepin,0.944,bourg,0.0,0.944,0.0,0.056,6
 Ménil-Jean,Marché,89,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,7.7,6.1
 Putanges-Pont-Écrepin,Boulangerie,676,Putanges-Pont-Écrepin,1.0,sur place,1.0,0.0,0.0,0.0,1.4,0.7
 Putanges-Pont-Écrepin,"Épicerie, supérette",676,Putanges-Pont-Écrepin,1.0,sur place,1.0,0.0,0.0,0.0,1.7,0.8
-Putanges-Pont-Écrepin,Supermarché,676,Putanges-Pont-Écrepin,1.0,sur place,1.0,0.0,0.0,0.0,1.7,0.8
+Putanges-Pont-Écrepin,Supermarché,676,Briouze,0.962,hors commune,0.0,0.0,0.0,1.0,14.4,14.1
 Putanges-Pont-Écrepin,Boucherie,676,Saint-Pierre-du-Bû,0.673,hors commune,0.0,0.0,0.0,1.0,12.9,12.7
 Putanges-Pont-Écrepin,Poste,676,Putanges-Pont-Écrepin,0.997,sur place,0.997,0.0,0.0,0.003,2.2,1.2
 Putanges-Pont-Écrepin,Banque,676,Putanges-Pont-Écrepin,1.0,sur place,1.0,0.0,0.0,0.0,1.5,0.8
@@ -121,7 +121,7 @@ Putanges-Pont-Écrepin,Collège,676,Putanges-Pont-Écrepin,1.0,sur place,1.0,0.0
 Putanges-Pont-Écrepin,Marché,676,Putanges-Pont-Écrepin,1.0,sur place,1.0,0.0,0.0,0.0,1.5,0.8
 Rabodanges,Boulangerie,153,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,9.7,7.0
 Rabodanges,"Épicerie, supérette",153,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,9.9,7.1
-Rabodanges,Supermarché,153,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,9.9,7.1
+Rabodanges,Supermarché,153,Falaise,0.745,hors commune,0.0,0.0,0.0,1.0,18.4,14.3
 Rabodanges,Boucherie,153,Saint-Pierre-du-Bû,0.987,hors commune,0.0,0.0,0.0,1.0,12.7,11.1
 Rabodanges,Poste,153,Bazoches-au-Houlme,1.0,hors commune,0.0,0.0,0.0,1.0,7.0,4.8
 Rabodanges,Banque,153,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,9.7,7.0
@@ -141,7 +141,7 @@ Rabodanges,Collège,153,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,10.9,7.
 Rabodanges,Marché,153,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,9.7,7.1
 Saint-Aubert-sur-Orne,Boulangerie,111,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,12.8,10.9
 Saint-Aubert-sur-Orne,"Épicerie, supérette",111,Sainte-Honorine-la-Guillaume,0.955,hors commune,0.0,0.045,0.0,0.955,8.5,6.4
-Saint-Aubert-sur-Orne,Supermarché,111,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,13.2,11.1
+Saint-Aubert-sur-Orne,Supermarché,111,Briouze,0.982,hors commune,0.0,0.0,0.0,1.0,16.3,12.6
 Saint-Aubert-sur-Orne,Boucherie,111,Athis-Val de Rouvre,0.982,hors commune,0.0,0.0,0.0,1.0,11.8,9.2
 Saint-Aubert-sur-Orne,Poste,111,Sainte-Honorine-la-Guillaume,0.928,hors commune,0.0,0.054,0.0,0.946,9.2,6.6
 Saint-Aubert-sur-Orne,Banque,111,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,13.0,11.1
@@ -161,7 +161,7 @@ Saint-Aubert-sur-Orne,Collège,111,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,
 Saint-Aubert-sur-Orne,Marché,111,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,12.8,11.0
 Sainte-Croix-sur-Orne,Boulangerie,59,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,8.0,5.9
 Sainte-Croix-sur-Orne,"Épicerie, supérette",59,Putanges-Pont-Écrepin,0.881,bourg,0.0,0.881,0.0,0.119,8.3,6.0
-Sainte-Croix-sur-Orne,Supermarché,59,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,8.4,6.1
+Sainte-Croix-sur-Orne,Supermarché,59,Briouze,1.0,hors commune,0.0,0.0,0.0,1.0,14.8,11.5
 Sainte-Croix-sur-Orne,Boucherie,59,Athis-Val de Rouvre,1.0,hors commune,0.0,0.0,0.0,1.0,12.6,11.1
 Sainte-Croix-sur-Orne,Poste,59,Putanges-Pont-Écrepin,0.881,bourg,0.0,0.881,0.0,0.119,7.3,5.5
 Sainte-Croix-sur-Orne,Banque,59,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,8.3,6.0

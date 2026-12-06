@@ -11,9 +11,11 @@ C'est la règle que l'Insee applique pour délimiter ses bassins de vie (l'équi
 le plus proche par la route), appliquée ici aux communes déléguées.
 **Ce calcul décrit où sont les équipements, pas où vont les gens.**
 
-- État : chaîne complète relancée le 6 décembre 2026 avec une couche locale de 4 lignes.
+- État : chaîne complète relancée le 6 décembre 2026 avec une couche locale de 7 lignes.
 - Résultats : dossier `resultats/`. Page de consultation privée sur claude.ai,
-  « Bassins de vie de Putanges-le-Lac ».
+  « Où se trouvent les équipements les plus proches des habitants de
+  Putanges-le-Lac ? » (titre volontairement neutre : document de travail pour
+  réfléchir, pas pour convaincre).
 - Points à faire avant toute diffusion : section [Contrôles](#contrôles-à-faire-avant-de-montrer-quoi-que-ce-soit).
 - Texte à reprendre dans le livrable : section [Limites](#limites-à-écrire-noir-sur-blanc-dans-le-livrable).
 
@@ -293,8 +295,8 @@ Le résultat sera lu par des élus qui ont intérêt à le contester. État au
     (6/12)** : le U Utile, route d'Argentan, est dans la BPE sous la raison
     sociale DISTRICOLLET, mais codé B210 « autres commerces alimentaires », un
     code qu'aucun besoin ne retient. Il est donc absent du calcul : à reclasser
-    dans la couche locale (classement à décider : supermarché B105, supérette
-    B201, ou les deux). L'Épicerie du Lac, aussi codée B210, a fermé : notée
+    dans la couche locale : **reclassé supérette (B201), ce n'est pas un
+    supermarché** (précision du 6/12). L'Épicerie du Lac, aussi codée B210, a fermé : notée
     dans la couche locale ;
   - aucun commerce multiservices n'est recensé dans les villages ;
   - le cabinet du Dr Castel (rue de la Roche) est mal géolocalisé : position à
@@ -309,19 +311,21 @@ Le résultat sera lu par des élus qui ont intérêt à le contester. État au
   La Forêt-Auvray 16,1 min (14,5 km). Aucun couple non routable ; 9 adresses en
   fond d'impasse sont à plus de 500 m du réseau OSM : leur trajet part du point de route le plus proche (liste dans `osrm_recalages.csv`).
 - [x] **Putanges-Pont-Écrepin est « sur place » pour presque tous ses besoins, et ses
-  voisines à cinq minutes sont « bourg » pour presque tout (étape 4).** Le bourg
-  couvre 14 de ses 19 besoins ; les 5 autres sont ceux qui manqueraient au bourg
-  selon la BPE (voir plus haut). Les Rotours, Sainte-Croix-sur-Orne, Ménil-Jean et
-  La Fresnaye-au-Sauvage, à 6 à 8 minutes, vont au bourg pour 13 ou 14 besoins sur 19.
-  Pour le bourg et ces quatre voisines, les 5 besoins hors commune sont les mêmes :
-  épicerie, supermarché, boucherie, station-service, accueil du jeune enfant.
+  voisines à cinq minutes sont « bourg » pour presque tout (étape 4).** Avec la
+  couche locale, le bourg couvre 16 de ses 20 besoins ; Les Rotours,
+  Sainte-Croix-sur-Orne, Ménil-Jean et La Fresnaye-au-Sauvage, à 6 à 8 minutes,
+  vont au bourg pour 15 ou 16 besoins sur 20. Pour le bourg et ces quatre
+  voisines, les 4 besoins hors commune sont les mêmes : supermarché, boucherie,
+  station-service, accueil du jeune enfant. (BPE seule, 5/12 : 14 besoins sur 19,
+  l'épicerie en plus hors commune.)
 - [x] **Le résultat de La Forêt-Auvray est le même, à peu de chose près, avec et sans
   la couche locale.** **Fait le 6/12 : la conclusion change d'un besoin.** Sans
-  couche locale : 10 besoins hors commune, 9 au bourg. Avec : 9 hors commune,
-  10 au bourg (le supermarché passe de Briouze au U Utile de Putanges). Le
-  pôle théorique reste le bourg dans les deux cas. **Résultat montré : avec la
-  couche locale**, parce que le U Utile existe et que la BPE l'avait seulement
-  mal classé (B210). Le dire dans le livrable : pour La Forêt-Auvray et
+  couche locale (19 besoins, sans les marchés) : 10 besoins hors commune, 9 au
+  bourg. Avec la couche locale (U Utile en supérette, 20 besoins avec les
+  marchés) : 10 hors commune, 10 au bourg ; l'épicerie passe de l'extérieur au
+  U Utile, et le marché de Putanges s'ajoute au bourg. Le pôle théorique reste
+  le bourg dans les deux cas. **Résultat montré : avec la couche locale**,
+  parce que le U Utile existe et que la BPE l'avait seulement mal classé (B210). Le dire dans le livrable : pour La Forêt-Auvray et
   Saint-Aubert-sur-Orne, le partage entre le bourg et l'extérieur tient à un
   besoin.
 
@@ -378,21 +382,20 @@ note méthodologique de l'Insee sur les bassins de vie.
 
 ## Résultats (6 décembre 2026)
 
-**Provisoires** : BPE 2025 corrigée par une couche locale de 8 lignes (U Utile
-reclassé supermarché et supérette ; Épicerie du Lac et Cinq de Trèfle fermés,
-sans effet sur le calcul ; quatre marchés). Rien n'a encore été relu par les
-maires délégués.
+**Provisoires** : BPE 2025 corrigée par une couche locale de 7 lignes (U Utile
+reclassé supérette ; Épicerie du Lac et Cinq de Trèfle fermés, sans effet sur le
+calcul ; quatre marchés). Rien n'a encore été relu par les maires délégués.
 
-| Commune déléguée | Adresses | Village | Bourg | Autre CD | Hors commune | Pôle théorique | Temps médian |
+| Commune déléguée | Adresses | Sur place | Bourg | Autre CD | Hors commune | Pôle théorique | Temps médian |
 |---|---:|---:|---:|---:|---:|---|---:|
-| Putanges-Pont-Écrepin | 676 | 17 | – | 0 | 3 | Briouze (2) | 2 min |
-| Les Rotours | 105 | 0 | 17 | 0 | 3 | bourg | 7 min |
-| Sainte-Croix-sur-Orne | 59 | 0 | 17 | 0 | 3 | bourg | 8 min |
-| La Fresnaye-au-Sauvage | 158 | 0 | 16 | 1 | 3 | bourg | 6 min |
-| Ménil-Jean | 89 | 1 | 16 | 0 | 3 | bourg | 8 min |
-| Rabodanges | 153 | 0 | 13 | 0 | 7 | bourg | 10 min |
-| La Forêt-Auvray | 204 | 0 | 11 | 0 | 9 | bourg | 15 min |
-| Saint-Aubert-sur-Orne | 111 | 0 | 11 | 0 | 9 | bourg | 12 min |
+| Putanges-Pont-Écrepin | 676 | 16 | – | 0 | 4 | Briouze (3) | 2 min |
+| Les Rotours | 105 | 0 | 16 | 0 | 4 | bourg | 7 min |
+| Sainte-Croix-sur-Orne | 59 | 0 | 16 | 0 | 4 | bourg | 8 min |
+| La Fresnaye-au-Sauvage | 158 | 0 | 15 | 1 | 4 | bourg | 6 min |
+| Ménil-Jean | 89 | 1 | 15 | 0 | 4 | bourg | 8 min |
+| Rabodanges | 153 | 0 | 12 | 0 | 8 | bourg | 10 min |
+| La Forêt-Auvray | 204 | 0 | 10 | 0 | 10 | bourg | 15 min |
+| Saint-Aubert-sur-Orne | 111 | 0 | 10 | 0 | 10 | bourg | 12 min |
 | Chênedouit | 143 | 0 | 6 | 0 | 14 | Briouze (7) | 9 min |
 
 Nombre de besoins sur 20, selon la destination majoritaire des adresses.
@@ -400,13 +403,19 @@ Temps médian : sur toutes les adresses et tous les besoins.
 
 - Le marché de Putanges est le plus proche pour toutes les communes déléguées
   sauf Chênedouit (Briouze, 55 % des adresses).
-- Le reclassement du U Utile fait basculer vers le bourg le supermarché de toutes
-  les communes déléguées sauf Chênedouit, et l'épicerie de six d'entre elles.
-- Pour le bourg et ses voisines proches, restent hors commune : boucherie,
-  station-service, accueil du jeune enfant.
-- Chênedouit reste tourné vers l'extérieur ; Briouze devient son pôle théorique
+- Le U Utile, compté en supérette, rend l'épicerie la plus proche dans le bourg
+  pour six communes déléguées.
+- Le supermarché le plus proche est hors commune partout : Briouze pour la
+  plupart des communes déléguées, Falaise pour Les Rotours (59 % des adresses)
+  et Rabodanges (75 %). Depuis le bourg : 14 min de temps médian.
+- Pour le bourg et ses voisines proches, restent hors commune : supermarché,
+  boucherie, station-service, accueil du jeune enfant.
+- Chênedouit reste tourné vers l'extérieur ; Briouze est son pôle théorique
   (7 besoins contre 6 au bourg).
 
 Historique : BPE seule (5/12) : le bourg couvrait 14 besoins sur 19 sur place,
 La Forêt-Auvray et Saint-Aubert-sur-Orne 9 au bourg et 10 hors commune.
 Avec le U Utile (6/12, 19 besoins) : La Forêt-Auvray 10 au bourg, 9 hors commune.
+U Utile compté à tort aussi en supermarché (6/12, 20 besoins) : le bourg couvrait
+17 besoins sur place, La Forêt-Auvray 11 au bourg et 9 hors commune ; corrigé le
+même jour (supérette seulement).
