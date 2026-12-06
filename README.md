@@ -86,7 +86,7 @@ bassins_vie_cd/
 | `data/adresses-61.csv.gz` | [Base Adresse Nationale](https://adresse.data.gouv.fr/data/ban/adresses/latest/csv/), fichier du département 61 | téléchargée le 5/12/2026 | 6,5 Mo, séparateur `;`, mise à jour en continu |
 | `data/bpe.csv` | [Insee, BPE 2025, fichier-détail des équipements](https://www.insee.fr/fr/statistiques/8217525) (`BPE25.zip`) | **millésime 2025**, état au 1er janvier 2025, fichier publié le 2/12/2026 | 1,5 Go décompressé, 2,9 millions de lignes, séparateur `;` |
 | `data/nomenclature_bpe/` | [Insee, documentation BPE 2025](https://www.insee.fr/fr/statistiques/8217525) | 2025 | `TYPEQU_2025.csv` (235 codes), liste hiérarchisée, dictionnaire des variables |
-| `osrm/basse-normandie-latest.osm.pbf` | [OpenStreetMap France, extrait Basse-Normandie](https://download.openstreetmap.fr/extracts/europe/france/) | données OSM du 5/12/2026 (somme MD5 vérifiée) | 165 Mo. Le guide prévoyait Geofabrik, injoignable depuis l'environnement de calcul : le contenu est le même |
+| `osrm/basse-normandie-latest.osm.pbf` | [OpenStreetMap France, extrait Basse-Normandie](https://download.openstreetmap.fr/extracts/europe/france/) | réseau routier OSM au 5 décembre 2026, date de l'extrait (somme MD5 vérifiée) | 165 Mo. Le guide prévoyait Geofabrik, injoignable depuis l'environnement de calcul : le contenu est le même |
 | noms de communes | [geo.api.gouv.fr](https://geo.api.gouv.fr) | à chaque exécution de l'étape 2 | gardés dans `data/noms_communes.json` ; si l'API ne répond pas, noms du dernier appel réussi (sinon codes Insee) |
 
 **Date de référence à écrire dans le livrable : BPE au 1er janvier 2025.**
@@ -404,6 +404,34 @@ calcul ; cinq marchés). Rien n'a encore été relu par les maires délégués.
 
 Nombre de besoins sur 20, selon la destination majoritaire des adresses.
 Temps médian : sur toutes les adresses et tous les besoins.
+
+**Par famille de besoins** (`resultats/familles_cd.csv`, en tête de la page et
+première feuille du xlsx) : nombre de besoins dont l'équipement le plus proche
+est dans Putanges-le-Lac. Les familles sont définies dans `FAMILLES`
+(`config.py`). Le compte brut sur 20 donne autant de poids à chaque besoin, donc
+la santé (5 besoins, presque toujours au bourg) pèse le quart du total ; le
+tableau par famille corrige cet effet.
+
+| Commune déléguée | Adresses | Santé (5) | Enfance et école (4) | Commerces du quotidien (8) | Services et démarches (3) |
+|---|---:|---:|---:|---:|---:|
+| Putanges-Pont-Écrepin | 676 | 5 | 3 | 5 | 3 |
+| Les Rotours | 105 | 5 | 3 | 5 | 3 |
+| Sainte-Croix-sur-Orne | 59 | 5 | 3 | 5 | 3 |
+| La Fresnaye-au-Sauvage | 158 | 5 | 3 | 5 | 3 |
+| Ménil-Jean | 89 | 5 | 3 | 5 | 3 |
+| Rabodanges | 153 | 5 | 1 | 4 | 2 |
+| Saint-Aubert-sur-Orne | 111 | 5 | 1 | 2 | 2 |
+| La Forêt-Auvray | 204 | 5 | 1 | 1 | 2 |
+| Chênedouit | 143 | 4 | 0 | 0 | 2 |
+
+Enfance et école : accueil du jeune enfant, école maternelle, école
+élémentaire, collège. Commerces du quotidien : boulangerie, épicerie,
+supermarché, boucherie, marché, station-service, garage, coiffure. Services et
+démarches : poste, banque, France services.
+
+Le nombre d'adresses de chaque commune déléguée est affiché partout (graphique,
+phrases, en-têtes des tableaux) : une part de 52 % sur 143 adresses ne se lit pas
+comme 100 % sur 153.
 
 - Le marché de Putanges est le plus proche pour toutes les communes déléguées
   sauf Chênedouit (Briouze, 55 % des adresses) et La Forêt-Auvray (Ségrie-Fontaine,

@@ -7,9 +7,9 @@ agrège par commune déléguée : destination majoritaire, flux, pôle théoriqu
 import numpy as np
 import pandas as pd
 
-from config import (BESOINS, CHEF_LIEU, CODE_COMMUNE, FICHIER_ADRESSES,
+from config import (BESOINS, CHEF_LIEU, CODE_COMMUNE, FAMILLES, FICHIER_ADRESSES,
                     FICHIER_AFFECTATION, FICHIER_DISTANCES, FICHIER_DUREES,
-                    FICHIER_EQUIPEMENTS, FICHIER_FLUX, FICHIER_POLE, FICHIER_SYNTHESE,
+                    FICHIER_EQUIPEMENTS, FICHIER_FAMILLES, FICHIER_FLUX, FICHIER_POLE, FICHIER_SYNTHESE,
                     FICHIER_TABLEAU, NOM_COMMUNE)
 
 BOURG = CHEF_LIEU[1]
@@ -165,6 +165,25 @@ def main():
     pole = pd.DataFrame(poles)
     pole.to_csv(FICHIER_POLE, index=False)
 
+    # --- Par famille de besoins -----------------------------------------------
+    rangés = [b for f in FAMILLES.values() for b in f]
+    for b in besoins:
+        if b not in rangés:
+            print(f"  ATTENTION « {b} » n'est dans aucune famille (FAMILLES, config.py)")
+    fam = []
+    for cd in ordre_cd:
+        s = syn[syn["commune_deleguee"] == cd].set_index("besoin")
+        for f, liste in FAMILLES.items():
+            liste = [b for b in liste if b in s.index]
+            hors = [b for b in liste if s.at[b, "categorie_majoritaire"] == "hors commune"]
+            fam.append({
+                "commune_deleguee": cd, "adresses": int(n_adr.get(cd, 0)), "famille": f,
+                "besoins": len(liste), "dans_commune": len(liste) - len(hors),
+                "hors_commune": len(hors), "besoins_hors_commune": " ; ".join(hors),
+            })
+    fam = pd.DataFrame(fam)
+    fam.to_csv(FICHIER_FAMILLES, index=False)
+
     # --- Affichage ------------------------------------------------------------
     print(f"\n{'Commune déléguée':<26}{'adr.':>5}{'sur pl.':>8}{'bourg':>6}{'autre':>6}"
           f"{'hors':>5}  {'pôle théorique':<26}{'méd.':>6}")
@@ -174,10 +193,15 @@ def main():
               f"{r['besoins_couverts_autre_cd']:>6}{r['besoins_couverts_hors_commune']:>5}  "
               f"{r['pole_theorique'] + ' (' + str(r['besoins_du_pole']) + ')':<26}"
               f"{r['minutes_mediane']:>5} min")
+    print(f"\nPar famille (besoins dont l'équipement le plus proche est dans {NOM_COMMUNE}) :")
+    t = fam.pivot(index="commune_deleguee", columns="famille", values="dans_commune")
+    n = fam.groupby("famille")["besoins"].first()
+    t = t.reindex(index=ordre_cd, columns=list(FAMILLES))
+    print(t.astype(str).add(" / ").add(n.reindex(t.columns).astype(str).values).to_string())
     print()
     for _, r in pole.iterrows():
         print(f"{r['commune_deleguee']} : {r['phrase']}")
-    print(f"\nÉcrits : {', '.join(f.name for f in [FICHIER_AFFECTATION, FICHIER_SYNTHESE, FICHIER_TABLEAU, FICHIER_FLUX, FICHIER_POLE])}")
+    print(f"\nÉcrits : {', '.join(f.name for f in [FICHIER_AFFECTATION, FICHIER_SYNTHESE, FICHIER_TABLEAU, FICHIER_FLUX, FICHIER_POLE, FICHIER_FAMILLES])}")
 
 
 if __name__ == "__main__":

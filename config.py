@@ -117,11 +117,25 @@ BESOINS = {
     "Marché":                 ["MARCHE"],   # couche locale uniquement
 }
 
+# Familles de besoins : le tableau par famille évite qu'une famille nombreuse
+# (la santé : 5 besoins sur 20) pèse à elle seule sur le compte brut.
+FAMILLES = {
+    "Santé": ["Médecin généraliste", "Infirmier", "Pharmacie", "Kinésithérapeute",
+              "Dentiste"],
+    "Enfance et école": ["Accueil jeune enfant", "École maternelle", "École élémentaire",
+                         "Collège"],
+    "Commerces du quotidien": ["Boulangerie", "Épicerie, supérette", "Supermarché",
+                               "Boucherie", "Marché", "Station-service", "Garage",
+                               "Coiffure"],
+    "Services et démarches": ["Poste", "Banque", "France services"],
+}
+
 FICHIER_AFFECTATION = RESULTATS / "affectation_adresses.csv"
 FICHIER_SYNTHESE = RESULTATS / "synthese_cd_besoin.csv"
 FICHIER_TABLEAU = RESULTATS / "tableau_destinations.csv"
 FICHIER_FLUX = RESULTATS / "flux_cd.csv"
 FICHIER_POLE = RESULTATS / "pole_theorique.csv"
+FICHIER_FAMILLES = RESULTATS / "familles_cd.csv"
 
 # --- Étape 5 : restitution ------------------------------------------------------
 # Communes toujours rendues visibles : couleur réservée si elles sont

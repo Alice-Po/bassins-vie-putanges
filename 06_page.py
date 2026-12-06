@@ -9,7 +9,7 @@ import shutil
 
 import pandas as pd
 
-from config import RACINE, RESULTATS
+from config import FAMILLES, NOM_COMMUNE, RACINE, RESULTATS
 
 PAGE = RACINE / "page"
 e = html.escape
@@ -30,16 +30,45 @@ def main():
     phr = [l for l in (RESULTATS / "phrases_restitution.md").read_text(encoding="utf-8")
            .splitlines() if l.startswith("Pour")]
 
+    pole = pd.read_csv(RESULTATS / "pole_theorique.csv")
+    nadr = pole.set_index("commune_deleguee")["adresses"]
     dest = syn.pivot(index="besoin", columns="commune_deleguee",
                      values="destination_majoritaire")
-    tete = "".join(f"<th>{e(c)}</th>" for c in tab.columns)
+    part = syn.pivot(index="besoin", columns="commune_deleguee", values="part_majoritaire")
+    tete = "".join(f'<th>{e(c)}<small>{nadr[c]} adresses</small></th>' for c in tab.columns)
     lignes = ""
     for b in tab.index:
         cases = ""
         for c in tab.columns:
             col = pal.get(dest.at[b, c], "#9e9e9e")
-            cases += f'<td style="background:{col};color:{encre(col)}">{e(str(tab.at[b, c]))}</td>'
+            n = round(part.at[b, c] * nadr[c])
+            cases += (f'<td style="background:{col};color:{encre(col)}" '
+                      f'title="{n} adresses sur {nadr[c]}">{e(str(tab.at[b, c]))}</td>')
         lignes += f"<tr><th>{e(b)}</th>{cases}</tr>"
+
+    # Tableau par famille : besoins dont l'équipement le plus proche est dans la commune.
+    fam = pd.read_csv(RESULTATS / "familles_cd.csv")
+    nfam = fam.groupby("famille")["besoins"].first()
+    fam_tete = ("<th>Commune déléguée</th><th class=n>Adresses</th>"
+                + "".join(f"<th class=n>{e(f)}<small>{nfam[f]} besoins</small></th>"
+                          for f in FAMILLES))
+    fam_lignes = ""
+    for cd, g in fam.groupby("commune_deleguee", sort=False):
+        g = g.set_index("famille")
+        cases = ""
+        for f in FAMILLES:
+            k, n = int(g.at[f, "dans_commune"]), int(g.at[f, "besoins"])
+            # Fond : du blanc (0) au bleu du bourg (tous les besoins dans la commune).
+            t = k / n
+            rgb = [round(255 + (v - 255) * t) for v in (0x25, 0x7d, 0xe0)]
+            col = "#%02x%02x%02x" % tuple(rgb)
+            hors = g.at[f, "besoins_hors_commune"]
+            info = f"Hors de {NOM_COMMUNE} : {hors}" if isinstance(hors, str) and hors else \
+                f"Tous dans {NOM_COMMUNE}"
+            cases += (f'<td class=n style="background:{col};color:{encre(col)}" '
+                      f'title="{e(info)}">{k} / {n}</td>')
+        fam_lignes += (f"<tr><th>{e(cd)}</th><td class=n>{int(g['adresses'].iloc[0])}</td>"
+                       f"{cases}</tr>")
 
     def pastille(c):
         return f'<i style="background:{c}"></i>'
@@ -57,7 +86,8 @@ def main():
 
     page = (RACINE / "modeles" / "page.html").read_text(encoding="utf-8")
     for k, v in {"{{PHRASES}}": li, "{{LEGENDE}}": leg, "{{TETE}}": tete,
-                 "{{LIGNES}}": lignes}.items():
+                 "{{LIGNES}}": lignes,
+                 "{{FAM_TETE}}": fam_tete, "{{FAM_LIGNES}}": fam_lignes}.items():
         page = page.replace(k, v)
     (PAGE / "index.html").write_text(page, encoding="utf-8")
     print(f"Écrit : {PAGE / 'index.html'}")

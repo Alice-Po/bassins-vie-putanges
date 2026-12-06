@@ -19,8 +19,9 @@ from openpyxl import load_workbook  # noqa: E402
 from openpyxl.styles import Alignment, Font, PatternFill  # noqa: E402
 
 from config import (BESOINS, CHEF_LIEU, COMMUNES_REPERES, FICHIER_ADRESSES,  # noqa: E402
-                    FICHIER_AFFECTATION, FICHIER_DUREES, FICHIER_EQUIPEMENTS, FICHIER_POLE, FICHIER_SYNTHESE, FICHIER_TABLEAU, NOM_COMMUNE,
-                    RESULTATS)
+                    FICHIER_AFFECTATION, FICHIER_DUREES, FICHIER_EQUIPEMENTS,
+                    FICHIER_FAMILLES, FICHIER_POLE, FICHIER_SYNTHESE, FICHIER_TABLEAU,
+                    NOM_COMMUNE, RESULTATS)
 
 BOURG = CHEF_LIEU[1]
 NOM_BOURG = "le bourg de Putanges"
@@ -176,6 +177,7 @@ def graphique(syn, pole):
     # Tri : de la plus tournée vers Putanges-le-Lac à la plus tournée vers l'extérieur.
     parts = parts.sort_values("hors commune", ascending=False)
     med = pole.set_index("commune_deleguee")["minutes_mediane"]
+    nadr = pole.set_index("commune_deleguee")["adresses"]
 
     fig, ax = plt.subplots(figsize=(10, 6.2), dpi=200)
     gauche = np.zeros(len(parts))
@@ -188,7 +190,8 @@ def graphique(syn, pole):
     for i, (cd, r) in enumerate(parts.iterrows()):
         ax.text(101.5, i, f"{r['hors commune'] * 100:.0f} % hors de\n{NOM_COMMUNE}",
                 va="center", ha="left", fontsize=9, color=TEXTE)
-    etiquettes = [f"{cd}\n{med.get(cd, np.nan):.0f} min (médiane)" for cd in parts.index]
+    etiquettes = [f"{cd}\n{nadr.get(cd, 0)} adresses · {med.get(cd, np.nan):.0f} min (médiane)"
+                  for cd in parts.index]
     ax.set_yticks(y, etiquettes, fontsize=9, color=TEXTE)
     ax.set_xlim(0, 100)
     ax.set_xticks([0, 25, 50, 75, 100], ["0 %", "25 %", "50 %", "75 %", "100 %"],
@@ -224,16 +227,18 @@ def texte_lisible(hexa):
     return "FFFFFF" if lum < 0.45 else "191919"
 
 
-def tableau(syn, palette):
+def tableau(syn, palette, pole):
     tab = pd.read_csv(FICHIER_TABLEAU, index_col=0)
     f = RESULTATS / "tableau_destinations.xlsx"
     tab.to_excel(f, sheet_name="Destinations")
     dest = syn.pivot(index="besoin", columns="commune_deleguee",
                      values="destination_majoritaire").reindex(index=tab.index,
                                                                columns=tab.columns)
+    nadr = pole.set_index("commune_deleguee")["adresses"]
     wb = load_workbook(f)
     ws = wb.active
     for j, col in enumerate(tab.columns, start=2):
+        ws.cell(1, j).value = f"{col}\n({nadr.get(col, 0)} adresses)"
         ws.cell(1, j).alignment = Alignment(wrap_text=True, vertical="center",
                                             horizontal="center")
         ws.column_dimensions[ws.cell(1, j).column_letter].width = 22
@@ -248,6 +253,23 @@ def tableau(syn, palette):
             c.alignment = Alignment(wrap_text=True, vertical="center")
     ws.column_dimensions["A"].width = 22
     ws.freeze_panes = "B2"
+    # Feuille par famille de besoins.
+    fam = pd.read_csv(FICHIER_FAMILLES)
+    wf = wb.create_sheet("Familles", 0)
+    familles = list(dict.fromkeys(fam["famille"]))
+    n = fam.groupby("famille")["besoins"].first()
+    wf.append([f"Besoins dont l'équipement le plus proche est dans {NOM_COMMUNE}"])
+    wf.append(["Commune déléguée", "Adresses"] + [f"{x} ({n[x]})" for x in familles])
+    for cd, g in fam.groupby("commune_deleguee", sort=False):
+        g = g.set_index("famille")
+        wf.append([cd, int(g["adresses"].iloc[0])]
+                  + [f"{g.at[x, 'dans_commune']} / {g.at[x, 'besoins']}" for x in familles])
+    for c in wf[2]:
+        c.font = Font(bold=True)
+        c.alignment = Alignment(wrap_text=True, vertical="center")
+    wf.column_dimensions["A"].width = 26
+    for col in "CDEF":
+        wf.column_dimensions[col].width = 18
     # Feuille palette, pour reprendre les mêmes couleurs ailleurs.
     wp = wb.create_sheet("Palette")
     wp.append(["Commune de destination", "Couleur"])
@@ -286,11 +308,11 @@ def phrases(pole):
         hors = r["besoins_couverts_hors_commune"]
         autre = r["besoins_couverts_autre_cd"]
         if cd == BOURG:
-            p = (f"Pour les habitants du bourg ({BOURG}), l'équipement le plus proche est "
+            p = (f"Pour les {r['adresses']} adresses du bourg ({BOURG}), l'équipement le plus proche est "
                  f"dans le bourg même pour {r['besoins_couverts_sur_place']} besoins sur {nb}, "
                  f"hors de {NOM_COMMUNE} pour {hors}.")
         else:
-            p = (f"Pour les habitants {de(cd)}, l'équipement le plus proche est hors de "
+            p = (f"Pour les {r['adresses']} adresses {de(cd)}, l'équipement le plus proche est hors de "
                  f"{NOM_COMMUNE} pour {hors} besoins sur {nb}, dans le bourg ({BOURG}) pour "
                  f"{r['besoins_couverts_par_le_bourg']}"
                  + (f", dans une autre commune déléguée de {NOM_COMMUNE} pour {autre}"
@@ -333,7 +355,7 @@ def main():
         print(f"  {palette[d]}  {d}")
     reperes = calculer_reperes()
     sorties = [carte(aff, adr, palette, ordre, reperes), graphique(syn, pole),
-               tableau(syn, palette)]
+               tableau(syn, palette, pole)]
     f, lignes = phrases(pole)
     sorties += [f, RESULTATS / "palette.csv"]
     print()
