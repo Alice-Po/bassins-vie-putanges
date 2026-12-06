@@ -1,766 +1,136 @@
 commune_deleguee,adresses,mesure,famille,beta,pole,probabilite_moyenne,part_adresses_pole_dominant,minutes_mediane
-Putanges-Pont-Écrepin,676,équipements,Commerces,2.0,Putanges-Pont-Écrepin,0.5176,0.9541,1.5
-Putanges-Pont-Écrepin,676,équipements,Commerces,2.0,Briouze,0.0168,0.0,15.1
-Putanges-Pont-Écrepin,676,équipements,Commerces,2.0,Écouché-les-Vallées,0.0196,0.0,16.7
-Putanges-Pont-Écrepin,676,équipements,Commerces,2.0,Athis-Val de Rouvre,0.0093,0.0,24.2
-Putanges-Pont-Écrepin,676,équipements,Commerces,2.0,Falaise,0.0886,0.0,19.1
-Putanges-Pont-Écrepin,676,équipements,Commerces,2.0,Argentan,0.0795,0.0,22.2
-Putanges-Pont-Écrepin,676,équipements,Commerces,2.0,Flers,0.0638,0.0,28.7
-Putanges-Pont-Écrepin,676,équipements,Commerces,2.0,La Ferté-Macé,0.0203,0.0,29.6
-Putanges-Pont-Écrepin,676,équipements,Commerces,2.0,Saint-Georges-des-Groseillers,0.0059,0.0,29.6
-Putanges-Pont-Écrepin,676,équipements,Commerces,2.0,Bagnoles de l'Orne Normandie,0.013,0.0,30.4
-Putanges-Pont-Écrepin,676,équipements,Commerces,2.0,La Ferrière-aux-Étangs,0.0026,0.0,30.8
-Putanges-Pont-Écrepin,676,équipements,Commerces,2.0,Sées,0.0073,0.0,35.7
-Putanges-Pont-Écrepin,676,équipements,Commerces,2.0,Bretteville-sur-Laize,0.0045,0.0,35.5
-Putanges-Pont-Écrepin,676,équipements,Commerces,2.0,Condé-en-Normandie,0.0107,0.0,39.0
-Putanges-Pont-Écrepin,676,équipements,Commerces,2.0,Saint-Martin-de-May,0.0037,0.0,39.2
-Putanges-Pont-Écrepin,676,équipements,Commerces,2.0,Domfront en Poiraie,0.0068,0.0,43.7
-Putanges-Pont-Écrepin,676,équipements,Commerces,2.0,Caen et sa banlieue,0.1304,0.0459,47.5
-Ménil-Jean,89,équipements,Commerces,2.0,Putanges-Pont-Écrepin,0.1081,0.0225,7.7
-Ménil-Jean,89,équipements,Commerces,2.0,Briouze,0.0403,0.0,14.4
-Ménil-Jean,89,équipements,Commerces,2.0,Écouché-les-Vallées,0.0476,0.0,16.2
-Ménil-Jean,89,équipements,Commerces,2.0,Athis-Val de Rouvre,0.0139,0.0,29.0
-Ménil-Jean,89,équipements,Commerces,2.0,Falaise,0.0977,0.0,26.4
-Ménil-Jean,89,équipements,Commerces,2.0,Argentan,0.19,0.236,21.4
-Ménil-Jean,89,équipements,Commerces,2.0,Flers,0.1427,0.0,27.9
-Ménil-Jean,89,équipements,Commerces,2.0,La Ferté-Macé,0.0457,0.0,28.6
-Ménil-Jean,89,équipements,Commerces,2.0,Saint-Georges-des-Groseillers,0.0131,0.0,28.9
-Ménil-Jean,89,équipements,Commerces,2.0,Bagnoles de l'Orne Normandie,0.0291,0.0,29.4
-Ménil-Jean,89,équipements,Commerces,2.0,La Ferrière-aux-Étangs,0.0057,0.0,30.1
-Ménil-Jean,89,équipements,Commerces,2.0,Sées,0.0179,0.0,33.4
-Ménil-Jean,89,équipements,Commerces,2.0,Bretteville-sur-Laize,0.0064,0.0,42.8
-Ménil-Jean,89,équipements,Commerces,2.0,Condé-en-Normandie,0.0183,0.0,43.3
-Ménil-Jean,89,équipements,Commerces,2.0,Saint-Martin-de-May,0.0054,0.0,46.5
-Ménil-Jean,89,équipements,Commerces,2.0,Domfront en Poiraie,0.0147,0.0,43.0
-Ménil-Jean,89,équipements,Commerces,2.0,Caen et sa banlieue,0.2034,0.7416,54.8
-Les Rotours,105,équipements,Commerces,2.0,Putanges-Pont-Écrepin,0.1701,0.2476,5.8
-Les Rotours,105,équipements,Commerces,2.0,Briouze,0.0231,0.0,18.8
-Les Rotours,105,équipements,Commerces,2.0,Écouché-les-Vallées,0.0249,0.0,20.4
-Les Rotours,105,équipements,Commerces,2.0,Athis-Val de Rouvre,0.0164,0.0,26.7
-Les Rotours,105,équipements,Commerces,2.0,Falaise,0.1762,0.0,18.4
-Les Rotours,105,équipements,Commerces,2.0,Argentan,0.1109,0.0,25.9
-Les Rotours,105,équipements,Commerces,2.0,Flers,0.1026,0.0,32.4
-Les Rotours,105,équipements,Commerces,2.0,La Ferté-Macé,0.03,0.0,34.5
-Les Rotours,105,équipements,Commerces,2.0,Saint-Georges-des-Groseillers,0.0095,0.0,33.3
-Les Rotours,105,équipements,Commerces,2.0,Bagnoles de l'Orne Normandie,0.0193,0.0,35.3
-Les Rotours,105,équipements,Commerces,2.0,La Ferrière-aux-Étangs,0.0042,0.0,34.6
-Les Rotours,105,équipements,Commerces,2.0,Sées,0.011,0.0,40.6
-Les Rotours,105,équipements,Commerces,2.0,Bretteville-sur-Laize,0.0087,0.0,34.8
-Les Rotours,105,équipements,Commerces,2.0,Condé-en-Normandie,0.0204,0.0,40.2
-Les Rotours,105,équipements,Commerces,2.0,Saint-Martin-de-May,0.0072,0.0,38.4
-Les Rotours,105,équipements,Commerces,2.0,Domfront en Poiraie,0.0116,0.0,47.5
-Les Rotours,105,équipements,Commerces,2.0,Caen et sa banlieue,0.254,0.7524,46.7
-Sainte-Croix-sur-Orne,59,équipements,Commerces,2.0,Putanges-Pont-Écrepin,0.1032,0.0,8.1
-Sainte-Croix-sur-Orne,59,équipements,Commerces,2.0,Briouze,0.0403,0.0,15.4
-Sainte-Croix-sur-Orne,59,équipements,Commerces,2.0,Écouché-les-Vallées,0.0237,0.0,23.3
-Sainte-Croix-sur-Orne,59,équipements,Commerces,2.0,Athis-Val de Rouvre,0.0256,0.0,22.5
-Sainte-Croix-sur-Orne,59,équipements,Commerces,2.0,Falaise,0.1417,0.0,22.9
-Sainte-Croix-sur-Orne,59,équipements,Commerces,2.0,Argentan,0.1114,0.0,28.7
-Sainte-Croix-sur-Orne,59,équipements,Commerces,2.0,Flers,0.1487,0.0,29.0
-Sainte-Croix-sur-Orne,59,équipements,Commerces,2.0,La Ferté-Macé,0.038,0.0,33.2
-Sainte-Croix-sur-Orne,59,équipements,Commerces,2.0,Saint-Georges-des-Groseillers,0.0137,0.0,29.9
-Sainte-Croix-sur-Orne,59,équipements,Commerces,2.0,Bagnoles de l'Orne Normandie,0.0244,0.0,34.0
-Sainte-Croix-sur-Orne,59,équipements,Commerces,2.0,La Ferrière-aux-Étangs,0.0059,0.0,31.1
-Sainte-Croix-sur-Orne,59,équipements,Commerces,2.0,Sées,0.0129,0.0,40.6
-Sainte-Croix-sur-Orne,59,équipements,Commerces,2.0,Bretteville-sur-Laize,0.0082,0.0,39.3
-Sainte-Croix-sur-Orne,59,équipements,Commerces,2.0,Condé-en-Normandie,0.0272,0.0,37.3
-Sainte-Croix-sur-Orne,59,équipements,Commerces,2.0,Saint-Martin-de-May,0.0069,0.0,43.0
-Sainte-Croix-sur-Orne,59,équipements,Commerces,2.0,Domfront en Poiraie,0.0155,0.0,44.0
-Sainte-Croix-sur-Orne,59,équipements,Commerces,2.0,Caen et sa banlieue,0.2525,1.0,51.3
-La Fresnaye-au-Sauvage,158,équipements,Commerces,2.0,Putanges-Pont-Écrepin,0.1495,0.2025,6.3
-La Fresnaye-au-Sauvage,158,équipements,Commerces,2.0,Briouze,0.0565,0.0,11.9
-La Fresnaye-au-Sauvage,158,équipements,Commerces,2.0,Écouché-les-Vallées,0.0456,0.0,15.3
-La Fresnaye-au-Sauvage,158,équipements,Commerces,2.0,Athis-Val de Rouvre,0.0146,0.0,25.9
-La Fresnaye-au-Sauvage,158,équipements,Commerces,2.0,Falaise,0.088,0.0,25.1
-La Fresnaye-au-Sauvage,158,équipements,Commerces,2.0,Argentan,0.1734,0.4114,20.4
-La Fresnaye-au-Sauvage,158,équipements,Commerces,2.0,Flers,0.1473,0.0,25.5
-La Fresnaye-au-Sauvage,158,équipements,Commerces,2.0,La Ferté-Macé,0.0468,0.0,26.1
-La Fresnaye-au-Sauvage,158,équipements,Commerces,2.0,Saint-Georges-des-Groseillers,0.0134,0.0,26.4
-La Fresnaye-au-Sauvage,158,équipements,Commerces,2.0,Bagnoles de l'Orne Normandie,0.0296,0.0,26.9
-La Fresnaye-au-Sauvage,158,équipements,Commerces,2.0,La Ferrière-aux-Étangs,0.0058,0.0,27.6
-La Fresnaye-au-Sauvage,158,équipements,Commerces,2.0,Sées,0.0156,0.0,32.4
-La Fresnaye-au-Sauvage,158,équipements,Commerces,2.0,Bretteville-sur-Laize,0.0055,0.0,41.5
-La Fresnaye-au-Sauvage,158,équipements,Commerces,2.0,Condé-en-Normandie,0.0175,0.0,40.5
-La Fresnaye-au-Sauvage,158,équipements,Commerces,2.0,Saint-Martin-de-May,0.0046,0.0,45.2
-La Fresnaye-au-Sauvage,158,équipements,Commerces,2.0,Domfront en Poiraie,0.0138,0.0,40.5
-La Fresnaye-au-Sauvage,158,équipements,Commerces,2.0,Caen et sa banlieue,0.1725,0.3861,53.5
-Rabodanges,153,équipements,Commerces,2.0,Putanges-Pont-Écrepin,0.0684,0.0,9.7
-Rabodanges,153,équipements,Commerces,2.0,Briouze,0.0231,0.0,19.9
-Rabodanges,153,équipements,Commerces,2.0,Écouché-les-Vallées,0.0232,0.0,23.5
-Rabodanges,153,équipements,Commerces,2.0,Athis-Val de Rouvre,0.0198,0.0,25.5
-Rabodanges,153,équipements,Commerces,2.0,Falaise,0.2102,0.0,18.8
-Rabodanges,153,équipements,Commerces,2.0,Argentan,0.1084,0.0,29.0
-Rabodanges,153,équipements,Commerces,2.0,Flers,0.1102,0.0,33.5
-Rabodanges,153,équipements,Commerces,2.0,La Ferté-Macé,0.029,0.0,37.7
-Rabodanges,153,équipements,Commerces,2.0,Saint-Georges-des-Groseillers,0.0104,0.0,34.1
-Rabodanges,153,équipements,Commerces,2.0,Bagnoles de l'Orne Normandie,0.0187,0.0,38.5
-Rabodanges,153,équipements,Commerces,2.0,La Ferrière-aux-Étangs,0.0045,0.0,35.6
-Rabodanges,153,équipements,Commerces,2.0,Sées,0.0109,0.0,44.3
-Rabodanges,153,équipements,Commerces,2.0,Bretteville-sur-Laize,0.0104,0.0,35.2
-Rabodanges,153,équipements,Commerces,2.0,Condé-en-Normandie,0.0298,0.0,35.8
-Rabodanges,153,équipements,Commerces,2.0,Saint-Martin-de-May,0.0085,0.0,38.9
-Rabodanges,153,équipements,Commerces,2.0,Domfront en Poiraie,0.0127,0.0,48.5
-Rabodanges,153,équipements,Commerces,2.0,Caen et sa banlieue,0.3019,1.0,47.2
-Saint-Aubert-sur-Orne,111,équipements,Commerces,2.0,Putanges-Pont-Écrepin,0.054,0.0,12.8
-Saint-Aubert-sur-Orne,111,équipements,Commerces,2.0,Briouze,0.0427,0.0,16.9
-Saint-Aubert-sur-Orne,111,équipements,Commerces,2.0,Écouché-les-Vallées,0.0221,0.0,27.5
-Saint-Aubert-sur-Orne,111,équipements,Commerces,2.0,Athis-Val de Rouvre,0.0357,0.0,21.5
-Saint-Aubert-sur-Orne,111,équipements,Commerces,2.0,Falaise,0.1196,0.0,28.7
-Saint-Aubert-sur-Orne,111,équipements,Commerces,2.0,Argentan,0.1102,0.0,32.7
-Saint-Aubert-sur-Orne,111,équipements,Commerces,2.0,Flers,0.1706,0.0,30.4
-Saint-Aubert-sur-Orne,111,équipements,Commerces,2.0,La Ferté-Macé,0.0433,0.0,34.9
-Saint-Aubert-sur-Orne,111,équipements,Commerces,2.0,Saint-Georges-des-Groseillers,0.0159,0.0,31.1
-Saint-Aubert-sur-Orne,111,équipements,Commerces,2.0,Bagnoles de l'Orne Normandie,0.0278,0.0,35.7
-Saint-Aubert-sur-Orne,111,équipements,Commerces,2.0,La Ferrière-aux-Étangs,0.0068,0.0,32.6
-Saint-Aubert-sur-Orne,111,équipements,Commerces,2.0,Sées,0.0137,0.0,44.7
-Saint-Aubert-sur-Orne,111,équipements,Commerces,2.0,Bretteville-sur-Laize,0.0083,0.0,44.5
-Saint-Aubert-sur-Orne,111,équipements,Commerces,2.0,Condé-en-Normandie,0.0377,0.0,35.3
-Saint-Aubert-sur-Orne,111,équipements,Commerces,2.0,Saint-Martin-de-May,0.007,0.0,48.1
-Saint-Aubert-sur-Orne,111,équipements,Commerces,2.0,Domfront en Poiraie,0.0184,0.0,45.5
-Saint-Aubert-sur-Orne,111,équipements,Commerces,2.0,Caen et sa banlieue,0.2663,1.0,56.4
-La Forêt-Auvray,204,équipements,Commerces,2.0,Putanges-Pont-Écrepin,0.0338,0.0,15.8
-La Forêt-Auvray,204,équipements,Commerces,2.0,Briouze,0.0366,0.0,18.1
-La Forêt-Auvray,204,équipements,Commerces,2.0,Écouché-les-Vallées,0.0178,0.0,30.4
-La Forêt-Auvray,204,équipements,Commerces,2.0,Athis-Val de Rouvre,0.0452,0.0,19.1
-La Forêt-Auvray,204,équipements,Commerces,2.0,Falaise,0.1222,0.0,27.6
-La Forêt-Auvray,204,équipements,Commerces,2.0,Argentan,0.0918,0.0,35.6
-La Forêt-Auvray,204,équipements,Commerces,2.0,Flers,0.1937,0.0,28.4
-La Forêt-Auvray,204,équipements,Commerces,2.0,La Ferté-Macé,0.0401,0.0,36.1
-La Forêt-Auvray,204,équipements,Commerces,2.0,Saint-Georges-des-Groseillers,0.0184,0.0,28.8
-La Forêt-Auvray,204,équipements,Commerces,2.0,Bagnoles de l'Orne Normandie,0.0261,0.0,36.9
-La Forêt-Auvray,204,équipements,Commerces,2.0,La Ferrière-aux-Étangs,0.0065,0.0,33.7
-La Forêt-Auvray,204,équipements,Commerces,2.0,Sées,0.012,0.0,47.5
-La Forêt-Auvray,204,équipements,Commerces,2.0,Bretteville-sur-Laize,0.0087,0.0,42.4
-La Forêt-Auvray,204,équipements,Commerces,2.0,Condé-en-Normandie,0.0463,0.0,31.8
-La Forêt-Auvray,204,équipements,Commerces,2.0,Saint-Martin-de-May,0.0073,0.0,46.7
-La Forêt-Auvray,204,équipements,Commerces,2.0,Domfront en Poiraie,0.019,0.0,44.7
-La Forêt-Auvray,204,équipements,Commerces,2.0,Caen et sa banlieue,0.2745,1.0,55.0
-Chênedouit,143,équipements,Commerces,2.0,Putanges-Pont-Écrepin,0.0665,0.0,10.1
-Chênedouit,143,équipements,Commerces,2.0,Briouze,0.0832,0.0,10.8
-Chênedouit,143,équipements,Commerces,2.0,Écouché-les-Vallées,0.0216,0.0,24.2
-Chênedouit,143,équipements,Commerces,2.0,Athis-Val de Rouvre,0.0392,0.0,17.7
-Chênedouit,143,équipements,Commerces,2.0,Falaise,0.0899,0.0,28.7
-Chênedouit,143,équipements,Commerces,2.0,Argentan,0.104,0.0,29.3
-Chênedouit,143,équipements,Commerces,2.0,Flers,0.2084,0.6364,24.2
-Chênedouit,143,équipements,Commerces,2.0,La Ferté-Macé,0.0495,0.0,28.7
-Chênedouit,143,équipements,Commerces,2.0,Saint-Georges-des-Groseillers,0.019,0.0,25.1
-Chênedouit,143,équipements,Commerces,2.0,Bagnoles de l'Orne Normandie,0.0315,0.0,29.5
-Chênedouit,143,équipements,Commerces,2.0,La Ferrière-aux-Étangs,0.0081,0.0,26.5
-Chênedouit,143,équipements,Commerces,2.0,Sées,0.0123,0.0,41.3
-Chênedouit,143,équipements,Commerces,2.0,Bretteville-sur-Laize,0.0062,0.0,45.1
-Chênedouit,143,équipements,Commerces,2.0,Condé-en-Normandie,0.0345,0.0,32.5
-Chênedouit,143,équipements,Commerces,2.0,Saint-Martin-de-May,0.0053,0.0,48.8
-Chênedouit,143,équipements,Commerces,2.0,Domfront en Poiraie,0.0191,0.0,39.4
-Chênedouit,143,équipements,Commerces,2.0,Caen et sa banlieue,0.2019,0.3636,57.1
-Putanges-Pont-Écrepin,676,équipements,Santé,2.0,Putanges-Pont-Écrepin,0.6463,0.9675,1.5
-Putanges-Pont-Écrepin,676,équipements,Santé,2.0,Briouze,0.0131,0.0,15.1
-Putanges-Pont-Écrepin,676,équipements,Santé,2.0,Écouché-les-Vallées,0.0111,0.0,16.7
-Putanges-Pont-Écrepin,676,équipements,Santé,2.0,Athis-Val de Rouvre,0.0074,0.0,24.2
-Putanges-Pont-Écrepin,676,équipements,Santé,2.0,Falaise,0.0607,0.0,19.1
-Putanges-Pont-Écrepin,676,équipements,Santé,2.0,Argentan,0.0489,0.0,22.2
-Putanges-Pont-Écrepin,676,équipements,Santé,2.0,Flers,0.0279,0.0,28.7
-Putanges-Pont-Écrepin,676,équipements,Santé,2.0,La Ferté-Macé,0.0105,0.0,29.6
-Putanges-Pont-Écrepin,676,équipements,Santé,2.0,Saint-Georges-des-Groseillers,0.005,0.0,29.6
-Putanges-Pont-Écrepin,676,équipements,Santé,2.0,Bagnoles de l'Orne Normandie,0.0068,0.0,30.4
-Putanges-Pont-Écrepin,676,équipements,Santé,2.0,La Ferrière-aux-Étangs,0.0033,0.0,30.8
-Putanges-Pont-Écrepin,676,équipements,Santé,2.0,Sées,0.0073,0.0,35.7
-Putanges-Pont-Écrepin,676,équipements,Santé,2.0,Bretteville-sur-Laize,0.0036,0.0,35.5
-Putanges-Pont-Écrepin,676,équipements,Santé,2.0,Condé-en-Normandie,0.0066,0.0,39.0
-Putanges-Pont-Écrepin,676,équipements,Santé,2.0,Saint-Martin-de-May,0.0037,0.0,39.2
-Putanges-Pont-Écrepin,676,équipements,Santé,2.0,Domfront en Poiraie,0.0042,0.0,43.7
-Putanges-Pont-Écrepin,676,équipements,Santé,2.0,Caen et sa banlieue,0.1337,0.0325,47.5
-Ménil-Jean,89,équipements,Santé,2.0,Putanges-Pont-Écrepin,0.179,0.1236,7.7
-Ménil-Jean,89,équipements,Santé,2.0,Briouze,0.0411,0.0,14.4
-Ménil-Jean,89,équipements,Santé,2.0,Écouché-les-Vallées,0.0353,0.0,16.2
-Ménil-Jean,89,équipements,Santé,2.0,Athis-Val de Rouvre,0.0144,0.0,29.0
-Ménil-Jean,89,équipements,Santé,2.0,Falaise,0.087,0.0,26.4
-Ménil-Jean,89,équipements,Santé,2.0,Argentan,0.153,0.0,21.4
-Ménil-Jean,89,équipements,Santé,2.0,Flers,0.0812,0.0,27.9
-Ménil-Jean,89,équipements,Santé,2.0,La Ferté-Macé,0.0309,0.0,28.6
-Ménil-Jean,89,équipements,Santé,2.0,Saint-Georges-des-Groseillers,0.0145,0.0,28.9
-Ménil-Jean,89,équipements,Santé,2.0,Bagnoles de l'Orne Normandie,0.0198,0.0,29.4
-Ménil-Jean,89,équipements,Santé,2.0,La Ferrière-aux-Étangs,0.0095,0.0,30.1
-Ménil-Jean,89,équipements,Santé,2.0,Sées,0.0236,0.0,33.4
-Ménil-Jean,89,équipements,Santé,2.0,Bretteville-sur-Laize,0.0066,0.0,42.8
-Ménil-Jean,89,équipements,Santé,2.0,Condé-en-Normandie,0.0146,0.0,43.3
-Ménil-Jean,89,équipements,Santé,2.0,Saint-Martin-de-May,0.0071,0.0,46.5
-Ménil-Jean,89,équipements,Santé,2.0,Domfront en Poiraie,0.0118,0.0,43.0
-Ménil-Jean,89,équipements,Santé,2.0,Caen et sa banlieue,0.2705,0.8764,54.8
-Les Rotours,105,équipements,Santé,2.0,Putanges-Pont-Écrepin,0.2562,0.3238,5.8
-Les Rotours,105,équipements,Santé,2.0,Briouze,0.0218,0.0,18.8
-Les Rotours,105,équipements,Santé,2.0,Écouché-les-Vallées,0.0168,0.0,20.4
-Les Rotours,105,équipements,Santé,2.0,Athis-Val de Rouvre,0.0158,0.0,26.7
-Les Rotours,105,équipements,Santé,2.0,Falaise,0.1438,0.0,18.4
-Les Rotours,105,équipements,Santé,2.0,Argentan,0.0814,0.0,25.9
-Les Rotours,105,équipements,Santé,2.0,Flers,0.0538,0.0,32.4
-Les Rotours,105,équipements,Santé,2.0,La Ferté-Macé,0.0186,0.0,34.5
-Les Rotours,105,équipements,Santé,2.0,Saint-Georges-des-Groseillers,0.0097,0.0,33.3
-Les Rotours,105,équipements,Santé,2.0,Bagnoles de l'Orne Normandie,0.0121,0.0,35.3
-Les Rotours,105,équipements,Santé,2.0,La Ferrière-aux-Étangs,0.0064,0.0,34.6
-Les Rotours,105,équipements,Santé,2.0,Sées,0.0132,0.0,40.6
-Les Rotours,105,équipements,Santé,2.0,Bretteville-sur-Laize,0.0083,0.0,34.8
-Les Rotours,105,équipements,Santé,2.0,Condé-en-Normandie,0.015,0.0,40.2
-Les Rotours,105,équipements,Santé,2.0,Saint-Martin-de-May,0.0086,0.0,38.4
-Les Rotours,105,équipements,Santé,2.0,Domfront en Poiraie,0.0086,0.0,47.5
-Les Rotours,105,équipements,Santé,2.0,Caen et sa banlieue,0.3101,0.6762,46.7
-Sainte-Croix-sur-Orne,59,équipements,Santé,2.0,Putanges-Pont-Écrepin,0.1671,0.0169,8.1
-Sainte-Croix-sur-Orne,59,équipements,Santé,2.0,Briouze,0.0401,0.0,15.4
-Sainte-Croix-sur-Orne,59,équipements,Santé,2.0,Écouché-les-Vallées,0.017,0.0,23.3
-Sainte-Croix-sur-Orne,59,équipements,Santé,2.0,Athis-Val de Rouvre,0.0259,0.0,22.5
-Sainte-Croix-sur-Orne,59,équipements,Santé,2.0,Falaise,0.1226,0.0,22.9
-Sainte-Croix-sur-Orne,59,équipements,Santé,2.0,Argentan,0.0867,0.0,28.7
-Sainte-Croix-sur-Orne,59,équipements,Santé,2.0,Flers,0.0823,0.0,29.0
-Sainte-Croix-sur-Orne,59,équipements,Santé,2.0,La Ferté-Macé,0.025,0.0,33.2
-Sainte-Croix-sur-Orne,59,équipements,Santé,2.0,Saint-Georges-des-Groseillers,0.0147,0.0,29.9
-Sainte-Croix-sur-Orne,59,équipements,Santé,2.0,Bagnoles de l'Orne Normandie,0.0161,0.0,34.0
-Sainte-Croix-sur-Orne,59,équipements,Santé,2.0,La Ferrière-aux-Étangs,0.0096,0.0,31.1
-Sainte-Croix-sur-Orne,59,équipements,Santé,2.0,Sées,0.0164,0.0,40.6
-Sainte-Croix-sur-Orne,59,équipements,Santé,2.0,Bretteville-sur-Laize,0.0083,0.0,39.3
-Sainte-Croix-sur-Orne,59,équipements,Santé,2.0,Condé-en-Normandie,0.0211,0.0,37.3
-Sainte-Croix-sur-Orne,59,équipements,Santé,2.0,Saint-Martin-de-May,0.0088,0.0,43.0
-Sainte-Croix-sur-Orne,59,équipements,Santé,2.0,Domfront en Poiraie,0.0122,0.0,44.0
-Sainte-Croix-sur-Orne,59,équipements,Santé,2.0,Caen et sa banlieue,0.326,0.9831,51.3
-La Fresnaye-au-Sauvage,158,équipements,Santé,2.0,Putanges-Pont-Écrepin,0.2354,0.3291,6.3
-La Fresnaye-au-Sauvage,158,équipements,Santé,2.0,Briouze,0.0579,0.0,11.9
-La Fresnaye-au-Sauvage,158,équipements,Santé,2.0,Écouché-les-Vallées,0.0336,0.0,15.3
-La Fresnaye-au-Sauvage,158,équipements,Santé,2.0,Athis-Val de Rouvre,0.0151,0.0,25.9
-La Fresnaye-au-Sauvage,158,équipements,Santé,2.0,Falaise,0.077,0.0,25.1
-La Fresnaye-au-Sauvage,158,équipements,Santé,2.0,Argentan,0.1386,0.0,20.4
-La Fresnaye-au-Sauvage,158,équipements,Santé,2.0,Flers,0.0834,0.0,25.5
-La Fresnaye-au-Sauvage,158,équipements,Santé,2.0,La Ferté-Macé,0.0315,0.0,26.1
-La Fresnaye-au-Sauvage,158,équipements,Santé,2.0,Saint-Georges-des-Groseillers,0.0147,0.0,26.4
-La Fresnaye-au-Sauvage,158,équipements,Santé,2.0,Bagnoles de l'Orne Normandie,0.0201,0.0,26.9
-La Fresnaye-au-Sauvage,158,équipements,Santé,2.0,La Ferrière-aux-Étangs,0.0095,0.0,27.6
-La Fresnaye-au-Sauvage,158,équipements,Santé,2.0,Sées,0.0203,0.0,32.4
-La Fresnaye-au-Sauvage,158,équipements,Santé,2.0,Bretteville-sur-Laize,0.0056,0.0,41.5
-La Fresnaye-au-Sauvage,158,équipements,Santé,2.0,Condé-en-Normandie,0.0138,0.0,40.5
-La Fresnaye-au-Sauvage,158,équipements,Santé,2.0,Saint-Martin-de-May,0.006,0.0,45.2
-La Fresnaye-au-Sauvage,158,équipements,Santé,2.0,Domfront en Poiraie,0.0111,0.0,40.5
-La Fresnaye-au-Sauvage,158,équipements,Santé,2.0,Caen et sa banlieue,0.2263,0.6709,53.5
-Rabodanges,153,équipements,Santé,2.0,Putanges-Pont-Écrepin,0.1107,0.0,9.7
-Rabodanges,153,équipements,Santé,2.0,Briouze,0.0228,0.0,19.9
-Rabodanges,153,équipements,Santé,2.0,Écouché-les-Vallées,0.0165,0.0,23.5
-Rabodanges,153,équipements,Santé,2.0,Athis-Val de Rouvre,0.0199,0.0,25.5
-Rabodanges,153,équipements,Santé,2.0,Falaise,0.1809,0.0,18.8
-Rabodanges,153,équipements,Santé,2.0,Argentan,0.0839,0.0,29.0
-Rabodanges,153,équipements,Santé,2.0,Flers,0.0606,0.0,33.5
-Rabodanges,153,équipements,Santé,2.0,La Ferté-Macé,0.0189,0.0,37.7
-Rabodanges,153,équipements,Santé,2.0,Saint-Georges-des-Groseillers,0.0111,0.0,34.1
-Rabodanges,153,équipements,Santé,2.0,Bagnoles de l'Orne Normandie,0.0123,0.0,38.5
-Rabodanges,153,équipements,Santé,2.0,La Ferrière-aux-Étangs,0.0072,0.0,35.6
-Rabodanges,153,équipements,Santé,2.0,Sées,0.0138,0.0,44.3
-Rabodanges,153,équipements,Santé,2.0,Bretteville-sur-Laize,0.0104,0.0,35.2
-Rabodanges,153,équipements,Santé,2.0,Condé-en-Normandie,0.0229,0.0,35.8
-Rabodanges,153,équipements,Santé,2.0,Saint-Martin-de-May,0.0108,0.0,38.9
-Rabodanges,153,équipements,Santé,2.0,Domfront en Poiraie,0.0099,0.0,48.5
-Rabodanges,153,équipements,Santé,2.0,Caen et sa banlieue,0.3875,1.0,47.2
-Saint-Aubert-sur-Orne,111,équipements,Santé,2.0,Putanges-Pont-Écrepin,0.0914,0.0,12.8
-Saint-Aubert-sur-Orne,111,équipements,Santé,2.0,Briouze,0.044,0.0,16.9
-Saint-Aubert-sur-Orne,111,équipements,Santé,2.0,Écouché-les-Vallées,0.0164,0.0,27.5
-Saint-Aubert-sur-Orne,111,équipements,Santé,2.0,Athis-Val de Rouvre,0.0375,0.0,21.5
-Saint-Aubert-sur-Orne,111,équipements,Santé,2.0,Falaise,0.1074,0.0,28.7
-Saint-Aubert-sur-Orne,111,équipements,Santé,2.0,Argentan,0.0892,0.0,32.7
-Saint-Aubert-sur-Orne,111,équipements,Santé,2.0,Flers,0.098,0.0,30.4
-Saint-Aubert-sur-Orne,111,équipements,Santé,2.0,La Ferté-Macé,0.0296,0.0,34.9
-Saint-Aubert-sur-Orne,111,équipements,Santé,2.0,Saint-Georges-des-Groseillers,0.0176,0.0,31.1
-Saint-Aubert-sur-Orne,111,équipements,Santé,2.0,Bagnoles de l'Orne Normandie,0.0191,0.0,35.7
-Saint-Aubert-sur-Orne,111,équipements,Santé,2.0,La Ferrière-aux-Étangs,0.0115,0.0,32.6
-Saint-Aubert-sur-Orne,111,équipements,Santé,2.0,Sées,0.0181,0.0,44.7
-Saint-Aubert-sur-Orne,111,équipements,Santé,2.0,Bretteville-sur-Laize,0.0087,0.0,44.5
-Saint-Aubert-sur-Orne,111,équipements,Santé,2.0,Condé-en-Normandie,0.0304,0.0,35.3
-Saint-Aubert-sur-Orne,111,équipements,Santé,2.0,Saint-Martin-de-May,0.0093,0.0,48.1
-Saint-Aubert-sur-Orne,111,équipements,Santé,2.0,Domfront en Poiraie,0.0149,0.0,45.5
-Saint-Aubert-sur-Orne,111,équipements,Santé,2.0,Caen et sa banlieue,0.357,1.0,56.4
-La Forêt-Auvray,204,équipements,Santé,2.0,Putanges-Pont-Écrepin,0.0581,0.0,15.8
-La Forêt-Auvray,204,équipements,Santé,2.0,Briouze,0.0384,0.0,18.1
-La Forêt-Auvray,204,équipements,Santé,2.0,Écouché-les-Vallées,0.0135,0.0,30.4
-La Forêt-Auvray,204,équipements,Santé,2.0,Athis-Val de Rouvre,0.0483,0.0,19.1
-La Forêt-Auvray,204,équipements,Santé,2.0,Falaise,0.1117,0.0,27.6
-La Forêt-Auvray,204,équipements,Santé,2.0,Argentan,0.0755,0.0,35.6
-La Forêt-Auvray,204,équipements,Santé,2.0,Flers,0.1132,0.0,28.4
-La Forêt-Auvray,204,équipements,Santé,2.0,La Ferté-Macé,0.0278,0.0,36.1
-La Forêt-Auvray,204,équipements,Santé,2.0,Saint-Georges-des-Groseillers,0.0208,0.0,28.8
-La Forêt-Auvray,204,équipements,Santé,2.0,Bagnoles de l'Orne Normandie,0.0182,0.0,36.9
-La Forêt-Auvray,204,équipements,Santé,2.0,La Ferrière-aux-Étangs,0.0111,0.0,33.7
-La Forêt-Auvray,204,équipements,Santé,2.0,Sées,0.0161,0.0,47.5
-La Forêt-Auvray,204,équipements,Santé,2.0,Bretteville-sur-Laize,0.0093,0.0,42.4
-La Forêt-Auvray,204,équipements,Santé,2.0,Condé-en-Normandie,0.0379,0.0,31.8
-La Forêt-Auvray,204,équipements,Santé,2.0,Saint-Martin-de-May,0.0098,0.0,46.7
-La Forêt-Auvray,204,équipements,Santé,2.0,Domfront en Poiraie,0.0157,0.0,44.7
-La Forêt-Auvray,204,équipements,Santé,2.0,Caen et sa banlieue,0.3744,1.0,55.0
-Chênedouit,143,équipements,Santé,2.0,Putanges-Pont-Écrepin,0.1149,0.0,10.1
-Chênedouit,143,équipements,Santé,2.0,Briouze,0.0884,0.0,10.8
-Chênedouit,143,équipements,Santé,2.0,Écouché-les-Vallées,0.0165,0.0,24.2
-Chênedouit,143,équipements,Santé,2.0,Athis-Val de Rouvre,0.0423,0.0,17.7
-Chênedouit,143,équipements,Santé,2.0,Falaise,0.0829,0.0,28.7
-Chênedouit,143,équipements,Santé,2.0,Argentan,0.0864,0.0,29.3
-Chênedouit,143,équipements,Santé,2.0,Flers,0.1231,0.0,24.2
-Chênedouit,143,équipements,Santé,2.0,La Ferté-Macé,0.0348,0.0,28.7
-Chênedouit,143,équipements,Santé,2.0,Saint-Georges-des-Groseillers,0.0217,0.0,25.1
-Chênedouit,143,équipements,Santé,2.0,Bagnoles de l'Orne Normandie,0.0223,0.0,29.5
-Chênedouit,143,équipements,Santé,2.0,La Ferrière-aux-Étangs,0.0139,0.0,26.5
-Chênedouit,143,équipements,Santé,2.0,Sées,0.0166,0.0,41.3
-Chênedouit,143,équipements,Santé,2.0,Bretteville-sur-Laize,0.0067,0.0,45.1
-Chênedouit,143,équipements,Santé,2.0,Condé-en-Normandie,0.0285,0.0,32.5
-Chênedouit,143,équipements,Santé,2.0,Saint-Martin-de-May,0.0072,0.0,48.8
-Chênedouit,143,équipements,Santé,2.0,Domfront en Poiraie,0.0159,0.0,39.4
-Chênedouit,143,équipements,Santé,2.0,Caen et sa banlieue,0.2779,1.0,57.1
-Putanges-Pont-Écrepin,676,équipements,"Sports, loisirs, culture",2.0,Putanges-Pont-Écrepin,0.7722,1.0,1.5
-Putanges-Pont-Écrepin,676,équipements,"Sports, loisirs, culture",2.0,Briouze,0.0123,0.0,15.1
-Putanges-Pont-Écrepin,676,équipements,"Sports, loisirs, culture",2.0,Écouché-les-Vallées,0.0117,0.0,16.7
-Putanges-Pont-Écrepin,676,équipements,"Sports, loisirs, culture",2.0,Athis-Val de Rouvre,0.0118,0.0,24.2
-Putanges-Pont-Écrepin,676,équipements,"Sports, loisirs, culture",2.0,Falaise,0.0399,0.0,19.1
-Putanges-Pont-Écrepin,676,équipements,"Sports, loisirs, culture",2.0,Argentan,0.0397,0.0,22.2
-Putanges-Pont-Écrepin,676,équipements,"Sports, loisirs, culture",2.0,Flers,0.0147,0.0,28.7
-Putanges-Pont-Écrepin,676,équipements,"Sports, loisirs, culture",2.0,La Ferté-Macé,0.0097,0.0,29.6
-Putanges-Pont-Écrepin,676,équipements,"Sports, loisirs, culture",2.0,Saint-Georges-des-Groseillers,0.0033,0.0,29.6
-Putanges-Pont-Écrepin,676,équipements,"Sports, loisirs, culture",2.0,Bagnoles de l'Orne Normandie,0.0052,0.0,30.4
-Putanges-Pont-Écrepin,676,équipements,"Sports, loisirs, culture",2.0,La Ferrière-aux-Étangs,0.0035,0.0,30.8
-Putanges-Pont-Écrepin,676,équipements,"Sports, loisirs, culture",2.0,Sées,0.005,0.0,35.7
-Putanges-Pont-Écrepin,676,équipements,"Sports, loisirs, culture",2.0,Bretteville-sur-Laize,0.0045,0.0,35.5
-Putanges-Pont-Écrepin,676,équipements,"Sports, loisirs, culture",2.0,Condé-en-Normandie,0.0052,0.0,39.0
-Putanges-Pont-Écrepin,676,équipements,"Sports, loisirs, culture",2.0,Saint-Martin-de-May,0.0045,0.0,39.2
-Putanges-Pont-Écrepin,676,équipements,"Sports, loisirs, culture",2.0,Domfront en Poiraie,0.0037,0.0,43.7
-Putanges-Pont-Écrepin,676,équipements,"Sports, loisirs, culture",2.0,Caen et sa banlieue,0.0531,0.0,47.5
-Ménil-Jean,89,équipements,"Sports, loisirs, culture",2.0,Putanges-Pont-Écrepin,0.2862,0.8202,7.7
-Ménil-Jean,89,équipements,"Sports, loisirs, culture",2.0,Briouze,0.0505,0.0,14.4
-Ménil-Jean,89,équipements,"Sports, loisirs, culture",2.0,Écouché-les-Vallées,0.049,0.0,16.2
-Ménil-Jean,89,équipements,"Sports, loisirs, culture",2.0,Athis-Val de Rouvre,0.0298,0.0,29.0
-Ménil-Jean,89,équipements,"Sports, loisirs, culture",2.0,Falaise,0.0739,0.0,26.4
-Ménil-Jean,89,équipements,"Sports, loisirs, culture",2.0,Argentan,0.162,0.1461,21.4
-Ménil-Jean,89,équipements,"Sports, loisirs, culture",2.0,Flers,0.0557,0.0,27.9
-Ménil-Jean,89,équipements,"Sports, loisirs, culture",2.0,La Ferté-Macé,0.0371,0.0,28.6
-Ménil-Jean,89,équipements,"Sports, loisirs, culture",2.0,Saint-Georges-des-Groseillers,0.0126,0.0,28.9
-Ménil-Jean,89,équipements,"Sports, loisirs, culture",2.0,Bagnoles de l'Orne Normandie,0.0198,0.0,29.4
-Ménil-Jean,89,équipements,"Sports, loisirs, culture",2.0,La Ferrière-aux-Étangs,0.0131,0.0,30.1
-Ménil-Jean,89,équipements,"Sports, loisirs, culture",2.0,Sées,0.0209,0.0,33.4
-Ménil-Jean,89,équipements,"Sports, loisirs, culture",2.0,Bretteville-sur-Laize,0.0109,0.0,42.8
-Ménil-Jean,89,équipements,"Sports, loisirs, culture",2.0,Condé-en-Normandie,0.0149,0.0,43.3
-Ménil-Jean,89,équipements,"Sports, loisirs, culture",2.0,Saint-Martin-de-May,0.0111,0.0,46.5
-Ménil-Jean,89,équipements,"Sports, loisirs, culture",2.0,Domfront en Poiraie,0.0136,0.0,43.0
-Ménil-Jean,89,équipements,"Sports, loisirs, culture",2.0,Caen et sa banlieue,0.1389,0.0337,54.8
-Les Rotours,105,équipements,"Sports, loisirs, culture",2.0,Putanges-Pont-Écrepin,0.3998,1.0,5.8
-Les Rotours,105,équipements,"Sports, loisirs, culture",2.0,Briouze,0.0269,0.0,18.8
-Les Rotours,105,équipements,"Sports, loisirs, culture",2.0,Écouché-les-Vallées,0.023,0.0,20.4
-Les Rotours,105,équipements,"Sports, loisirs, culture",2.0,Athis-Val de Rouvre,0.0329,0.0,26.7
-Les Rotours,105,équipements,"Sports, loisirs, culture",2.0,Falaise,0.1214,0.0,18.4
-Les Rotours,105,équipements,"Sports, loisirs, culture",2.0,Argentan,0.0852,0.0,25.9
-Les Rotours,105,équipements,"Sports, loisirs, culture",2.0,Flers,0.0369,0.0,32.4
-Les Rotours,105,équipements,"Sports, loisirs, culture",2.0,La Ferté-Macé,0.0222,0.0,34.5
-Les Rotours,105,équipements,"Sports, loisirs, culture",2.0,Saint-Georges-des-Groseillers,0.0085,0.0,33.3
-Les Rotours,105,équipements,"Sports, loisirs, culture",2.0,Bagnoles de l'Orne Normandie,0.012,0.0,35.3
-Les Rotours,105,équipements,"Sports, loisirs, culture",2.0,La Ferrière-aux-Étangs,0.0088,0.0,34.6
-Les Rotours,105,équipements,"Sports, loisirs, culture",2.0,Sées,0.0116,0.0,40.6
-Les Rotours,105,équipements,"Sports, loisirs, culture",2.0,Bretteville-sur-Laize,0.0135,0.0,34.8
-Les Rotours,105,équipements,"Sports, loisirs, culture",2.0,Condé-en-Normandie,0.0152,0.0,40.2
-Les Rotours,105,équipements,"Sports, loisirs, culture",2.0,Saint-Martin-de-May,0.0134,0.0,38.4
-Les Rotours,105,équipements,"Sports, loisirs, culture",2.0,Domfront en Poiraie,0.0099,0.0,47.5
-Les Rotours,105,équipements,"Sports, loisirs, culture",2.0,Caen et sa banlieue,0.1585,0.0,46.7
-Sainte-Croix-sur-Orne,59,équipements,"Sports, loisirs, culture",2.0,Putanges-Pont-Écrepin,0.2786,0.9492,8.1
-Sainte-Croix-sur-Orne,59,équipements,"Sports, loisirs, culture",2.0,Briouze,0.0512,0.0,15.4
-Sainte-Croix-sur-Orne,59,équipements,"Sports, loisirs, culture",2.0,Écouché-les-Vallées,0.0243,0.0,23.3
-Sainte-Croix-sur-Orne,59,équipements,"Sports, loisirs, culture",2.0,Athis-Val de Rouvre,0.0559,0.0,22.5
-Sainte-Croix-sur-Orne,59,équipements,"Sports, loisirs, culture",2.0,Falaise,0.1083,0.0,22.9
-Sainte-Croix-sur-Orne,59,équipements,"Sports, loisirs, culture",2.0,Argentan,0.0947,0.0,28.7
-Sainte-Croix-sur-Orne,59,équipements,"Sports, loisirs, culture",2.0,Flers,0.0585,0.0,29.0
-Sainte-Croix-sur-Orne,59,équipements,"Sports, loisirs, culture",2.0,La Ferté-Macé,0.031,0.0,33.2
-Sainte-Croix-sur-Orne,59,équipements,"Sports, loisirs, culture",2.0,Saint-Georges-des-Groseillers,0.0133,0.0,29.9
-Sainte-Croix-sur-Orne,59,équipements,"Sports, loisirs, culture",2.0,Bagnoles de l'Orne Normandie,0.0167,0.0,34.0
-Sainte-Croix-sur-Orne,59,équipements,"Sports, loisirs, culture",2.0,La Ferrière-aux-Étangs,0.0138,0.0,31.1
-Sainte-Croix-sur-Orne,59,équipements,"Sports, loisirs, culture",2.0,Sées,0.0151,0.0,40.6
-Sainte-Croix-sur-Orne,59,équipements,"Sports, loisirs, culture",2.0,Bretteville-sur-Laize,0.0141,0.0,39.3
-Sainte-Croix-sur-Orne,59,équipements,"Sports, loisirs, culture",2.0,Condé-en-Normandie,0.0223,0.0,37.3
-Sainte-Croix-sur-Orne,59,équipements,"Sports, loisirs, culture",2.0,Saint-Martin-de-May,0.0142,0.0,43.0
-Sainte-Croix-sur-Orne,59,équipements,"Sports, loisirs, culture",2.0,Domfront en Poiraie,0.0145,0.0,44.0
-Sainte-Croix-sur-Orne,59,équipements,"Sports, loisirs, culture",2.0,Caen et sa banlieue,0.1735,0.0508,51.3
-La Fresnaye-au-Sauvage,158,équipements,"Sports, loisirs, culture",2.0,Putanges-Pont-Écrepin,0.3488,0.962,6.3
-La Fresnaye-au-Sauvage,158,équipements,"Sports, loisirs, culture",2.0,Briouze,0.0683,0.0,11.9
-La Fresnaye-au-Sauvage,158,équipements,"Sports, loisirs, culture",2.0,Écouché-les-Vallées,0.0446,0.0,15.3
-La Fresnaye-au-Sauvage,158,équipements,"Sports, loisirs, culture",2.0,Athis-Val de Rouvre,0.0299,0.0,25.9
-La Fresnaye-au-Sauvage,158,équipements,"Sports, loisirs, culture",2.0,Falaise,0.0623,0.0,25.1
-La Fresnaye-au-Sauvage,158,équipements,"Sports, loisirs, culture",2.0,Argentan,0.14,0.038,20.4
-La Fresnaye-au-Sauvage,158,équipements,"Sports, loisirs, culture",2.0,Flers,0.0547,0.0,25.5
-La Fresnaye-au-Sauvage,158,équipements,"Sports, loisirs, culture",2.0,La Ferté-Macé,0.0361,0.0,26.1
-La Fresnaye-au-Sauvage,158,équipements,"Sports, loisirs, culture",2.0,Saint-Georges-des-Groseillers,0.0123,0.0,26.4
-La Fresnaye-au-Sauvage,158,équipements,"Sports, loisirs, culture",2.0,Bagnoles de l'Orne Normandie,0.0192,0.0,26.9
-La Fresnaye-au-Sauvage,158,équipements,"Sports, loisirs, culture",2.0,La Ferrière-aux-Étangs,0.0126,0.0,27.6
-La Fresnaye-au-Sauvage,158,équipements,"Sports, loisirs, culture",2.0,Sées,0.0172,0.0,32.4
-La Fresnaye-au-Sauvage,158,équipements,"Sports, loisirs, culture",2.0,Bretteville-sur-Laize,0.0088,0.0,41.5
-La Fresnaye-au-Sauvage,158,équipements,"Sports, loisirs, culture",2.0,Condé-en-Normandie,0.0134,0.0,40.5
-La Fresnaye-au-Sauvage,158,équipements,"Sports, loisirs, culture",2.0,Saint-Martin-de-May,0.0089,0.0,45.2
-La Fresnaye-au-Sauvage,158,équipements,"Sports, loisirs, culture",2.0,Domfront en Poiraie,0.0122,0.0,40.5
-La Fresnaye-au-Sauvage,158,équipements,"Sports, loisirs, culture",2.0,Caen et sa banlieue,0.1106,0.0,53.5
-Rabodanges,153,équipements,"Sports, loisirs, culture",2.0,Putanges-Pont-Écrepin,0.201,0.3072,9.7
-Rabodanges,153,équipements,"Sports, loisirs, culture",2.0,Briouze,0.0315,0.0,19.9
-Rabodanges,153,équipements,"Sports, loisirs, culture",2.0,Écouché-les-Vallées,0.0257,0.0,23.5
-Rabodanges,153,équipements,"Sports, loisirs, culture",2.0,Athis-Val de Rouvre,0.0465,0.0,25.5
-Rabodanges,153,équipements,"Sports, loisirs, culture",2.0,Falaise,0.1732,0.0,18.8
-Rabodanges,153,équipements,"Sports, loisirs, culture",2.0,Argentan,0.0995,0.0,29.0
-Rabodanges,153,équipements,"Sports, loisirs, culture",2.0,Flers,0.0467,0.0,33.5
-Rabodanges,153,équipements,"Sports, loisirs, culture",2.0,La Ferté-Macé,0.0255,0.0,37.7
-Rabodanges,153,équipements,"Sports, loisirs, culture",2.0,Saint-Georges-des-Groseillers,0.0109,0.0,34.1
-Rabodanges,153,équipements,"Sports, loisirs, culture",2.0,Bagnoles de l'Orne Normandie,0.0138,0.0,38.5
-Rabodanges,153,équipements,"Sports, loisirs, culture",2.0,La Ferrière-aux-Étangs,0.0112,0.0,35.6
-Rabodanges,153,équipements,"Sports, loisirs, culture",2.0,Sées,0.0137,0.0,44.3
-Rabodanges,153,équipements,"Sports, loisirs, culture",2.0,Bretteville-sur-Laize,0.0192,0.0,35.2
-Rabodanges,153,équipements,"Sports, loisirs, culture",2.0,Condé-en-Normandie,0.0262,0.0,35.8
-Rabodanges,153,équipements,"Sports, loisirs, culture",2.0,Saint-Martin-de-May,0.0189,0.0,38.9
-Rabodanges,153,équipements,"Sports, loisirs, culture",2.0,Domfront en Poiraie,0.0128,0.0,48.5
-Rabodanges,153,équipements,"Sports, loisirs, culture",2.0,Caen et sa banlieue,0.2238,0.6928,47.2
-Saint-Aubert-sur-Orne,111,équipements,"Sports, loisirs, culture",2.0,Putanges-Pont-Écrepin,0.161,0.2613,12.8
-Saint-Aubert-sur-Orne,111,équipements,"Sports, loisirs, culture",2.0,Briouze,0.0589,0.0,16.9
-Saint-Aubert-sur-Orne,111,équipements,"Sports, loisirs, culture",2.0,Écouché-les-Vallées,0.0248,0.0,27.5
-Saint-Aubert-sur-Orne,111,équipements,"Sports, loisirs, culture",2.0,Athis-Val de Rouvre,0.0846,0.0,21.5
-Saint-Aubert-sur-Orne,111,équipements,"Sports, loisirs, culture",2.0,Falaise,0.1,0.0,28.7
-Saint-Aubert-sur-Orne,111,équipements,"Sports, loisirs, culture",2.0,Argentan,0.1026,0.0,32.7
-Saint-Aubert-sur-Orne,111,équipements,"Sports, loisirs, culture",2.0,Flers,0.0732,0.0,30.4
-Saint-Aubert-sur-Orne,111,équipements,"Sports, loisirs, culture",2.0,La Ferté-Macé,0.0386,0.0,34.9
-Saint-Aubert-sur-Orne,111,équipements,"Sports, loisirs, culture",2.0,Saint-Georges-des-Groseillers,0.0168,0.0,31.1
-Saint-Aubert-sur-Orne,111,équipements,"Sports, loisirs, culture",2.0,Bagnoles de l'Orne Normandie,0.0209,0.0,35.7
-Saint-Aubert-sur-Orne,111,équipements,"Sports, loisirs, culture",2.0,La Ferrière-aux-Étangs,0.0173,0.0,32.6
-Saint-Aubert-sur-Orne,111,équipements,"Sports, loisirs, culture",2.0,Sées,0.0174,0.0,44.7
-Saint-Aubert-sur-Orne,111,équipements,"Sports, loisirs, culture",2.0,Bretteville-sur-Laize,0.0155,0.0,44.5
-Saint-Aubert-sur-Orne,111,équipements,"Sports, loisirs, culture",2.0,Condé-en-Normandie,0.0337,0.0,35.3
-Saint-Aubert-sur-Orne,111,équipements,"Sports, loisirs, culture",2.0,Saint-Martin-de-May,0.0159,0.0,48.1
-Saint-Aubert-sur-Orne,111,équipements,"Sports, loisirs, culture",2.0,Domfront en Poiraie,0.0187,0.0,45.5
-Saint-Aubert-sur-Orne,111,équipements,"Sports, loisirs, culture",2.0,Caen et sa banlieue,0.2003,0.7387,56.4
-La Forêt-Auvray,204,équipements,"Sports, loisirs, culture",2.0,Putanges-Pont-Écrepin,0.1054,0.0049,15.8
-La Forêt-Auvray,204,équipements,"Sports, loisirs, culture",2.0,Briouze,0.0528,0.0,18.1
-La Forêt-Auvray,204,équipements,"Sports, loisirs, culture",2.0,Écouché-les-Vallées,0.0209,0.0,30.4
-La Forêt-Auvray,204,équipements,"Sports, loisirs, culture",2.0,Athis-Val de Rouvre,0.1123,0.0,19.1
-La Forêt-Auvray,204,équipements,"Sports, loisirs, culture",2.0,Falaise,0.1071,0.0,27.6
-La Forêt-Auvray,204,équipements,"Sports, loisirs, culture",2.0,Argentan,0.0893,0.0,35.6
-La Forêt-Auvray,204,équipements,"Sports, loisirs, culture",2.0,Flers,0.087,0.0,28.4
-La Forêt-Auvray,204,équipements,"Sports, loisirs, culture",2.0,La Ferté-Macé,0.0373,0.0,36.1
-La Forêt-Auvray,204,équipements,"Sports, loisirs, culture",2.0,Saint-Georges-des-Groseillers,0.0204,0.0,28.8
-La Forêt-Auvray,204,équipements,"Sports, loisirs, culture",2.0,Bagnoles de l'Orne Normandie,0.0204,0.0,36.9
-La Forêt-Auvray,204,équipements,"Sports, loisirs, culture",2.0,La Ferrière-aux-Étangs,0.0172,0.0,33.7
-La Forêt-Auvray,204,équipements,"Sports, loisirs, culture",2.0,Sées,0.0159,0.0,47.5
-La Forêt-Auvray,204,équipements,"Sports, loisirs, culture",2.0,Bretteville-sur-Laize,0.0172,0.0,42.4
-La Forêt-Auvray,204,équipements,"Sports, loisirs, culture",2.0,Condé-en-Normandie,0.0433,0.0,31.8
-La Forêt-Auvray,204,équipements,"Sports, loisirs, culture",2.0,Saint-Martin-de-May,0.0172,0.0,46.7
-La Forêt-Auvray,204,équipements,"Sports, loisirs, culture",2.0,Domfront en Poiraie,0.0202,0.0,44.7
-La Forêt-Auvray,204,équipements,"Sports, loisirs, culture",2.0,Caen et sa banlieue,0.216,0.9951,55.0
-Chênedouit,143,équipements,"Sports, loisirs, culture",2.0,Putanges-Pont-Écrepin,0.1893,0.7063,10.1
-Chênedouit,143,équipements,"Sports, loisirs, culture",2.0,Briouze,0.1111,0.0839,10.8
-Chênedouit,143,équipements,"Sports, loisirs, culture",2.0,Écouché-les-Vallées,0.0233,0.0,24.2
-Chênedouit,143,équipements,"Sports, loisirs, culture",2.0,Athis-Val de Rouvre,0.0894,0.0,17.7
-Chênedouit,143,équipements,"Sports, loisirs, culture",2.0,Falaise,0.072,0.0,28.7
-Chênedouit,143,équipements,"Sports, loisirs, culture",2.0,Argentan,0.0929,0.0,29.3
-Chênedouit,143,équipements,"Sports, loisirs, culture",2.0,Flers,0.0862,0.0,24.2
-Chênedouit,143,équipements,"Sports, loisirs, culture",2.0,La Ferté-Macé,0.0425,0.0,28.7
-Chênedouit,143,équipements,"Sports, loisirs, culture",2.0,Saint-Georges-des-Groseillers,0.0194,0.0,25.1
-Chênedouit,143,équipements,"Sports, loisirs, culture",2.0,Bagnoles de l'Orne Normandie,0.0228,0.0,29.5
-Chênedouit,143,équipements,"Sports, loisirs, culture",2.0,La Ferrière-aux-Étangs,0.0197,0.0,26.5
-Chênedouit,143,équipements,"Sports, loisirs, culture",2.0,Sées,0.015,0.0,41.3
-Chênedouit,143,équipements,"Sports, loisirs, culture",2.0,Bretteville-sur-Laize,0.0112,0.0,45.1
-Chênedouit,143,équipements,"Sports, loisirs, culture",2.0,Condé-en-Normandie,0.0296,0.0,32.5
-Chênedouit,143,équipements,"Sports, loisirs, culture",2.0,Saint-Martin-de-May,0.0115,0.0,48.8
-Chênedouit,143,équipements,"Sports, loisirs, culture",2.0,Domfront en Poiraie,0.0187,0.0,39.4
-Chênedouit,143,équipements,"Sports, loisirs, culture",2.0,Caen et sa banlieue,0.1456,0.2098,57.1
-Putanges-Pont-Écrepin,676,équipements,Services aux particuliers,2.0,Putanges-Pont-Écrepin,0.7359,0.9882,1.5
-Putanges-Pont-Écrepin,676,équipements,Services aux particuliers,2.0,Briouze,0.0108,0.0,15.1
-Putanges-Pont-Écrepin,676,équipements,Services aux particuliers,2.0,Écouché-les-Vallées,0.0165,0.0,16.7
-Putanges-Pont-Écrepin,676,équipements,Services aux particuliers,2.0,Athis-Val de Rouvre,0.0097,0.0,24.2
-Putanges-Pont-Écrepin,676,équipements,Services aux particuliers,2.0,Falaise,0.0382,0.0,19.1
-Putanges-Pont-Écrepin,676,équipements,Services aux particuliers,2.0,Argentan,0.0353,0.0,22.2
-Putanges-Pont-Écrepin,676,équipements,Services aux particuliers,2.0,Flers,0.0247,0.0,28.7
-Putanges-Pont-Écrepin,676,équipements,Services aux particuliers,2.0,La Ferté-Macé,0.009,0.0,29.6
-Putanges-Pont-Écrepin,676,équipements,Services aux particuliers,2.0,Saint-Georges-des-Groseillers,0.0039,0.0,29.6
-Putanges-Pont-Écrepin,676,équipements,Services aux particuliers,2.0,Bagnoles de l'Orne Normandie,0.0047,0.0,30.4
-Putanges-Pont-Écrepin,676,équipements,Services aux particuliers,2.0,La Ferrière-aux-Étangs,0.0022,0.0,30.8
-Putanges-Pont-Écrepin,676,équipements,Services aux particuliers,2.0,Sées,0.0051,0.0,35.7
-Putanges-Pont-Écrepin,676,équipements,Services aux particuliers,2.0,Bretteville-sur-Laize,0.0041,0.0,35.5
-Putanges-Pont-Écrepin,676,équipements,Services aux particuliers,2.0,Condé-en-Normandie,0.0052,0.0,39.0
-Putanges-Pont-Écrepin,676,équipements,Services aux particuliers,2.0,Saint-Martin-de-May,0.004,0.0,39.2
-Putanges-Pont-Écrepin,676,équipements,Services aux particuliers,2.0,Domfront en Poiraie,0.0033,0.0,43.7
-Putanges-Pont-Écrepin,676,équipements,Services aux particuliers,2.0,Caen et sa banlieue,0.0875,0.0118,47.5
-Ménil-Jean,89,équipements,Services aux particuliers,2.0,Putanges-Pont-Écrepin,0.2483,0.6629,7.7
-Ménil-Jean,89,équipements,Services aux particuliers,2.0,Briouze,0.0405,0.0,14.4
-Ménil-Jean,89,équipements,Services aux particuliers,2.0,Écouché-les-Vallées,0.0631,0.0,16.2
-Ménil-Jean,89,équipements,Services aux particuliers,2.0,Athis-Val de Rouvre,0.0224,0.0,29.0
-Ménil-Jean,89,équipements,Services aux particuliers,2.0,Falaise,0.0652,0.0,26.4
-Ménil-Jean,89,équipements,Services aux particuliers,2.0,Argentan,0.1321,0.0,21.4
-Ménil-Jean,89,équipements,Services aux particuliers,2.0,Flers,0.0859,0.0,27.9
-Ménil-Jean,89,équipements,Services aux particuliers,2.0,La Ferté-Macé,0.0317,0.0,28.6
-Ménil-Jean,89,équipements,Services aux particuliers,2.0,Saint-Georges-des-Groseillers,0.0134,0.0,28.9
-Ménil-Jean,89,équipements,Services aux particuliers,2.0,Bagnoles de l'Orne Normandie,0.0164,0.0,29.4
-Ménil-Jean,89,équipements,Services aux particuliers,2.0,La Ferrière-aux-Étangs,0.0075,0.0,30.1
-Ménil-Jean,89,équipements,Services aux particuliers,2.0,Sées,0.0198,0.0,33.4
-Ménil-Jean,89,équipements,Services aux particuliers,2.0,Bretteville-sur-Laize,0.0091,0.0,42.8
-Ménil-Jean,89,équipements,Services aux particuliers,2.0,Condé-en-Normandie,0.0139,0.0,43.3
-Ménil-Jean,89,équipements,Services aux particuliers,2.0,Saint-Martin-de-May,0.0092,0.0,46.5
-Ménil-Jean,89,équipements,Services aux particuliers,2.0,Domfront en Poiraie,0.011,0.0,43.0
-Ménil-Jean,89,équipements,Services aux particuliers,2.0,Caen et sa banlieue,0.2105,0.3371,54.8
-Les Rotours,105,équipements,Services aux particuliers,2.0,Putanges-Pont-Écrepin,0.3501,0.6476,5.8
-Les Rotours,105,équipements,Services aux particuliers,2.0,Briouze,0.0216,0.0,18.8
-Les Rotours,105,équipements,Services aux particuliers,2.0,Écouché-les-Vallées,0.0298,0.0,20.4
-Les Rotours,105,équipements,Services aux particuliers,2.0,Athis-Val de Rouvre,0.0247,0.0,26.7
-Les Rotours,105,équipements,Services aux particuliers,2.0,Falaise,0.1073,0.0,18.4
-Les Rotours,105,équipements,Services aux particuliers,2.0,Argentan,0.0698,0.0,25.9
-Les Rotours,105,équipements,Services aux particuliers,2.0,Flers,0.057,0.0,32.4
-Les Rotours,105,équipements,Services aux particuliers,2.0,La Ferté-Macé,0.019,0.0,34.5
-Les Rotours,105,équipements,Services aux particuliers,2.0,Saint-Georges-des-Groseillers,0.009,0.0,33.3
-Les Rotours,105,équipements,Services aux particuliers,2.0,Bagnoles de l'Orne Normandie,0.01,0.0,35.3
-Les Rotours,105,équipements,Services aux particuliers,2.0,La Ferrière-aux-Étangs,0.0051,0.0,34.6
-Les Rotours,105,équipements,Services aux particuliers,2.0,Sées,0.0111,0.0,40.6
-Les Rotours,105,équipements,Services aux particuliers,2.0,Bretteville-sur-Laize,0.0114,0.0,34.8
-Les Rotours,105,équipements,Services aux particuliers,2.0,Condé-en-Normandie,0.0143,0.0,40.2
-Les Rotours,105,équipements,Services aux particuliers,2.0,Saint-Martin-de-May,0.0111,0.0,38.4
-Les Rotours,105,équipements,Services aux particuliers,2.0,Domfront en Poiraie,0.0079,0.0,47.5
-Les Rotours,105,équipements,Services aux particuliers,2.0,Caen et sa banlieue,0.2407,0.3524,46.7
-Sainte-Croix-sur-Orne,59,équipements,Services aux particuliers,2.0,Putanges-Pont-Écrepin,0.2378,0.2542,8.1
-Sainte-Croix-sur-Orne,59,équipements,Services aux particuliers,2.0,Briouze,0.0405,0.0,15.4
-Sainte-Croix-sur-Orne,59,équipements,Services aux particuliers,2.0,Écouché-les-Vallées,0.0309,0.0,23.3
-Sainte-Croix-sur-Orne,59,équipements,Services aux particuliers,2.0,Athis-Val de Rouvre,0.0414,0.0,22.5
-Sainte-Croix-sur-Orne,59,équipements,Services aux particuliers,2.0,Falaise,0.0941,0.0,22.9
-Sainte-Croix-sur-Orne,59,équipements,Services aux particuliers,2.0,Argentan,0.0762,0.0,28.7
-Sainte-Croix-sur-Orne,59,équipements,Services aux particuliers,2.0,Flers,0.0889,0.0,29.0
-Sainte-Croix-sur-Orne,59,équipements,Services aux particuliers,2.0,La Ferté-Macé,0.0261,0.0,33.2
-Sainte-Croix-sur-Orne,59,équipements,Services aux particuliers,2.0,Saint-Georges-des-Groseillers,0.0139,0.0,29.9
-Sainte-Croix-sur-Orne,59,équipements,Services aux particuliers,2.0,Bagnoles de l'Orne Normandie,0.0136,0.0,34.0
-Sainte-Croix-sur-Orne,59,équipements,Services aux particuliers,2.0,La Ferrière-aux-Étangs,0.0078,0.0,31.1
-Sainte-Croix-sur-Orne,59,équipements,Services aux particuliers,2.0,Sées,0.0141,0.0,40.6
-Sainte-Croix-sur-Orne,59,équipements,Services aux particuliers,2.0,Bretteville-sur-Laize,0.0117,0.0,39.3
-Sainte-Croix-sur-Orne,59,équipements,Services aux particuliers,2.0,Condé-en-Normandie,0.0205,0.0,37.3
-Sainte-Croix-sur-Orne,59,équipements,Services aux particuliers,2.0,Saint-Martin-de-May,0.0116,0.0,43.0
-Sainte-Croix-sur-Orne,59,équipements,Services aux particuliers,2.0,Domfront en Poiraie,0.0115,0.0,44.0
-Sainte-Croix-sur-Orne,59,équipements,Services aux particuliers,2.0,Caen et sa banlieue,0.2592,0.7458,51.3
-La Fresnaye-au-Sauvage,158,équipements,Services aux particuliers,2.0,Putanges-Pont-Écrepin,0.3108,0.8291,6.3
-La Fresnaye-au-Sauvage,158,équipements,Services aux particuliers,2.0,Briouze,0.0558,0.0,11.9
-La Fresnaye-au-Sauvage,158,équipements,Services aux particuliers,2.0,Écouché-les-Vallées,0.0585,0.0,15.3
-La Fresnaye-au-Sauvage,158,équipements,Services aux particuliers,2.0,Athis-Val de Rouvre,0.0229,0.0,25.9
-La Fresnaye-au-Sauvage,158,équipements,Services aux particuliers,2.0,Falaise,0.056,0.0,25.1
-La Fresnaye-au-Sauvage,158,équipements,Services aux particuliers,2.0,Argentan,0.1164,0.0,20.4
-La Fresnaye-au-Sauvage,158,équipements,Services aux particuliers,2.0,Flers,0.086,0.0,25.5
-La Fresnaye-au-Sauvage,158,équipements,Services aux particuliers,2.0,La Ferté-Macé,0.0315,0.0,26.1
-La Fresnaye-au-Sauvage,158,équipements,Services aux particuliers,2.0,Saint-Georges-des-Groseillers,0.0133,0.0,26.4
-La Fresnaye-au-Sauvage,158,équipements,Services aux particuliers,2.0,Bagnoles de l'Orne Normandie,0.0162,0.0,26.9
-La Fresnaye-au-Sauvage,158,équipements,Services aux particuliers,2.0,La Ferrière-aux-Étangs,0.0074,0.0,27.6
-La Fresnaye-au-Sauvage,158,équipements,Services aux particuliers,2.0,Sées,0.0166,0.0,32.4
-La Fresnaye-au-Sauvage,158,équipements,Services aux particuliers,2.0,Bretteville-sur-Laize,0.0075,0.0,41.5
-La Fresnaye-au-Sauvage,158,équipements,Services aux particuliers,2.0,Condé-en-Normandie,0.0128,0.0,40.5
-La Fresnaye-au-Sauvage,158,équipements,Services aux particuliers,2.0,Saint-Martin-de-May,0.0075,0.0,45.2
-La Fresnaye-au-Sauvage,158,équipements,Services aux particuliers,2.0,Domfront en Poiraie,0.01,0.0,40.5
-La Fresnaye-au-Sauvage,158,équipements,Services aux particuliers,2.0,Caen et sa banlieue,0.1709,0.1709,53.5
-Rabodanges,153,équipements,Services aux particuliers,2.0,Putanges-Pont-Écrepin,0.1667,0.0,9.7
-Rabodanges,153,équipements,Services aux particuliers,2.0,Briouze,0.0242,0.0,19.9
-Rabodanges,153,équipements,Services aux particuliers,2.0,Écouché-les-Vallées,0.0317,0.0,23.5
-Rabodanges,153,équipements,Services aux particuliers,2.0,Athis-Val de Rouvre,0.0335,0.0,25.5
-Rabodanges,153,équipements,Services aux particuliers,2.0,Falaise,0.1464,0.0,18.8
-Rabodanges,153,équipements,Services aux particuliers,2.0,Argentan,0.0779,0.0,29.0
-Rabodanges,153,équipements,Services aux particuliers,2.0,Flers,0.069,0.0,33.5
-Rabodanges,153,équipements,Services aux particuliers,2.0,La Ferté-Macé,0.0209,0.0,37.7
-Rabodanges,153,équipements,Services aux particuliers,2.0,Saint-Georges-des-Groseillers,0.0111,0.0,34.1
-Rabodanges,153,équipements,Services aux particuliers,2.0,Bagnoles de l'Orne Normandie,0.011,0.0,38.5
-Rabodanges,153,équipements,Services aux particuliers,2.0,La Ferrière-aux-Étangs,0.0062,0.0,35.6
-Rabodanges,153,équipements,Services aux particuliers,2.0,Sées,0.0125,0.0,44.3
-Rabodanges,153,équipements,Services aux particuliers,2.0,Bretteville-sur-Laize,0.0155,0.0,35.2
-Rabodanges,153,équipements,Services aux particuliers,2.0,Condé-en-Normandie,0.0235,0.0,35.8
-Rabodanges,153,équipements,Services aux particuliers,2.0,Saint-Martin-de-May,0.015,0.0,38.9
-Rabodanges,153,équipements,Services aux particuliers,2.0,Domfront en Poiraie,0.0099,0.0,48.5
-Rabodanges,153,équipements,Services aux particuliers,2.0,Caen et sa banlieue,0.3251,1.0,47.2
-Saint-Aubert-sur-Orne,111,équipements,Services aux particuliers,2.0,Putanges-Pont-Écrepin,0.1342,0.0,12.8
-Saint-Aubert-sur-Orne,111,équipements,Services aux particuliers,2.0,Briouze,0.0456,0.0,16.9
-Saint-Aubert-sur-Orne,111,équipements,Services aux particuliers,2.0,Écouché-les-Vallées,0.0308,0.0,27.5
-Saint-Aubert-sur-Orne,111,équipements,Services aux particuliers,2.0,Athis-Val de Rouvre,0.0614,0.0,21.5
-Saint-Aubert-sur-Orne,111,équipements,Services aux particuliers,2.0,Falaise,0.0848,0.0,28.7
-Saint-Aubert-sur-Orne,111,équipements,Services aux particuliers,2.0,Argentan,0.0807,0.0,32.7
-Saint-Aubert-sur-Orne,111,équipements,Services aux particuliers,2.0,Flers,0.1089,0.0,30.4
-Saint-Aubert-sur-Orne,111,équipements,Services aux particuliers,2.0,La Ferté-Macé,0.0318,0.0,34.9
-Saint-Aubert-sur-Orne,111,équipements,Services aux particuliers,2.0,Saint-Georges-des-Groseillers,0.0172,0.0,31.1
-Saint-Aubert-sur-Orne,111,équipements,Services aux particuliers,2.0,Bagnoles de l'Orne Normandie,0.0167,0.0,35.7
-Saint-Aubert-sur-Orne,111,équipements,Services aux particuliers,2.0,La Ferrière-aux-Étangs,0.0096,0.0,32.6
-Saint-Aubert-sur-Orne,111,équipements,Services aux particuliers,2.0,Sées,0.016,0.0,44.7
-Saint-Aubert-sur-Orne,111,équipements,Services aux particuliers,2.0,Bretteville-sur-Laize,0.0126,0.0,44.5
-Saint-Aubert-sur-Orne,111,équipements,Services aux particuliers,2.0,Condé-en-Normandie,0.0304,0.0,35.3
-Saint-Aubert-sur-Orne,111,équipements,Services aux particuliers,2.0,Saint-Martin-de-May,0.0127,0.0,48.1
-Saint-Aubert-sur-Orne,111,équipements,Services aux particuliers,2.0,Domfront en Poiraie,0.0145,0.0,45.5
-Saint-Aubert-sur-Orne,111,équipements,Services aux particuliers,2.0,Caen et sa banlieue,0.2923,1.0,56.4
-La Forêt-Auvray,204,équipements,Services aux particuliers,2.0,Putanges-Pont-Écrepin,0.0864,0.0,15.8
-La Forêt-Auvray,204,équipements,Services aux particuliers,2.0,Briouze,0.0403,0.0,18.1
-La Forêt-Auvray,204,équipements,Services aux particuliers,2.0,Écouché-les-Vallées,0.0255,0.0,30.4
-La Forêt-Auvray,204,équipements,Services aux particuliers,2.0,Athis-Val de Rouvre,0.0801,0.0,19.1
-La Forêt-Auvray,204,équipements,Services aux particuliers,2.0,Falaise,0.0894,0.0,27.6
-La Forêt-Auvray,204,équipements,Services aux particuliers,2.0,Argentan,0.0692,0.0,35.6
-La Forêt-Auvray,204,équipements,Services aux particuliers,2.0,Flers,0.1273,0.0,28.4
-La Forêt-Auvray,204,équipements,Services aux particuliers,2.0,La Ferté-Macé,0.0303,0.0,36.1
-La Forêt-Auvray,204,équipements,Services aux particuliers,2.0,Saint-Georges-des-Groseillers,0.0205,0.0,28.8
-La Forêt-Auvray,204,équipements,Services aux particuliers,2.0,Bagnoles de l'Orne Normandie,0.0161,0.0,36.9
-La Forêt-Auvray,204,équipements,Services aux particuliers,2.0,La Ferrière-aux-Étangs,0.0094,0.0,33.7
-La Forêt-Auvray,204,équipements,Services aux particuliers,2.0,Sées,0.0144,0.0,47.5
-La Forêt-Auvray,204,équipements,Services aux particuliers,2.0,Bretteville-sur-Laize,0.0137,0.0,42.4
-La Forêt-Auvray,204,équipements,Services aux particuliers,2.0,Condé-en-Normandie,0.0384,0.0,31.8
-La Forêt-Auvray,204,équipements,Services aux particuliers,2.0,Saint-Martin-de-May,0.0135,0.0,46.7
-La Forêt-Auvray,204,équipements,Services aux particuliers,2.0,Domfront en Poiraie,0.0154,0.0,44.7
-La Forêt-Auvray,204,équipements,Services aux particuliers,2.0,Caen et sa banlieue,0.3101,1.0,55.0
-Chênedouit,143,équipements,Services aux particuliers,2.0,Putanges-Pont-Écrepin,0.1627,0.1538,10.1
-Chênedouit,143,équipements,Services aux particuliers,2.0,Briouze,0.0886,0.0,10.8
-Chênedouit,143,équipements,Services aux particuliers,2.0,Écouché-les-Vallées,0.0299,0.0,24.2
-Chênedouit,143,équipements,Services aux particuliers,2.0,Athis-Val de Rouvre,0.0668,0.0,17.7
-Chênedouit,143,équipements,Services aux particuliers,2.0,Falaise,0.0631,0.0,28.7
-Chênedouit,143,équipements,Services aux particuliers,2.0,Argentan,0.0754,0.0,29.3
-Chênedouit,143,équipements,Services aux particuliers,2.0,Flers,0.1322,0.0,24.2
-Chênedouit,143,équipements,Services aux particuliers,2.0,La Ferté-Macé,0.0361,0.0,28.7
-Chênedouit,143,équipements,Services aux particuliers,2.0,Saint-Georges-des-Groseillers,0.0204,0.0,25.1
-Chênedouit,143,équipements,Services aux particuliers,2.0,Bagnoles de l'Orne Normandie,0.0187,0.0,29.5
-Chênedouit,143,équipements,Services aux particuliers,2.0,La Ferrière-aux-Étangs,0.0112,0.0,26.5
-Chênedouit,143,équipements,Services aux particuliers,2.0,Sées,0.0142,0.0,41.3
-Chênedouit,143,équipements,Services aux particuliers,2.0,Bretteville-sur-Laize,0.0094,0.0,45.1
-Chênedouit,143,équipements,Services aux particuliers,2.0,Condé-en-Normandie,0.0275,0.0,32.5
-Chênedouit,143,équipements,Services aux particuliers,2.0,Saint-Martin-de-May,0.0095,0.0,48.8
-Chênedouit,143,équipements,Services aux particuliers,2.0,Domfront en Poiraie,0.015,0.0,39.4
-Chênedouit,143,équipements,Services aux particuliers,2.0,Caen et sa banlieue,0.2193,0.8462,57.1
-Putanges-Pont-Écrepin,676,population,Toutes familles,2.0,Putanges-Pont-Écrepin,0.6815,0.9808,1.5
-Putanges-Pont-Écrepin,676,population,Toutes familles,2.0,Briouze,0.0114,0.0,15.1
-Putanges-Pont-Écrepin,676,population,Toutes familles,2.0,Écouché-les-Vallées,0.014,0.0,16.7
-Putanges-Pont-Écrepin,676,population,Toutes familles,2.0,Athis-Val de Rouvre,0.0128,0.0,24.2
-Putanges-Pont-Écrepin,676,population,Toutes familles,2.0,Falaise,0.0384,0.0,19.1
-Putanges-Pont-Écrepin,676,population,Toutes familles,2.0,Argentan,0.0496,0.0,22.2
-Putanges-Pont-Écrepin,676,population,Toutes familles,2.0,Flers,0.0314,0.0,28.7
-Putanges-Pont-Écrepin,676,population,Toutes familles,2.0,La Ferté-Macé,0.0105,0.0,29.6
-Putanges-Pont-Écrepin,676,population,Toutes familles,2.0,Saint-Georges-des-Groseillers,0.0065,0.0,29.6
-Putanges-Pont-Écrepin,676,population,Toutes familles,2.0,Bagnoles de l'Orne Normandie,0.0053,0.0,30.4
-Putanges-Pont-Écrepin,676,population,Toutes familles,2.0,La Ferrière-aux-Étangs,0.0028,0.0,30.8
-Putanges-Pont-Écrepin,676,population,Toutes familles,2.0,Sées,0.006,0.0,35.7
-Putanges-Pont-Écrepin,676,population,Toutes familles,2.0,Bretteville-sur-Laize,0.0028,0.0,35.5
-Putanges-Pont-Écrepin,676,population,Toutes familles,2.0,Condé-en-Normandie,0.0072,0.0,39.0
-Putanges-Pont-Écrepin,676,population,Toutes familles,2.0,Saint-Martin-de-May,0.0055,0.0,39.2
-Putanges-Pont-Écrepin,676,population,Toutes familles,2.0,Domfront en Poiraie,0.0039,0.0,43.7
-Putanges-Pont-Écrepin,676,population,Toutes familles,2.0,Caen et sa banlieue,0.1104,0.0192,47.5
-Ménil-Jean,89,population,Toutes familles,2.0,Putanges-Pont-Écrepin,0.1993,0.2697,7.7
-Ménil-Jean,89,population,Toutes familles,2.0,Briouze,0.0376,0.0,14.4
-Ménil-Jean,89,population,Toutes familles,2.0,Écouché-les-Vallées,0.0468,0.0,16.2
-Ménil-Jean,89,population,Toutes familles,2.0,Athis-Val de Rouvre,0.026,0.0,29.0
-Ménil-Jean,89,population,Toutes familles,2.0,Falaise,0.0574,0.0,26.4
-Ménil-Jean,89,population,Toutes familles,2.0,Argentan,0.1622,0.0225,21.4
-Ménil-Jean,89,population,Toutes familles,2.0,Flers,0.0958,0.0,27.9
-Ménil-Jean,89,population,Toutes familles,2.0,La Ferté-Macé,0.0322,0.0,28.6
-Ménil-Jean,89,population,Toutes familles,2.0,Saint-Georges-des-Groseillers,0.0197,0.0,28.9
-Ménil-Jean,89,population,Toutes familles,2.0,Bagnoles de l'Orne Normandie,0.0162,0.0,29.4
-Ménil-Jean,89,population,Toutes familles,2.0,La Ferrière-aux-Étangs,0.0086,0.0,30.1
-Ménil-Jean,89,population,Toutes familles,2.0,Sées,0.0201,0.0,33.4
-Ménil-Jean,89,population,Toutes familles,2.0,Bretteville-sur-Laize,0.0054,0.0,42.8
-Ménil-Jean,89,population,Toutes familles,2.0,Condé-en-Normandie,0.0167,0.0,43.3
-Ménil-Jean,89,population,Toutes familles,2.0,Saint-Martin-de-May,0.011,0.0,46.5
-Ménil-Jean,89,population,Toutes familles,2.0,Domfront en Poiraie,0.0116,0.0,43.0
-Ménil-Jean,89,population,Toutes familles,2.0,Caen et sa banlieue,0.2333,0.7079,54.8
-Les Rotours,105,population,Toutes familles,2.0,Putanges-Pont-Écrepin,0.2921,0.4476,5.8
-Les Rotours,105,population,Toutes familles,2.0,Briouze,0.0206,0.0,18.8
-Les Rotours,105,population,Toutes familles,2.0,Écouché-les-Vallées,0.0229,0.0,20.4
-Les Rotours,105,population,Toutes familles,2.0,Athis-Val de Rouvre,0.0294,0.0,26.7
-Les Rotours,105,population,Toutes familles,2.0,Falaise,0.0976,0.0,18.4
-Les Rotours,105,population,Toutes familles,2.0,Argentan,0.0888,0.0,25.9
-Les Rotours,105,population,Toutes familles,2.0,Flers,0.0653,0.0,32.4
-Les Rotours,105,population,Toutes familles,2.0,La Ferté-Macé,0.0199,0.0,34.5
-Les Rotours,105,population,Toutes familles,2.0,Saint-Georges-des-Groseillers,0.0136,0.0,33.3
-Les Rotours,105,population,Toutes familles,2.0,Bagnoles de l'Orne Normandie,0.0101,0.0,35.3
-Les Rotours,105,population,Toutes familles,2.0,La Ferrière-aux-Étangs,0.006,0.0,34.6
-Les Rotours,105,population,Toutes familles,2.0,Sées,0.0116,0.0,40.6
-Les Rotours,105,population,Toutes familles,2.0,Bretteville-sur-Laize,0.007,0.0,34.8
-Les Rotours,105,population,Toutes familles,2.0,Condé-en-Normandie,0.0176,0.0,40.2
-Les Rotours,105,population,Toutes familles,2.0,Saint-Martin-de-May,0.0137,0.0,38.4
-Les Rotours,105,population,Toutes familles,2.0,Domfront en Poiraie,0.0086,0.0,47.5
-Les Rotours,105,population,Toutes familles,2.0,Caen et sa banlieue,0.2752,0.5524,46.7
-Sainte-Croix-sur-Orne,59,population,Toutes familles,2.0,Putanges-Pont-Écrepin,0.1896,0.0847,8.1
-Sainte-Croix-sur-Orne,59,population,Toutes familles,2.0,Briouze,0.0374,0.0,15.4
-Sainte-Croix-sur-Orne,59,population,Toutes familles,2.0,Écouché-les-Vallées,0.023,0.0,23.3
-Sainte-Croix-sur-Orne,59,population,Toutes familles,2.0,Athis-Val de Rouvre,0.0477,0.0,22.5
-Sainte-Croix-sur-Orne,59,population,Toutes familles,2.0,Falaise,0.0825,0.0,22.9
-Sainte-Croix-sur-Orne,59,population,Toutes familles,2.0,Argentan,0.0936,0.0,28.7
-Sainte-Croix-sur-Orne,59,population,Toutes familles,2.0,Flers,0.0989,0.0,29.0
-Sainte-Croix-sur-Orne,59,population,Toutes familles,2.0,La Ferté-Macé,0.0264,0.0,33.2
-Sainte-Croix-sur-Orne,59,population,Toutes familles,2.0,Saint-Georges-des-Groseillers,0.0204,0.0,29.9
-Sainte-Croix-sur-Orne,59,population,Toutes familles,2.0,Bagnoles de l'Orne Normandie,0.0134,0.0,34.0
-Sainte-Croix-sur-Orne,59,population,Toutes familles,2.0,La Ferrière-aux-Étangs,0.0089,0.0,31.1
-Sainte-Croix-sur-Orne,59,population,Toutes familles,2.0,Sées,0.0143,0.0,40.6
-Sainte-Croix-sur-Orne,59,population,Toutes familles,2.0,Bretteville-sur-Laize,0.007,0.0,39.3
-Sainte-Croix-sur-Orne,59,population,Toutes familles,2.0,Condé-en-Normandie,0.0245,0.0,37.3
-Sainte-Croix-sur-Orne,59,population,Toutes familles,2.0,Saint-Martin-de-May,0.0138,0.0,43.0
-Sainte-Croix-sur-Orne,59,population,Toutes familles,2.0,Domfront en Poiraie,0.0121,0.0,44.0
-Sainte-Croix-sur-Orne,59,population,Toutes familles,2.0,Caen et sa banlieue,0.2864,0.9153,51.3
-La Fresnaye-au-Sauvage,158,population,Toutes familles,2.0,Putanges-Pont-Écrepin,0.2575,0.6519,6.3
-La Fresnaye-au-Sauvage,158,population,Toutes familles,2.0,Briouze,0.0523,0.0,11.9
-La Fresnaye-au-Sauvage,158,population,Toutes familles,2.0,Écouché-les-Vallées,0.0441,0.0,15.3
-La Fresnaye-au-Sauvage,158,population,Toutes familles,2.0,Athis-Val de Rouvre,0.0269,0.0,25.9
-La Fresnaye-au-Sauvage,158,population,Toutes familles,2.0,Falaise,0.0502,0.0,25.1
-La Fresnaye-au-Sauvage,158,population,Toutes familles,2.0,Argentan,0.1451,0.0443,20.4
-La Fresnaye-au-Sauvage,158,population,Toutes familles,2.0,Flers,0.0972,0.0,25.5
-La Fresnaye-au-Sauvage,158,population,Toutes familles,2.0,La Ferté-Macé,0.0324,0.0,26.1
-La Fresnaye-au-Sauvage,158,population,Toutes familles,2.0,Saint-Georges-des-Groseillers,0.0198,0.0,26.4
-La Fresnaye-au-Sauvage,158,population,Toutes familles,2.0,Bagnoles de l'Orne Normandie,0.0162,0.0,26.9
-La Fresnaye-au-Sauvage,158,population,Toutes familles,2.0,La Ferrière-aux-Étangs,0.0086,0.0,27.6
-La Fresnaye-au-Sauvage,158,population,Toutes familles,2.0,Sées,0.0171,0.0,32.4
-La Fresnaye-au-Sauvage,158,population,Toutes familles,2.0,Bretteville-sur-Laize,0.0046,0.0,41.5
-La Fresnaye-au-Sauvage,158,population,Toutes familles,2.0,Condé-en-Normandie,0.0156,0.0,40.5
-La Fresnaye-au-Sauvage,158,population,Toutes familles,2.0,Saint-Martin-de-May,0.0092,0.0,45.2
-La Fresnaye-au-Sauvage,158,population,Toutes familles,2.0,Domfront en Poiraie,0.0107,0.0,40.5
-La Fresnaye-au-Sauvage,158,population,Toutes familles,2.0,Caen et sa banlieue,0.1927,0.3038,53.5
-Rabodanges,153,population,Toutes familles,2.0,Putanges-Pont-Écrepin,0.1312,0.0,9.7
-Rabodanges,153,population,Toutes familles,2.0,Briouze,0.0222,0.0,19.9
-Rabodanges,153,population,Toutes familles,2.0,Écouché-les-Vallées,0.0233,0.0,23.5
-Rabodanges,153,population,Toutes familles,2.0,Athis-Val de Rouvre,0.0383,0.0,25.5
-Rabodanges,153,population,Toutes familles,2.0,Falaise,0.1271,0.0,18.8
-Rabodanges,153,population,Toutes familles,2.0,Argentan,0.0946,0.0,29.0
-Rabodanges,153,population,Toutes familles,2.0,Flers,0.076,0.0,33.5
-Rabodanges,153,population,Toutes familles,2.0,La Ferté-Macé,0.0209,0.0,37.7
-Rabodanges,153,population,Toutes familles,2.0,Saint-Georges-des-Groseillers,0.0161,0.0,34.1
-Rabodanges,153,population,Toutes familles,2.0,Bagnoles de l'Orne Normandie,0.0107,0.0,38.5
-Rabodanges,153,population,Toutes familles,2.0,La Ferrière-aux-Étangs,0.007,0.0,35.6
-Rabodanges,153,population,Toutes familles,2.0,Sées,0.0125,0.0,44.3
-Rabodanges,153,population,Toutes familles,2.0,Bretteville-sur-Laize,0.0091,0.0,35.2
-Rabodanges,153,population,Toutes familles,2.0,Condé-en-Normandie,0.0278,0.0,35.8
-Rabodanges,153,population,Toutes familles,2.0,Saint-Martin-de-May,0.0177,0.0,38.9
-Rabodanges,153,population,Toutes familles,2.0,Domfront en Poiraie,0.0103,0.0,48.5
-Rabodanges,153,population,Toutes familles,2.0,Caen et sa banlieue,0.3555,1.0,47.2
-Saint-Aubert-sur-Orne,111,population,Toutes familles,2.0,Putanges-Pont-Écrepin,0.1031,0.0,12.8
-Saint-Aubert-sur-Orne,111,population,Toutes familles,2.0,Briouze,0.0408,0.0,16.9
-Saint-Aubert-sur-Orne,111,population,Toutes familles,2.0,Écouché-les-Vallées,0.0221,0.0,27.5
-Saint-Aubert-sur-Orne,111,population,Toutes familles,2.0,Athis-Val de Rouvre,0.0684,0.0,21.5
-Saint-Aubert-sur-Orne,111,population,Toutes familles,2.0,Falaise,0.0719,0.0,28.7
-Saint-Aubert-sur-Orne,111,population,Toutes familles,2.0,Argentan,0.0957,0.0,32.7
-Saint-Aubert-sur-Orne,111,population,Toutes familles,2.0,Flers,0.1169,0.0,30.4
-Saint-Aubert-sur-Orne,111,population,Toutes familles,2.0,La Ferté-Macé,0.0311,0.0,34.9
-Saint-Aubert-sur-Orne,111,population,Toutes familles,2.0,Saint-Georges-des-Groseillers,0.0243,0.0,31.1
-Saint-Aubert-sur-Orne,111,population,Toutes familles,2.0,Bagnoles de l'Orne Normandie,0.0158,0.0,35.7
-Saint-Aubert-sur-Orne,111,population,Toutes familles,2.0,La Ferrière-aux-Étangs,0.0106,0.0,32.6
-Saint-Aubert-sur-Orne,111,population,Toutes familles,2.0,Sées,0.0156,0.0,44.7
-Saint-Aubert-sur-Orne,111,population,Toutes familles,2.0,Bretteville-sur-Laize,0.0072,0.0,44.5
-Saint-Aubert-sur-Orne,111,population,Toutes familles,2.0,Condé-en-Normandie,0.035,0.0,35.3
-Saint-Aubert-sur-Orne,111,population,Toutes familles,2.0,Saint-Martin-de-May,0.0146,0.0,48.1
-Saint-Aubert-sur-Orne,111,population,Toutes familles,2.0,Domfront en Poiraie,0.0148,0.0,45.5
-Saint-Aubert-sur-Orne,111,population,Toutes familles,2.0,Caen et sa banlieue,0.312,1.0,56.4
-La Forêt-Auvray,204,population,Toutes familles,2.0,Putanges-Pont-Écrepin,0.0652,0.0,15.8
-La Forêt-Auvray,204,population,Toutes familles,2.0,Briouze,0.0354,0.0,18.1
-La Forêt-Auvray,204,population,Toutes familles,2.0,Écouché-les-Vallées,0.018,0.0,30.4
-La Forêt-Auvray,204,population,Toutes familles,2.0,Athis-Val de Rouvre,0.0877,0.0,19.1
-La Forêt-Auvray,204,population,Toutes familles,2.0,Falaise,0.0744,0.0,27.6
-La Forêt-Auvray,204,population,Toutes familles,2.0,Argentan,0.0806,0.0,35.6
-La Forêt-Auvray,204,population,Toutes familles,2.0,Flers,0.1344,0.0,28.4
-La Forêt-Auvray,204,population,Toutes familles,2.0,La Ferté-Macé,0.0291,0.0,36.1
-La Forêt-Auvray,204,population,Toutes familles,2.0,Saint-Georges-des-Groseillers,0.0286,0.0,28.8
-La Forêt-Auvray,204,population,Toutes familles,2.0,Bagnoles de l'Orne Normandie,0.015,0.0,36.9
-La Forêt-Auvray,204,population,Toutes familles,2.0,La Ferrière-aux-Étangs,0.0102,0.0,33.7
-La Forêt-Auvray,204,population,Toutes familles,2.0,Sées,0.0138,0.0,47.5
-La Forêt-Auvray,204,population,Toutes familles,2.0,Bretteville-sur-Laize,0.0077,0.0,42.4
-La Forêt-Auvray,204,population,Toutes familles,2.0,Condé-en-Normandie,0.0435,0.0,31.8
-La Forêt-Auvray,204,population,Toutes familles,2.0,Saint-Martin-de-May,0.0153,0.0,46.7
-La Forêt-Auvray,204,population,Toutes familles,2.0,Domfront en Poiraie,0.0154,0.0,44.7
-La Forêt-Auvray,204,population,Toutes familles,2.0,Caen et sa banlieue,0.3255,1.0,55.0
-Chênedouit,143,population,Toutes familles,2.0,Putanges-Pont-Écrepin,0.1263,0.014,10.1
-Chênedouit,143,population,Toutes familles,2.0,Briouze,0.0798,0.0,10.8
-Chênedouit,143,population,Toutes familles,2.0,Écouché-les-Vallées,0.0216,0.0,24.2
-Chênedouit,143,population,Toutes familles,2.0,Athis-Val de Rouvre,0.0752,0.0,17.7
-Chênedouit,143,population,Toutes familles,2.0,Falaise,0.054,0.0,28.7
-Chênedouit,143,population,Toutes familles,2.0,Argentan,0.0903,0.0,29.3
-Chênedouit,143,population,Toutes familles,2.0,Flers,0.1432,0.0,24.2
-Chênedouit,143,population,Toutes familles,2.0,La Ferté-Macé,0.0356,0.0,28.7
-Chênedouit,143,population,Toutes familles,2.0,Saint-Georges-des-Groseillers,0.0292,0.0,25.1
-Chênedouit,143,population,Toutes familles,2.0,Bagnoles de l'Orne Normandie,0.018,0.0,29.5
-Chênedouit,143,population,Toutes familles,2.0,La Ferrière-aux-Étangs,0.0125,0.0,26.5
-Chênedouit,143,population,Toutes familles,2.0,Sées,0.014,0.0,41.3
-Chênedouit,143,population,Toutes familles,2.0,Bretteville-sur-Laize,0.0054,0.0,45.1
-Chênedouit,143,population,Toutes familles,2.0,Condé-en-Normandie,0.0321,0.0,32.5
-Chênedouit,143,population,Toutes familles,2.0,Saint-Martin-de-May,0.011,0.0,48.8
-Chênedouit,143,population,Toutes familles,2.0,Domfront en Poiraie,0.0154,0.0,39.4
-Chênedouit,143,population,Toutes familles,2.0,Caen et sa banlieue,0.2364,0.986,57.1
+Putanges-Pont-Écrepin,676,équipements,Commerces,2.0,Flers,0.2757,0.0399,28.7
+Putanges-Pont-Écrepin,676,équipements,Commerces,2.0,Argentan,0.3441,0.105,22.2
+Putanges-Pont-Écrepin,676,équipements,Commerces,2.0,Falaise,0.3802,0.855,19.1
+Ménil-Jean,89,équipements,Commerces,2.0,Flers,0.3323,0.0,27.9
+Ménil-Jean,89,équipements,Commerces,2.0,Argentan,0.4392,1.0,21.4
+Ménil-Jean,89,équipements,Commerces,2.0,Falaise,0.2285,0.0,26.4
+Les Rotours,105,équipements,Commerces,2.0,Flers,0.2621,0.0,32.4
+Les Rotours,105,équipements,Commerces,2.0,Argentan,0.285,0.0,25.9
+Les Rotours,105,équipements,Commerces,2.0,Falaise,0.453,1.0,18.4
+Sainte-Croix-sur-Orne,59,équipements,Commerces,2.0,Flers,0.3698,0.5593,29.0
+Sainte-Croix-sur-Orne,59,équipements,Commerces,2.0,Argentan,0.2778,0.0,28.7
+Sainte-Croix-sur-Orne,59,équipements,Commerces,2.0,Falaise,0.3525,0.4407,22.9
+La Fresnaye-au-Sauvage,158,équipements,Commerces,2.0,Flers,0.3588,0.0127,25.5
+La Fresnaye-au-Sauvage,158,équipements,Commerces,2.0,Argentan,0.4215,0.9873,20.4
+La Fresnaye-au-Sauvage,158,équipements,Commerces,2.0,Falaise,0.2197,0.0,25.1
+Rabodanges,153,équipements,Commerces,2.0,Flers,0.2574,0.0,33.5
+Rabodanges,153,équipements,Commerces,2.0,Argentan,0.2529,0.0,29.0
+Rabodanges,153,équipements,Commerces,2.0,Falaise,0.4897,1.0,18.8
+Saint-Aubert-sur-Orne,111,équipements,Commerces,2.0,Flers,0.4262,0.9279,30.4
+Saint-Aubert-sur-Orne,111,équipements,Commerces,2.0,Argentan,0.2753,0.0,32.7
+Saint-Aubert-sur-Orne,111,équipements,Commerces,2.0,Falaise,0.2985,0.0721,28.7
+La Forêt-Auvray,204,équipements,Commerces,2.0,Flers,0.4748,0.9853,28.4
+La Forêt-Auvray,204,équipements,Commerces,2.0,Argentan,0.2254,0.0,35.6
+La Forêt-Auvray,204,équipements,Commerces,2.0,Falaise,0.2999,0.0147,27.6
+Chênedouit,143,équipements,Commerces,2.0,Flers,0.5176,1.0,24.2
+Chênedouit,143,équipements,Commerces,2.0,Argentan,0.2587,0.0,29.3
+Chênedouit,143,équipements,Commerces,2.0,Falaise,0.2237,0.0,28.7
+Putanges-Pont-Écrepin,676,équipements,Santé,2.0,Flers,0.2035,0.0,28.7
+Putanges-Pont-Écrepin,676,équipements,Santé,2.0,Argentan,0.3577,0.0207,22.2
+Putanges-Pont-Écrepin,676,équipements,Santé,2.0,Falaise,0.4388,0.9793,19.1
+Ménil-Jean,89,équipements,Santé,2.0,Flers,0.2539,0.0,27.9
+Ménil-Jean,89,équipements,Santé,2.0,Argentan,0.4726,1.0,21.4
+Ménil-Jean,89,équipements,Santé,2.0,Falaise,0.2734,0.0,26.4
+Les Rotours,105,équipements,Santé,2.0,Flers,0.1913,0.0,32.4
+Les Rotours,105,équipements,Santé,2.0,Argentan,0.2924,0.0,25.9
+Les Rotours,105,équipements,Santé,2.0,Falaise,0.5163,1.0,18.4
+Sainte-Croix-sur-Orne,59,équipements,Santé,2.0,Flers,0.2817,0.0,29.0
+Sainte-Croix-sur-Orne,59,équipements,Santé,2.0,Argentan,0.2981,0.0,28.7
+Sainte-Croix-sur-Orne,59,équipements,Santé,2.0,Falaise,0.4202,1.0,22.9
+La Fresnaye-au-Sauvage,158,équipements,Santé,2.0,Flers,0.2767,0.0,25.5
+La Fresnaye-au-Sauvage,158,équipements,Santé,2.0,Argentan,0.4583,0.9873,20.4
+La Fresnaye-au-Sauvage,158,équipements,Santé,2.0,Falaise,0.2649,0.0127,25.1
+Rabodanges,153,équipements,Santé,2.0,Flers,0.1866,0.0,33.5
+Rabodanges,153,équipements,Santé,2.0,Argentan,0.2582,0.0,29.0
+Rabodanges,153,équipements,Santé,2.0,Falaise,0.5553,1.0,18.8
+Saint-Aubert-sur-Orne,111,équipements,Santé,2.0,Flers,0.3329,0.3604,30.4
+Saint-Aubert-sur-Orne,111,équipements,Santé,2.0,Argentan,0.3029,0.0,32.7
+Saint-Aubert-sur-Orne,111,équipements,Santé,2.0,Falaise,0.3642,0.6396,28.7
+La Forêt-Auvray,204,équipements,Santé,2.0,Flers,0.3767,0.4265,28.4
+La Forêt-Auvray,204,équipements,Santé,2.0,Argentan,0.2518,0.0,35.6
+La Forêt-Auvray,204,équipements,Santé,2.0,Falaise,0.3715,0.5735,27.6
+Chênedouit,143,équipements,Santé,2.0,Flers,0.4205,0.972,24.2
+Chênedouit,143,équipements,Santé,2.0,Argentan,0.2956,0.0,29.3
+Chênedouit,143,équipements,Santé,2.0,Falaise,0.2838,0.028,28.7
+Putanges-Pont-Écrepin,676,équipements,"Sports, loisirs, culture",2.0,Flers,0.1566,0.0,28.7
+Putanges-Pont-Écrepin,676,équipements,"Sports, loisirs, culture",2.0,Argentan,0.4237,0.5902,22.2
+Putanges-Pont-Écrepin,676,équipements,"Sports, loisirs, culture",2.0,Falaise,0.4197,0.4098,19.1
+Ménil-Jean,89,équipements,"Sports, loisirs, culture",2.0,Flers,0.1924,0.0,27.9
+Ménil-Jean,89,équipements,"Sports, loisirs, culture",2.0,Argentan,0.5501,1.0,21.4
+Ménil-Jean,89,équipements,"Sports, loisirs, culture",2.0,Falaise,0.2575,0.0,26.4
+Les Rotours,105,équipements,"Sports, loisirs, culture",2.0,Flers,0.1493,0.0,32.4
+Les Rotours,105,équipements,"Sports, loisirs, culture",2.0,Argentan,0.3509,0.0,25.9
+Les Rotours,105,équipements,"Sports, loisirs, culture",2.0,Falaise,0.4999,1.0,18.4
+Sainte-Croix-sur-Orne,59,équipements,"Sports, loisirs, culture",2.0,Flers,0.2231,0.0,29.0
+Sainte-Croix-sur-Orne,59,équipements,"Sports, loisirs, culture",2.0,Argentan,0.3634,0.1186,28.7
+Sainte-Croix-sur-Orne,59,équipements,"Sports, loisirs, culture",2.0,Falaise,0.4135,0.8814,22.9
+La Fresnaye-au-Sauvage,158,équipements,"Sports, loisirs, culture",2.0,Flers,0.2109,0.0,25.5
+La Fresnaye-au-Sauvage,158,équipements,"Sports, loisirs, culture",2.0,Argentan,0.5378,1.0,20.4
+La Fresnaye-au-Sauvage,158,équipements,"Sports, loisirs, culture",2.0,Falaise,0.2513,0.0,25.1
+Rabodanges,153,équipements,"Sports, loisirs, culture",2.0,Flers,0.1464,0.0,33.5
+Rabodanges,153,équipements,"Sports, loisirs, culture",2.0,Argentan,0.312,0.0,29.0
+Rabodanges,153,équipements,"Sports, loisirs, culture",2.0,Falaise,0.5416,1.0,18.8
+Saint-Aubert-sur-Orne,111,équipements,"Sports, loisirs, culture",2.0,Flers,0.266,0.0,30.4
+Saint-Aubert-sur-Orne,111,équipements,"Sports, loisirs, culture",2.0,Argentan,0.3726,0.6306,32.7
+Saint-Aubert-sur-Orne,111,équipements,"Sports, loisirs, culture",2.0,Falaise,0.3614,0.3694,28.7
+La Forêt-Auvray,204,équipements,"Sports, loisirs, culture",2.0,Flers,0.3074,0.1961,28.4
+La Forêt-Auvray,204,équipements,"Sports, loisirs, culture",2.0,Argentan,0.3161,0.1225,35.6
+La Forêt-Auvray,204,équipements,"Sports, loisirs, culture",2.0,Falaise,0.3765,0.6814,27.6
+Chênedouit,143,équipements,"Sports, loisirs, culture",2.0,Flers,0.3427,0.4685,24.2
+Chênedouit,143,équipements,"Sports, loisirs, culture",2.0,Argentan,0.3704,0.5245,29.3
+Chênedouit,143,équipements,"Sports, loisirs, culture",2.0,Falaise,0.2869,0.007,28.7
+Putanges-Pont-Écrepin,676,équipements,Services aux particuliers,2.0,Flers,0.2522,0.0,28.7
+Putanges-Pont-Écrepin,676,équipements,Services aux particuliers,2.0,Argentan,0.3613,0.5133,22.2
+Putanges-Pont-Écrepin,676,équipements,Services aux particuliers,2.0,Falaise,0.3865,0.4867,19.1
+Ménil-Jean,89,équipements,Services aux particuliers,2.0,Flers,0.3048,0.0,27.9
+Ménil-Jean,89,équipements,Services aux particuliers,2.0,Argentan,0.4622,1.0,21.4
+Ménil-Jean,89,équipements,Services aux particuliers,2.0,Falaise,0.233,0.0,26.4
+Les Rotours,105,équipements,Services aux particuliers,2.0,Flers,0.2399,0.0,32.4
+Les Rotours,105,équipements,Services aux particuliers,2.0,Argentan,0.2994,0.0,25.9
+Les Rotours,105,équipements,Services aux particuliers,2.0,Falaise,0.4607,1.0,18.4
+Sainte-Croix-sur-Orne,59,équipements,Services aux particuliers,2.0,Flers,0.3423,0.3051,29.0
+Sainte-Croix-sur-Orne,59,équipements,Services aux particuliers,2.0,Argentan,0.2951,0.0169,28.7
+Sainte-Croix-sur-Orne,59,équipements,Services aux particuliers,2.0,Falaise,0.3626,0.678,22.9
+La Fresnaye-au-Sauvage,158,équipements,Services aux particuliers,2.0,Flers,0.3301,0.0,25.5
+La Fresnaye-au-Sauvage,158,équipements,Services aux particuliers,2.0,Argentan,0.4452,1.0,20.4
+La Fresnaye-au-Sauvage,158,équipements,Services aux particuliers,2.0,Falaise,0.2247,0.0,25.1
+Rabodanges,153,équipements,Services aux particuliers,2.0,Flers,0.2357,0.0,33.5
+Rabodanges,153,équipements,Services aux particuliers,2.0,Argentan,0.2659,0.0,29.0
+Rabodanges,153,équipements,Services aux particuliers,2.0,Falaise,0.4984,1.0,18.8
+Saint-Aubert-sur-Orne,111,équipements,Services aux particuliers,2.0,Flers,0.3969,0.9279,30.4
+Saint-Aubert-sur-Orne,111,équipements,Services aux particuliers,2.0,Argentan,0.2943,0.0,32.7
+Saint-Aubert-sur-Orne,111,équipements,Services aux particuliers,2.0,Falaise,0.3088,0.0721,28.7
+La Forêt-Auvray,204,équipements,Services aux particuliers,2.0,Flers,0.4451,0.9706,28.4
+La Forêt-Auvray,204,équipements,Services aux particuliers,2.0,Argentan,0.2425,0.0,35.6
+La Forêt-Auvray,204,équipements,Services aux particuliers,2.0,Falaise,0.3124,0.0294,27.6
+Chênedouit,143,équipements,Services aux particuliers,2.0,Flers,0.4869,1.0,24.2
+Chênedouit,143,équipements,Services aux particuliers,2.0,Argentan,0.2793,0.0,29.3
+Chênedouit,143,équipements,Services aux particuliers,2.0,Falaise,0.2338,0.0,28.7
+Putanges-Pont-Écrepin,676,population,Toutes familles,2.0,Flers,0.2638,0.0,28.7
+Putanges-Pont-Écrepin,676,population,Toutes familles,2.0,Argentan,0.417,0.9749,22.2
+Putanges-Pont-Écrepin,676,population,Toutes familles,2.0,Falaise,0.3193,0.0251,19.1
+Ménil-Jean,89,population,Toutes familles,2.0,Flers,0.3055,0.0,27.9
+Ménil-Jean,89,population,Toutes familles,2.0,Argentan,0.5103,1.0,21.4
+Ménil-Jean,89,population,Toutes familles,2.0,Falaise,0.1842,0.0,26.4
+Les Rotours,105,population,Toutes familles,2.0,Flers,0.2568,0.0,32.4
+Les Rotours,105,population,Toutes familles,2.0,Argentan,0.3539,0.0095,25.9
+Les Rotours,105,population,Toutes familles,2.0,Falaise,0.3893,0.9905,18.4
+Sainte-Croix-sur-Orne,59,population,Toutes familles,2.0,Flers,0.3588,0.7119,29.0
+Sainte-Croix-sur-Orne,59,population,Toutes familles,2.0,Argentan,0.3413,0.2203,28.7
+Sainte-Croix-sur-Orne,59,population,Toutes familles,2.0,Falaise,0.3,0.0678,22.9
+La Fresnaye-au-Sauvage,158,population,Toutes familles,2.0,Flers,0.3305,0.0,25.5
+La Fresnaye-au-Sauvage,158,population,Toutes familles,2.0,Argentan,0.4916,1.0,20.4
+La Fresnaye-au-Sauvage,158,population,Toutes familles,2.0,Falaise,0.178,0.0,25.1
+Rabodanges,153,population,Toutes familles,2.0,Flers,0.2555,0.0,33.5
+Rabodanges,153,population,Toutes familles,2.0,Argentan,0.318,0.0,29.0
+Rabodanges,153,population,Toutes familles,2.0,Falaise,0.4264,1.0,18.8
+Saint-Aubert-sur-Orne,111,population,Toutes familles,2.0,Flers,0.4109,0.955,30.4
+Saint-Aubert-sur-Orne,111,population,Toutes familles,2.0,Argentan,0.3364,0.0,32.7
+Saint-Aubert-sur-Orne,111,population,Toutes familles,2.0,Falaise,0.2527,0.045,28.7
+La Forêt-Auvray,204,population,Toutes familles,2.0,Flers,0.4639,1.0,28.4
+La Forêt-Auvray,204,population,Toutes familles,2.0,Argentan,0.2788,0.0,35.6
+La Forêt-Auvray,204,population,Toutes familles,2.0,Falaise,0.2573,0.0,27.6
+Chênedouit,143,population,Toutes familles,2.0,Flers,0.497,1.0,24.2
+Chênedouit,143,population,Toutes familles,2.0,Argentan,0.3147,0.0,29.3
+Chênedouit,143,population,Toutes familles,2.0,Falaise,0.1883,0.0,28.7

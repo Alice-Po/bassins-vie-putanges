@@ -1,271 +1,271 @@
-commune_deleguee,mesure,famille,beta,pole_dominant,probabilite_pole_dominant,probabilite_bourg,indice_emprise,part_adresses_dominant_egal_plus_proche
-Putanges-Pont-Écrepin,équipements,Commerces,1.5,Caen et sa banlieue,0.259,0.236,0.764,0.685
-Ménil-Jean,équipements,Commerces,1.5,Caen et sa banlieue,0.287,0.056,0.944,0.0
-Les Rotours,équipements,Commerces,1.5,Caen et sa banlieue,0.342,0.079,0.921,0.0
-Sainte-Croix-sur-Orne,équipements,Commerces,1.5,Caen et sa banlieue,0.33,0.053,0.947,0.0
-La Fresnaye-au-Sauvage,équipements,Commerces,1.5,Caen et sa banlieue,0.261,0.073,0.927,0.019
-Rabodanges,équipements,Commerces,1.5,Caen et sa banlieue,0.372,0.038,0.962,0.0
-Saint-Aubert-sur-Orne,équipements,Commerces,1.5,Caen et sa banlieue,0.337,0.032,0.968,0.0
-La Forêt-Auvray,équipements,Commerces,1.5,Caen et sa banlieue,0.343,0.022,0.978,0.0
-Chênedouit,équipements,Commerces,1.5,Caen et sa banlieue,0.283,0.038,0.962,0.0
-Putanges-Pont-Écrepin,équipements,Commerces,2.0,Putanges-Pont-Écrepin,0.518,0.518,0.482,0.954
-Ménil-Jean,équipements,Commerces,2.0,Caen et sa banlieue,0.203,0.108,0.892,0.022
-Les Rotours,équipements,Commerces,2.0,Caen et sa banlieue,0.254,0.17,0.83,0.248
-Sainte-Croix-sur-Orne,équipements,Commerces,2.0,Caen et sa banlieue,0.252,0.103,0.897,0.0
-La Fresnaye-au-Sauvage,équipements,Commerces,2.0,Argentan,0.173,0.15,0.85,0.203
-Rabodanges,équipements,Commerces,2.0,Caen et sa banlieue,0.302,0.068,0.932,0.0
-Saint-Aubert-sur-Orne,équipements,Commerces,2.0,Caen et sa banlieue,0.266,0.054,0.946,0.0
-La Forêt-Auvray,équipements,Commerces,2.0,Caen et sa banlieue,0.275,0.034,0.966,0.0
-Chênedouit,équipements,Commerces,2.0,Flers,0.208,0.066,0.934,0.0
-Putanges-Pont-Écrepin,équipements,Commerces,2.5,Putanges-Pont-Écrepin,0.769,0.769,0.231,0.993
-Ménil-Jean,équipements,Commerces,2.5,Argentan,0.201,0.191,0.809,0.348
-Les Rotours,équipements,Commerces,2.5,Putanges-Pont-Écrepin,0.313,0.313,0.687,0.752
-Sainte-Croix-sur-Orne,équipements,Commerces,2.5,Putanges-Pont-Écrepin,0.187,0.187,0.813,0.39
-La Fresnaye-au-Sauvage,équipements,Commerces,2.5,Putanges-Pont-Écrepin,0.259,0.259,0.741,0.595
-Rabodanges,équipements,Commerces,2.5,Falaise,0.255,0.116,0.884,0.0
-Saint-Aubert-sur-Orne,équipements,Commerces,2.5,Caen et sa banlieue,0.202,0.088,0.912,0.0
-La Forêt-Auvray,équipements,Commerces,2.5,Caen et sa banlieue,0.213,0.05,0.95,0.0
-Chênedouit,équipements,Commerces,2.5,Flers,0.213,0.108,0.892,0.091
-Putanges-Pont-Écrepin,équipements,Commerces,3.0,Putanges-Pont-Écrepin,0.901,0.901,0.099,1.0
-Ménil-Jean,équipements,Commerces,3.0,Putanges-Pont-Écrepin,0.303,0.303,0.697,0.719
-Les Rotours,équipements,Commerces,3.0,Putanges-Pont-Écrepin,0.483,0.483,0.517,1.0
-Sainte-Croix-sur-Orne,équipements,Commerces,3.0,Putanges-Pont-Écrepin,0.305,0.305,0.695,0.949
-La Fresnaye-au-Sauvage,équipements,Commerces,3.0,Putanges-Pont-Écrepin,0.384,0.384,0.616,0.848
-Rabodanges,équipements,Commerces,3.0,Falaise,0.292,0.185,0.815,0.15
-Saint-Aubert-sur-Orne,équipements,Commerces,3.0,Flers,0.174,0.136,0.864,0.171
-La Forêt-Auvray,équipements,Commerces,3.0,Flers,0.219,0.07,0.93,0.0
-Chênedouit,équipements,Commerces,3.0,Flers,0.202,0.162,0.838,0.559
-Putanges-Pont-Écrepin,équipements,Commerces,5.0,Putanges-Pont-Écrepin,0.995,0.995,0.005,1.0
-Ménil-Jean,équipements,Commerces,5.0,Putanges-Pont-Écrepin,0.738,0.738,0.262,1.0
-Les Rotours,équipements,Commerces,5.0,Putanges-Pont-Écrepin,0.907,0.907,0.093,1.0
-Sainte-Croix-sur-Orne,équipements,Commerces,5.0,Putanges-Pont-Écrepin,0.788,0.788,0.212,1.0
-La Fresnaye-au-Sauvage,équipements,Commerces,5.0,Putanges-Pont-Écrepin,0.753,0.753,0.247,1.0
-Rabodanges,équipements,Commerces,5.0,Putanges-Pont-Écrepin,0.579,0.579,0.421,0.941
-Saint-Aubert-sur-Orne,équipements,Commerces,5.0,Putanges-Pont-Écrepin,0.443,0.443,0.557,0.982
-La Forêt-Auvray,équipements,Commerces,5.0,Putanges-Pont-Écrepin,0.2,0.2,0.8,0.407
-Chênedouit,équipements,Commerces,5.0,Briouze,0.401,0.386,0.614,0.909
-Putanges-Pont-Écrepin,équipements,Commerces,10.0,Putanges-Pont-Écrepin,1.0,1.0,0.0,1.0
-Ménil-Jean,équipements,Commerces,10.0,Putanges-Pont-Écrepin,0.978,0.978,0.022,1.0
-Les Rotours,équipements,Commerces,10.0,Putanges-Pont-Écrepin,0.999,0.999,0.001,1.0
-Sainte-Croix-sur-Orne,équipements,Commerces,10.0,Putanges-Pont-Écrepin,0.991,0.991,0.009,1.0
-La Fresnaye-au-Sauvage,équipements,Commerces,10.0,Putanges-Pont-Écrepin,0.938,0.938,0.062,1.0
-Rabodanges,équipements,Commerces,10.0,Putanges-Pont-Écrepin,0.97,0.97,0.03,1.0
-Saint-Aubert-sur-Orne,équipements,Commerces,10.0,Putanges-Pont-Écrepin,0.892,0.892,0.108,1.0
-La Forêt-Auvray,équipements,Commerces,10.0,Putanges-Pont-Écrepin,0.538,0.538,0.462,0.99
-Chênedouit,équipements,Commerces,10.0,Putanges-Pont-Écrepin,0.507,0.507,0.493,0.937
-Putanges-Pont-Écrepin,équipements,Santé,1.5,Putanges-Pont-Écrepin,0.342,0.342,0.658,0.72
-Ménil-Jean,équipements,Santé,1.5,Caen et sa banlieue,0.382,0.093,0.907,0.0
-Les Rotours,équipements,Santé,1.5,Caen et sa banlieue,0.429,0.125,0.875,0.0
-Sainte-Croix-sur-Orne,équipements,Santé,1.5,Caen et sa banlieue,0.429,0.086,0.914,0.0
-La Fresnaye-au-Sauvage,équipements,Santé,1.5,Caen et sa banlieue,0.348,0.121,0.879,0.032
-Rabodanges,équipements,Santé,1.5,Caen et sa banlieue,0.475,0.061,0.939,0.0
-Saint-Aubert-sur-Orne,équipements,Santé,1.5,Caen et sa banlieue,0.444,0.053,0.947,0.0
-La Forêt-Auvray,équipements,Santé,1.5,Caen et sa banlieue,0.456,0.037,0.963,0.0
-Chênedouit,équipements,Santé,1.5,Caen et sa banlieue,0.384,0.065,0.935,0.0
-Putanges-Pont-Écrepin,équipements,Santé,2.0,Putanges-Pont-Écrepin,0.646,0.646,0.354,0.967
-Ménil-Jean,équipements,Santé,2.0,Caen et sa banlieue,0.271,0.179,0.821,0.124
-Les Rotours,équipements,Santé,2.0,Caen et sa banlieue,0.31,0.256,0.744,0.324
-Sainte-Croix-sur-Orne,équipements,Santé,2.0,Caen et sa banlieue,0.326,0.167,0.833,0.017
-La Fresnaye-au-Sauvage,équipements,Santé,2.0,Putanges-Pont-Écrepin,0.235,0.235,0.765,0.329
-Rabodanges,équipements,Santé,2.0,Caen et sa banlieue,0.388,0.111,0.889,0.0
-Saint-Aubert-sur-Orne,équipements,Santé,2.0,Caen et sa banlieue,0.357,0.091,0.909,0.0
-La Forêt-Auvray,équipements,Santé,2.0,Caen et sa banlieue,0.374,0.058,0.942,0.0
-Chênedouit,équipements,Santé,2.0,Caen et sa banlieue,0.278,0.115,0.885,0.0
-Putanges-Pont-Écrepin,équipements,Santé,2.5,Putanges-Pont-Écrepin,0.85,0.85,0.15,1.0
-Ménil-Jean,équipements,Santé,2.5,Putanges-Pont-Écrepin,0.303,0.303,0.697,0.787
-Les Rotours,équipements,Santé,2.5,Putanges-Pont-Écrepin,0.435,0.435,0.565,0.905
-Sainte-Croix-sur-Orne,équipements,Santé,2.5,Putanges-Pont-Écrepin,0.29,0.29,0.71,0.763
-La Fresnaye-au-Sauvage,équipements,Santé,2.5,Putanges-Pont-Écrepin,0.38,0.38,0.62,0.93
-Rabodanges,équipements,Santé,2.5,Caen et sa banlieue,0.296,0.186,0.814,0.078
-Saint-Aubert-sur-Orne,équipements,Santé,2.5,Caen et sa banlieue,0.271,0.148,0.852,0.063
-La Forêt-Auvray,équipements,Santé,2.5,Caen et sa banlieue,0.295,0.087,0.913,0.0
-Chênedouit,équipements,Santé,2.5,Putanges-Pont-Écrepin,0.184,0.184,0.816,0.524
-Putanges-Pont-Écrepin,équipements,Santé,3.0,Putanges-Pont-Écrepin,0.94,0.94,0.06,1.0
-Ménil-Jean,équipements,Santé,3.0,Putanges-Pont-Écrepin,0.445,0.445,0.555,0.921
-Les Rotours,équipements,Santé,3.0,Putanges-Pont-Écrepin,0.612,0.612,0.388,1.0
-Sainte-Croix-sur-Orne,équipements,Santé,3.0,Putanges-Pont-Écrepin,0.441,0.441,0.559,1.0
-La Fresnaye-au-Sauvage,équipements,Santé,3.0,Putanges-Pont-Écrepin,0.522,0.522,0.478,0.987
-Rabodanges,équipements,Santé,3.0,Putanges-Pont-Écrepin,0.286,0.286,0.714,0.68
-Saint-Aubert-sur-Orne,équipements,Santé,3.0,Putanges-Pont-Écrepin,0.225,0.225,0.775,0.514
-La Forêt-Auvray,équipements,Santé,3.0,Caen et sa banlieue,0.222,0.123,0.877,0.127
-Chênedouit,équipements,Santé,3.0,Putanges-Pont-Écrepin,0.264,0.264,0.736,0.951
-Putanges-Pont-Écrepin,équipements,Santé,5.0,Putanges-Pont-Écrepin,0.997,0.997,0.003,1.0
-Ménil-Jean,équipements,Santé,5.0,Putanges-Pont-Écrepin,0.839,0.839,0.161,1.0
-Les Rotours,équipements,Santé,5.0,Putanges-Pont-Écrepin,0.947,0.947,0.053,1.0
-Sainte-Croix-sur-Orne,équipements,Santé,5.0,Putanges-Pont-Écrepin,0.87,0.87,0.13,1.0
-La Fresnaye-au-Sauvage,équipements,Santé,5.0,Putanges-Pont-Écrepin,0.837,0.837,0.163,1.0
-Rabodanges,équipements,Santé,5.0,Putanges-Pont-Écrepin,0.712,0.712,0.288,1.0
-Saint-Aubert-sur-Orne,équipements,Santé,5.0,Putanges-Pont-Écrepin,0.593,0.593,0.407,1.0
-La Forêt-Auvray,équipements,Santé,5.0,Putanges-Pont-Écrepin,0.317,0.317,0.683,0.971
-Chênedouit,équipements,Santé,5.0,Putanges-Pont-Écrepin,0.504,0.504,0.496,0.958
-Putanges-Pont-Écrepin,équipements,Santé,10.0,Putanges-Pont-Écrepin,1.0,1.0,0.0,1.0
-Ménil-Jean,équipements,Santé,10.0,Putanges-Pont-Écrepin,0.989,0.989,0.011,1.0
-Les Rotours,équipements,Santé,10.0,Putanges-Pont-Écrepin,1.0,1.0,0.0,1.0
-Sainte-Croix-sur-Orne,équipements,Santé,10.0,Putanges-Pont-Écrepin,0.995,0.995,0.005,1.0
-La Fresnaye-au-Sauvage,équipements,Santé,10.0,Putanges-Pont-Écrepin,0.96,0.96,0.04,1.0
-Rabodanges,équipements,Santé,10.0,Putanges-Pont-Écrepin,0.984,0.984,0.016,1.0
-Saint-Aubert-sur-Orne,équipements,Santé,10.0,Putanges-Pont-Écrepin,0.932,0.932,0.068,1.0
-La Forêt-Auvray,équipements,Santé,10.0,Putanges-Pont-Écrepin,0.651,0.651,0.349,1.0
-Chênedouit,équipements,Santé,10.0,Putanges-Pont-Écrepin,0.578,0.578,0.422,1.0
-Putanges-Pont-Écrepin,équipements,"Sports, loisirs, culture",1.5,Putanges-Pont-Écrepin,0.51,0.51,0.49,0.973
-Ménil-Jean,équipements,"Sports, loisirs, culture",1.5,Caen et sa banlieue,0.22,0.168,0.832,0.135
-Les Rotours,équipements,"Sports, loisirs, culture",1.5,Caen et sa banlieue,0.251,0.227,0.773,0.362
-Sainte-Croix-sur-Orne,équipements,"Sports, loisirs, culture",1.5,Caen et sa banlieue,0.255,0.161,0.839,0.051
-La Fresnaye-au-Sauvage,équipements,"Sports, loisirs, culture",1.5,Putanges-Pont-Écrepin,0.208,0.208,0.792,0.367
-Rabodanges,équipements,"Sports, loisirs, culture",1.5,Caen et sa banlieue,0.297,0.121,0.879,0.0
-Saint-Aubert-sur-Orne,équipements,"Sports, loisirs, culture",1.5,Caen et sa banlieue,0.271,0.102,0.898,0.0
-La Forêt-Auvray,équipements,"Sports, loisirs, culture",1.5,Caen et sa banlieue,0.283,0.073,0.927,0.0
-Chênedouit,équipements,"Sports, loisirs, culture",1.5,Caen et sa banlieue,0.223,0.12,0.88,0.0
-Putanges-Pont-Écrepin,équipements,"Sports, loisirs, culture",2.0,Putanges-Pont-Écrepin,0.772,0.772,0.228,1.0
-Ménil-Jean,équipements,"Sports, loisirs, culture",2.0,Putanges-Pont-Écrepin,0.286,0.286,0.714,0.82
-Les Rotours,équipements,"Sports, loisirs, culture",2.0,Putanges-Pont-Écrepin,0.4,0.4,0.6,1.0
-Sainte-Croix-sur-Orne,équipements,"Sports, loisirs, culture",2.0,Putanges-Pont-Écrepin,0.279,0.279,0.721,0.949
-La Fresnaye-au-Sauvage,équipements,"Sports, loisirs, culture",2.0,Putanges-Pont-Écrepin,0.349,0.349,0.651,0.962
-Rabodanges,équipements,"Sports, loisirs, culture",2.0,Caen et sa banlieue,0.224,0.201,0.799,0.307
-Saint-Aubert-sur-Orne,équipements,"Sports, loisirs, culture",2.0,Caen et sa banlieue,0.2,0.161,0.839,0.261
-La Forêt-Auvray,équipements,"Sports, loisirs, culture",2.0,Caen et sa banlieue,0.216,0.105,0.895,0.005
-Chênedouit,équipements,"Sports, loisirs, culture",2.0,Putanges-Pont-Écrepin,0.189,0.189,0.811,0.566
-Putanges-Pont-Écrepin,équipements,"Sports, loisirs, culture",2.5,Putanges-Pont-Écrepin,0.908,0.908,0.092,1.0
-Ménil-Jean,équipements,"Sports, loisirs, culture",2.5,Putanges-Pont-Écrepin,0.427,0.427,0.573,0.989
-Les Rotours,équipements,"Sports, loisirs, culture",2.5,Putanges-Pont-Écrepin,0.583,0.583,0.417,1.0
-Sainte-Croix-sur-Orne,équipements,"Sports, loisirs, culture",2.5,Putanges-Pont-Écrepin,0.426,0.426,0.574,1.0
-La Fresnaye-au-Sauvage,équipements,"Sports, loisirs, culture",2.5,Putanges-Pont-Écrepin,0.496,0.496,0.504,0.994
-Rabodanges,équipements,"Sports, loisirs, culture",2.5,Putanges-Pont-Écrepin,0.306,0.306,0.694,0.941
-Saint-Aubert-sur-Orne,équipements,"Sports, loisirs, culture",2.5,Putanges-Pont-Écrepin,0.238,0.238,0.762,0.982
-La Forêt-Auvray,équipements,"Sports, loisirs, culture",2.5,Caen et sa banlieue,0.158,0.145,0.855,0.289
-Chênedouit,équipements,"Sports, loisirs, culture",2.5,Putanges-Pont-Écrepin,0.272,0.272,0.728,0.65
-Putanges-Pont-Écrepin,équipements,"Sports, loisirs, culture",3.0,Putanges-Pont-Écrepin,0.963,0.963,0.037,1.0
-Ménil-Jean,équipements,"Sports, loisirs, culture",3.0,Putanges-Pont-Écrepin,0.565,0.565,0.435,1.0
-Les Rotours,équipements,"Sports, loisirs, culture",3.0,Putanges-Pont-Écrepin,0.734,0.734,0.266,1.0
-Sainte-Croix-sur-Orne,équipements,"Sports, loisirs, culture",3.0,Putanges-Pont-Écrepin,0.575,0.575,0.425,1.0
-La Fresnaye-au-Sauvage,équipements,"Sports, loisirs, culture",3.0,Putanges-Pont-Écrepin,0.624,0.624,0.376,1.0
-Rabodanges,équipements,"Sports, loisirs, culture",3.0,Putanges-Pont-Écrepin,0.427,0.427,0.573,1.0
-Saint-Aubert-sur-Orne,équipements,"Sports, loisirs, culture",3.0,Putanges-Pont-Écrepin,0.329,0.329,0.671,1.0
-La Forêt-Auvray,équipements,"Sports, loisirs, culture",3.0,Putanges-Pont-Écrepin,0.191,0.191,0.809,0.887
-Chênedouit,équipements,"Sports, loisirs, culture",3.0,Putanges-Pont-Écrepin,0.356,0.356,0.644,0.65
-Putanges-Pont-Écrepin,équipements,"Sports, loisirs, culture",5.0,Putanges-Pont-Écrepin,0.998,0.998,0.002,1.0
-Ménil-Jean,équipements,"Sports, loisirs, culture",5.0,Putanges-Pont-Écrepin,0.88,0.88,0.12,1.0
-Les Rotours,équipements,"Sports, loisirs, culture",5.0,Putanges-Pont-Écrepin,0.967,0.967,0.033,1.0
-Sainte-Croix-sur-Orne,équipements,"Sports, loisirs, culture",5.0,Putanges-Pont-Écrepin,0.909,0.909,0.091,1.0
-La Fresnaye-au-Sauvage,équipements,"Sports, loisirs, culture",5.0,Putanges-Pont-Écrepin,0.872,0.872,0.128,1.0
-Rabodanges,équipements,"Sports, loisirs, culture",5.0,Putanges-Pont-Écrepin,0.809,0.809,0.191,1.0
-Saint-Aubert-sur-Orne,équipements,"Sports, loisirs, culture",5.0,Putanges-Pont-Écrepin,0.672,0.672,0.328,1.0
-La Forêt-Auvray,équipements,"Sports, loisirs, culture",5.0,Putanges-Pont-Écrepin,0.384,0.384,0.616,0.966
-Chênedouit,équipements,"Sports, loisirs, culture",5.0,Putanges-Pont-Écrepin,0.566,0.566,0.434,0.748
-Putanges-Pont-Écrepin,équipements,"Sports, loisirs, culture",10.0,Putanges-Pont-Écrepin,1.0,1.0,0.0,1.0
-Ménil-Jean,équipements,"Sports, loisirs, culture",10.0,Putanges-Pont-Écrepin,0.991,0.991,0.009,1.0
-Les Rotours,équipements,"Sports, loisirs, culture",10.0,Putanges-Pont-Écrepin,1.0,1.0,0.0,1.0
-Sainte-Croix-sur-Orne,équipements,"Sports, loisirs, culture",10.0,Putanges-Pont-Écrepin,0.996,0.996,0.004,1.0
-La Fresnaye-au-Sauvage,équipements,"Sports, loisirs, culture",10.0,Putanges-Pont-Écrepin,0.969,0.969,0.031,1.0
-Rabodanges,équipements,"Sports, loisirs, culture",10.0,Putanges-Pont-Écrepin,0.991,0.991,0.009,1.0
-Saint-Aubert-sur-Orne,équipements,"Sports, loisirs, culture",10.0,Putanges-Pont-Écrepin,0.946,0.946,0.054,1.0
-La Forêt-Auvray,équipements,"Sports, loisirs, culture",10.0,Putanges-Pont-Écrepin,0.665,0.665,0.335,1.0
-Chênedouit,équipements,"Sports, loisirs, culture",10.0,Putanges-Pont-Écrepin,0.617,0.617,0.383,0.958
-Putanges-Pont-Écrepin,équipements,Services aux particuliers,1.5,Putanges-Pont-Écrepin,0.45,0.45,0.55,0.926
-Ménil-Jean,équipements,Services aux particuliers,1.5,Caen et sa banlieue,0.316,0.138,0.862,0.022
-Les Rotours,équipements,Services aux particuliers,1.5,Caen et sa banlieue,0.358,0.186,0.814,0.019
-Sainte-Croix-sur-Orne,équipements,Services aux particuliers,1.5,Caen et sa banlieue,0.36,0.13,0.87,0.0
-La Fresnaye-au-Sauvage,équipements,Services aux particuliers,1.5,Caen et sa banlieue,0.282,0.174,0.826,0.095
-Rabodanges,équipements,Services aux particuliers,1.5,Caen et sa banlieue,0.412,0.096,0.904,0.0
-Saint-Aubert-sur-Orne,équipements,Services aux particuliers,1.5,Caen et sa banlieue,0.378,0.081,0.919,0.0
-La Forêt-Auvray,équipements,Services aux particuliers,1.5,Caen et sa banlieue,0.39,0.057,0.943,0.0
-Chênedouit,équipements,Services aux particuliers,1.5,Caen et sa banlieue,0.319,0.098,0.902,0.0
-Putanges-Pont-Écrepin,équipements,Services aux particuliers,2.0,Putanges-Pont-Écrepin,0.736,0.736,0.264,0.988
-Ménil-Jean,équipements,Services aux particuliers,2.0,Putanges-Pont-Écrepin,0.248,0.248,0.752,0.663
-Les Rotours,équipements,Services aux particuliers,2.0,Putanges-Pont-Écrepin,0.35,0.35,0.65,0.648
-Sainte-Croix-sur-Orne,équipements,Services aux particuliers,2.0,Caen et sa banlieue,0.259,0.238,0.762,0.254
-La Fresnaye-au-Sauvage,équipements,Services aux particuliers,2.0,Putanges-Pont-Écrepin,0.311,0.311,0.689,0.829
-Rabodanges,équipements,Services aux particuliers,2.0,Caen et sa banlieue,0.325,0.167,0.833,0.0
-Saint-Aubert-sur-Orne,équipements,Services aux particuliers,2.0,Caen et sa banlieue,0.292,0.134,0.866,0.0
-La Forêt-Auvray,équipements,Services aux particuliers,2.0,Caen et sa banlieue,0.31,0.086,0.914,0.0
-Chênedouit,équipements,Services aux particuliers,2.0,Caen et sa banlieue,0.219,0.163,0.837,0.154
-Putanges-Pont-Écrepin,équipements,Services aux particuliers,2.5,Putanges-Pont-Écrepin,0.894,0.894,0.106,1.0
-Ménil-Jean,équipements,Services aux particuliers,2.5,Putanges-Pont-Écrepin,0.388,0.388,0.612,1.0
-Les Rotours,équipements,Services aux particuliers,2.5,Putanges-Pont-Écrepin,0.54,0.54,0.46,1.0
-Sainte-Croix-sur-Orne,équipements,Services aux particuliers,2.5,Putanges-Pont-Écrepin,0.383,0.383,0.617,1.0
-La Fresnaye-au-Sauvage,équipements,Services aux particuliers,2.5,Putanges-Pont-Écrepin,0.462,0.462,0.538,0.994
-Rabodanges,équipements,Services aux particuliers,2.5,Putanges-Pont-Écrepin,0.267,0.267,0.733,0.712
-Saint-Aubert-sur-Orne,équipements,Services aux particuliers,2.5,Caen et sa banlieue,0.212,0.208,0.792,0.468
-La Forêt-Auvray,équipements,Services aux particuliers,2.5,Caen et sa banlieue,0.236,0.124,0.876,0.059
-Chênedouit,équipements,Services aux particuliers,2.5,Putanges-Pont-Écrepin,0.245,0.245,0.755,0.643
-Putanges-Pont-Écrepin,équipements,Services aux particuliers,3.0,Putanges-Pont-Écrepin,0.958,0.958,0.042,1.0
-Ménil-Jean,équipements,Services aux particuliers,3.0,Putanges-Pont-Écrepin,0.531,0.531,0.469,1.0
-Les Rotours,équipements,Services aux particuliers,3.0,Putanges-Pont-Écrepin,0.704,0.704,0.296,1.0
-Sainte-Croix-sur-Orne,équipements,Services aux particuliers,3.0,Putanges-Pont-Écrepin,0.539,0.539,0.461,1.0
-La Fresnaye-au-Sauvage,équipements,Services aux particuliers,3.0,Putanges-Pont-Écrepin,0.598,0.598,0.402,1.0
-Rabodanges,équipements,Services aux particuliers,3.0,Putanges-Pont-Écrepin,0.388,0.388,0.612,0.967
-Saint-Aubert-sur-Orne,équipements,Services aux particuliers,3.0,Putanges-Pont-Écrepin,0.298,0.298,0.702,0.982
-La Forêt-Auvray,équipements,Services aux particuliers,3.0,Caen et sa banlieue,0.171,0.169,0.831,0.363
-Chênedouit,équipements,Services aux particuliers,3.0,Putanges-Pont-Écrepin,0.334,0.334,0.666,0.65
-Putanges-Pont-Écrepin,équipements,Services aux particuliers,5.0,Putanges-Pont-Écrepin,0.998,0.998,0.002,1.0
-Ménil-Jean,équipements,Services aux particuliers,5.0,Putanges-Pont-Écrepin,0.868,0.868,0.132,1.0
-Les Rotours,équipements,Services aux particuliers,5.0,Putanges-Pont-Écrepin,0.965,0.965,0.035,1.0
-Sainte-Croix-sur-Orne,équipements,Services aux particuliers,5.0,Putanges-Pont-Écrepin,0.905,0.905,0.095,1.0
-La Fresnaye-au-Sauvage,équipements,Services aux particuliers,5.0,Putanges-Pont-Écrepin,0.867,0.867,0.133,1.0
-Rabodanges,équipements,Services aux particuliers,5.0,Putanges-Pont-Écrepin,0.798,0.798,0.202,1.0
-Saint-Aubert-sur-Orne,équipements,Services aux particuliers,5.0,Putanges-Pont-Écrepin,0.664,0.664,0.336,1.0
-La Forêt-Auvray,équipements,Services aux particuliers,5.0,Putanges-Pont-Écrepin,0.376,0.376,0.624,1.0
-Chênedouit,équipements,Services aux particuliers,5.0,Putanges-Pont-Écrepin,0.569,0.569,0.431,0.685
-Putanges-Pont-Écrepin,équipements,Services aux particuliers,10.0,Putanges-Pont-Écrepin,1.0,1.0,0.0,1.0
-Ménil-Jean,équipements,Services aux particuliers,10.0,Putanges-Pont-Écrepin,0.989,0.989,0.011,1.0
-Les Rotours,équipements,Services aux particuliers,10.0,Putanges-Pont-Écrepin,1.0,1.0,0.0,1.0
-Sainte-Croix-sur-Orne,équipements,Services aux particuliers,10.0,Putanges-Pont-Écrepin,0.996,0.996,0.004,1.0
-La Fresnaye-au-Sauvage,équipements,Services aux particuliers,10.0,Putanges-Pont-Écrepin,0.97,0.97,0.03,1.0
-Rabodanges,équipements,Services aux particuliers,10.0,Putanges-Pont-Écrepin,0.991,0.991,0.009,1.0
-Saint-Aubert-sur-Orne,équipements,Services aux particuliers,10.0,Putanges-Pont-Écrepin,0.949,0.949,0.051,1.0
-La Forêt-Auvray,équipements,Services aux particuliers,10.0,Putanges-Pont-Écrepin,0.681,0.681,0.319,1.0
-Chênedouit,équipements,Services aux particuliers,10.0,Putanges-Pont-Écrepin,0.627,0.627,0.373,0.951
-Putanges-Pont-Écrepin,population,Toutes familles,1.5,Putanges-Pont-Écrepin,0.381,0.381,0.619,0.827
-Ménil-Jean,population,Toutes familles,1.5,Caen et sa banlieue,0.338,0.106,0.894,0.0
-Les Rotours,population,Toutes familles,1.5,Caen et sa banlieue,0.39,0.146,0.854,0.0
-Sainte-Croix-sur-Orne,population,Toutes familles,1.5,Caen et sa banlieue,0.385,0.1,0.9,0.0
-La Fresnaye-au-Sauvage,population,Toutes familles,1.5,Caen et sa banlieue,0.305,0.137,0.863,0.044
-Rabodanges,population,Toutes familles,1.5,Caen et sa banlieue,0.438,0.073,0.927,0.0
-Saint-Aubert-sur-Orne,population,Toutes familles,1.5,Caen et sa banlieue,0.396,0.061,0.939,0.0
-La Forêt-Auvray,population,Toutes familles,1.5,Caen et sa banlieue,0.405,0.043,0.957,0.0
-Chênedouit,population,Toutes familles,1.5,Caen et sa banlieue,0.335,0.074,0.926,0.0
-Putanges-Pont-Écrepin,population,Toutes familles,2.0,Putanges-Pont-Écrepin,0.681,0.681,0.319,0.981
-Ménil-Jean,population,Toutes familles,2.0,Caen et sa banlieue,0.233,0.199,0.801,0.27
-Les Rotours,population,Toutes familles,2.0,Putanges-Pont-Écrepin,0.292,0.292,0.708,0.448
-Sainte-Croix-sur-Orne,population,Toutes familles,2.0,Caen et sa banlieue,0.286,0.19,0.81,0.085
-La Fresnaye-au-Sauvage,population,Toutes familles,2.0,Putanges-Pont-Écrepin,0.257,0.257,0.743,0.652
-Rabodanges,population,Toutes familles,2.0,Caen et sa banlieue,0.355,0.131,0.869,0.0
-Saint-Aubert-sur-Orne,population,Toutes familles,2.0,Caen et sa banlieue,0.312,0.103,0.897,0.0
-La Forêt-Auvray,population,Toutes familles,2.0,Caen et sa banlieue,0.325,0.065,0.935,0.0
-Chênedouit,population,Toutes familles,2.0,Caen et sa banlieue,0.236,0.126,0.874,0.014
-Putanges-Pont-Écrepin,population,Toutes familles,2.5,Putanges-Pont-Écrepin,0.868,0.868,0.132,1.0
-Ménil-Jean,population,Toutes familles,2.5,Putanges-Pont-Écrepin,0.327,0.327,0.673,0.809
-Les Rotours,population,Toutes familles,2.5,Putanges-Pont-Écrepin,0.479,0.479,0.521,0.99
-Sainte-Croix-sur-Orne,population,Toutes familles,2.5,Putanges-Pont-Écrepin,0.321,0.321,0.679,0.898
-La Fresnaye-au-Sauvage,population,Toutes familles,2.5,Putanges-Pont-Écrepin,0.403,0.403,0.597,0.962
-Rabodanges,population,Toutes familles,2.5,Caen et sa banlieue,0.269,0.218,0.782,0.196
-Saint-Aubert-sur-Orne,population,Toutes familles,2.5,Caen et sa banlieue,0.232,0.164,0.836,0.162
-La Forêt-Auvray,population,Toutes familles,2.5,Caen et sa banlieue,0.25,0.095,0.905,0.0
-Chênedouit,population,Toutes familles,2.5,Putanges-Pont-Écrepin,0.197,0.197,0.803,0.552
-Putanges-Pont-Écrepin,population,Toutes familles,3.0,Putanges-Pont-Écrepin,0.948,0.948,0.052,1.0
-Ménil-Jean,population,Toutes familles,3.0,Putanges-Pont-Écrepin,0.469,0.469,0.531,0.933
-Les Rotours,population,Toutes familles,3.0,Putanges-Pont-Écrepin,0.654,0.654,0.346,1.0
-Sainte-Croix-sur-Orne,population,Toutes familles,3.0,Putanges-Pont-Écrepin,0.475,0.475,0.525,1.0
-La Fresnaye-au-Sauvage,population,Toutes familles,3.0,Putanges-Pont-Écrepin,0.544,0.544,0.456,0.987
-Rabodanges,population,Toutes familles,3.0,Putanges-Pont-Écrepin,0.332,0.332,0.668,0.935
-Saint-Aubert-sur-Orne,population,Toutes familles,3.0,Putanges-Pont-Écrepin,0.243,0.243,0.757,0.865
-La Forêt-Auvray,population,Toutes familles,3.0,Caen et sa banlieue,0.184,0.132,0.868,0.191
-Chênedouit,population,Toutes familles,3.0,Putanges-Pont-Écrepin,0.278,0.278,0.722,0.65
-Putanges-Pont-Écrepin,population,Toutes familles,5.0,Putanges-Pont-Écrepin,0.998,0.998,0.002,1.0
-Ménil-Jean,population,Toutes familles,5.0,Putanges-Pont-Écrepin,0.846,0.846,0.154,1.0
-Les Rotours,population,Toutes familles,5.0,Putanges-Pont-Écrepin,0.957,0.957,0.043,1.0
-Sainte-Croix-sur-Orne,population,Toutes familles,5.0,Putanges-Pont-Écrepin,0.885,0.885,0.115,1.0
-La Fresnaye-au-Sauvage,population,Toutes familles,5.0,Putanges-Pont-Écrepin,0.848,0.848,0.152,1.0
-Rabodanges,population,Toutes familles,5.0,Putanges-Pont-Écrepin,0.768,0.768,0.232,1.0
-Saint-Aubert-sur-Orne,population,Toutes familles,5.0,Putanges-Pont-Écrepin,0.606,0.606,0.394,1.0
-La Forêt-Auvray,population,Toutes familles,5.0,Putanges-Pont-Écrepin,0.314,0.314,0.686,0.922
-Chênedouit,population,Toutes familles,5.0,Putanges-Pont-Écrepin,0.525,0.525,0.475,0.909
-Putanges-Pont-Écrepin,population,Toutes familles,10.0,Putanges-Pont-Écrepin,1.0,1.0,0.0,1.0
-Ménil-Jean,population,Toutes familles,10.0,Putanges-Pont-Écrepin,0.988,0.988,0.012,1.0
-Les Rotours,population,Toutes familles,10.0,Putanges-Pont-Écrepin,1.0,1.0,0.0,1.0
-Sainte-Croix-sur-Orne,population,Toutes familles,10.0,Putanges-Pont-Écrepin,0.996,0.996,0.004,1.0
-La Fresnaye-au-Sauvage,population,Toutes familles,10.0,Putanges-Pont-Écrepin,0.966,0.966,0.034,1.0
-Rabodanges,population,Toutes familles,10.0,Putanges-Pont-Écrepin,0.989,0.989,0.011,1.0
-Saint-Aubert-sur-Orne,population,Toutes familles,10.0,Putanges-Pont-Écrepin,0.939,0.939,0.061,1.0
-La Forêt-Auvray,population,Toutes familles,10.0,Putanges-Pont-Écrepin,0.627,0.627,0.373,0.99
-Chênedouit,population,Toutes familles,10.0,Putanges-Pont-Écrepin,0.604,0.604,0.396,0.958
+commune_deleguee,mesure,famille,beta,pole_dominant,probabilite_pole_dominant,part_adresses_dominant_egal_plus_proche
+Putanges-Pont-Écrepin,équipements,Commerces,1.5,Falaise,0.349,0.473
+Ménil-Jean,équipements,Commerces,1.5,Argentan,0.407,0.989
+Les Rotours,équipements,Commerces,1.5,Falaise,0.401,1.0
+Sainte-Croix-sur-Orne,équipements,Commerces,1.5,Flers,0.385,0.0
+La Fresnaye-au-Sauvage,équipements,Commerces,1.5,Argentan,0.394,0.886
+Rabodanges,équipements,Commerces,1.5,Falaise,0.428,1.0
+Saint-Aubert-sur-Orne,équipements,Commerces,1.5,Flers,0.427,0.342
+La Forêt-Auvray,équipements,Commerces,1.5,Flers,0.464,0.407
+Chênedouit,équipements,Commerces,1.5,Flers,0.495,0.972
+Putanges-Pont-Écrepin,équipements,Commerces,2.0,Falaise,0.38,0.871
+Ménil-Jean,équipements,Commerces,2.0,Argentan,0.439,1.0
+Les Rotours,équipements,Commerces,2.0,Falaise,0.453,1.0
+Sainte-Croix-sur-Orne,équipements,Commerces,2.0,Flers,0.37,0.441
+La Fresnaye-au-Sauvage,équipements,Commerces,2.0,Argentan,0.421,0.924
+Rabodanges,équipements,Commerces,2.0,Falaise,0.49,1.0
+Saint-Aubert-sur-Orne,équipements,Commerces,2.0,Flers,0.426,0.369
+La Forêt-Auvray,équipements,Commerces,2.0,Flers,0.475,0.422
+Chênedouit,équipements,Commerces,2.0,Flers,0.518,0.972
+Putanges-Pont-Écrepin,équipements,Commerces,2.5,Falaise,0.411,0.963
+Ménil-Jean,équipements,Commerces,2.5,Argentan,0.472,1.0
+Les Rotours,équipements,Commerces,2.5,Falaise,0.505,1.0
+Sainte-Croix-sur-Orne,équipements,Commerces,2.5,Falaise,0.378,0.695
+La Fresnaye-au-Sauvage,équipements,Commerces,2.5,Argentan,0.449,0.937
+Rabodanges,équipements,Commerces,2.5,Falaise,0.552,1.0
+Saint-Aubert-sur-Orne,équipements,Commerces,2.5,Flers,0.426,0.369
+La Forêt-Auvray,équipements,Commerces,2.5,Flers,0.484,0.436
+Chênedouit,équipements,Commerces,2.5,Flers,0.54,0.972
+Putanges-Pont-Écrepin,équipements,Commerces,3.0,Falaise,0.442,0.975
+Ménil-Jean,équipements,Commerces,3.0,Argentan,0.504,1.0
+Les Rotours,équipements,Commerces,3.0,Falaise,0.555,1.0
+Sainte-Croix-sur-Orne,équipements,Commerces,3.0,Falaise,0.404,0.712
+La Fresnaye-au-Sauvage,équipements,Commerces,3.0,Argentan,0.477,0.937
+Rabodanges,équipements,Commerces,3.0,Falaise,0.611,1.0
+Saint-Aubert-sur-Orne,équipements,Commerces,3.0,Flers,0.425,0.378
+La Forêt-Auvray,équipements,Commerces,3.0,Flers,0.493,0.436
+Chênedouit,équipements,Commerces,3.0,Flers,0.562,0.972
+Putanges-Pont-Écrepin,équipements,Commerces,5.0,Falaise,0.554,0.996
+Ménil-Jean,équipements,Commerces,5.0,Argentan,0.624,1.0
+Les Rotours,équipements,Commerces,5.0,Falaise,0.732,1.0
+Sainte-Croix-sur-Orne,équipements,Commerces,5.0,Falaise,0.512,1.0
+La Fresnaye-au-Sauvage,équipements,Commerces,5.0,Argentan,0.583,0.949
+Rabodanges,équipements,Commerces,5.0,Falaise,0.805,1.0
+Saint-Aubert-sur-Orne,équipements,Commerces,5.0,Flers,0.419,0.541
+La Forêt-Auvray,équipements,Commerces,5.0,Flers,0.518,0.515
+Chênedouit,équipements,Commerces,5.0,Flers,0.645,0.979
+Putanges-Pont-Écrepin,équipements,Commerces,10.0,Falaise,0.746,0.996
+Ménil-Jean,équipements,Commerces,10.0,Argentan,0.829,1.0
+Les Rotours,équipements,Commerces,10.0,Falaise,0.943,1.0
+Sainte-Croix-sur-Orne,équipements,Commerces,10.0,Falaise,0.742,1.0
+La Fresnaye-au-Sauvage,équipements,Commerces,10.0,Argentan,0.78,0.981
+Rabodanges,équipements,Commerces,10.0,Falaise,0.975,1.0
+Saint-Aubert-sur-Orne,équipements,Commerces,10.0,Falaise,0.458,0.82
+La Forêt-Auvray,équipements,Commerces,10.0,Flers,0.533,0.956
+Chênedouit,équipements,Commerces,10.0,Flers,0.792,1.0
+Putanges-Pont-Écrepin,équipements,Santé,1.5,Falaise,0.409,0.99
+Ménil-Jean,équipements,Santé,1.5,Argentan,0.441,1.0
+Les Rotours,équipements,Santé,1.5,Falaise,0.466,1.0
+Sainte-Croix-sur-Orne,équipements,Santé,1.5,Falaise,0.394,1.0
+La Fresnaye-au-Sauvage,équipements,Santé,1.5,Argentan,0.43,0.949
+Rabodanges,équipements,Santé,1.5,Falaise,0.494,1.0
+Saint-Aubert-sur-Orne,équipements,Santé,1.5,Falaise,0.352,0.937
+La Forêt-Auvray,équipements,Santé,1.5,Flers,0.367,0.975
+Chênedouit,équipements,Santé,1.5,Flers,0.398,1.0
+Putanges-Pont-Écrepin,équipements,Santé,2.0,Falaise,0.439,0.996
+Ménil-Jean,équipements,Santé,2.0,Argentan,0.473,1.0
+Les Rotours,équipements,Santé,2.0,Falaise,0.516,1.0
+Sainte-Croix-sur-Orne,équipements,Santé,2.0,Falaise,0.42,1.0
+La Fresnaye-au-Sauvage,équipements,Santé,2.0,Argentan,0.458,0.949
+Rabodanges,équipements,Santé,2.0,Falaise,0.555,1.0
+Saint-Aubert-sur-Orne,équipements,Santé,2.0,Falaise,0.364,0.937
+La Forêt-Auvray,équipements,Santé,2.0,Flers,0.377,0.98
+Chênedouit,équipements,Santé,2.0,Flers,0.421,1.0
+Putanges-Pont-Écrepin,équipements,Santé,2.5,Falaise,0.468,0.996
+Ménil-Jean,équipements,Santé,2.5,Argentan,0.504,1.0
+Les Rotours,équipements,Santé,2.5,Falaise,0.566,1.0
+Sainte-Croix-sur-Orne,équipements,Santé,2.5,Falaise,0.447,1.0
+La Fresnaye-au-Sauvage,équipements,Santé,2.5,Argentan,0.486,0.949
+Rabodanges,équipements,Santé,2.5,Falaise,0.614,1.0
+Saint-Aubert-sur-Orne,équipements,Santé,2.5,Falaise,0.376,0.937
+La Forêt-Auvray,équipements,Santé,2.5,Flers,0.385,0.98
+Chênedouit,équipements,Santé,2.5,Flers,0.443,1.0
+Putanges-Pont-Écrepin,équipements,Santé,3.0,Falaise,0.497,0.996
+Ménil-Jean,équipements,Santé,3.0,Argentan,0.535,1.0
+Les Rotours,équipements,Santé,3.0,Falaise,0.613,1.0
+Sainte-Croix-sur-Orne,équipements,Santé,3.0,Falaise,0.474,1.0
+La Fresnaye-au-Sauvage,équipements,Santé,3.0,Argentan,0.514,0.956
+Rabodanges,équipements,Santé,3.0,Falaise,0.669,1.0
+Saint-Aubert-sur-Orne,équipements,Santé,3.0,Falaise,0.388,0.937
+La Forêt-Auvray,équipements,Santé,3.0,Falaise,0.396,0.98
+Chênedouit,équipements,Santé,3.0,Flers,0.466,1.0
+Putanges-Pont-Écrepin,équipements,Santé,5.0,Falaise,0.599,0.996
+Ménil-Jean,équipements,Santé,5.0,Argentan,0.65,1.0
+Les Rotours,équipements,Santé,5.0,Falaise,0.772,1.0
+Sainte-Croix-sur-Orne,équipements,Santé,5.0,Falaise,0.581,1.0
+La Fresnaye-au-Sauvage,équipements,Santé,5.0,Argentan,0.617,0.987
+Rabodanges,équipements,Santé,5.0,Falaise,0.838,1.0
+Saint-Aubert-sur-Orne,équipements,Santé,5.0,Falaise,0.435,0.937
+La Forêt-Auvray,équipements,Santé,5.0,Falaise,0.437,0.98
+Chênedouit,équipements,Santé,5.0,Flers,0.555,1.0
+Putanges-Pont-Écrepin,équipements,Santé,10.0,Falaise,0.769,0.996
+Ménil-Jean,équipements,Santé,10.0,Argentan,0.838,1.0
+Les Rotours,équipements,Santé,10.0,Falaise,0.952,1.0
+Sainte-Croix-sur-Orne,équipements,Santé,10.0,Falaise,0.79,1.0
+La Fresnaye-au-Sauvage,équipements,Santé,10.0,Argentan,0.797,1.0
+Rabodanges,équipements,Santé,10.0,Falaise,0.979,1.0
+Saint-Aubert-sur-Orne,équipements,Santé,10.0,Falaise,0.533,0.982
+La Forêt-Auvray,équipements,Santé,10.0,Falaise,0.503,0.98
+Chênedouit,équipements,Santé,10.0,Flers,0.73,1.0
+Putanges-Pont-Écrepin,équipements,"Sports, loisirs, culture",1.5,Argentan,0.427,0.321
+Ménil-Jean,équipements,"Sports, loisirs, culture",1.5,Argentan,0.519,1.0
+Les Rotours,équipements,"Sports, loisirs, culture",1.5,Falaise,0.452,1.0
+Sainte-Croix-sur-Orne,équipements,"Sports, loisirs, culture",1.5,Falaise,0.387,0.508
+La Fresnaye-au-Sauvage,équipements,"Sports, loisirs, culture",1.5,Argentan,0.51,0.937
+Rabodanges,équipements,"Sports, loisirs, culture",1.5,Falaise,0.482,1.0
+Saint-Aubert-sur-Orne,équipements,"Sports, loisirs, culture",1.5,Argentan,0.385,0.234
+La Forêt-Auvray,équipements,"Sports, loisirs, culture",1.5,Falaise,0.361,0.578
+Chênedouit,équipements,"Sports, loisirs, culture",1.5,Argentan,0.384,0.0
+Putanges-Pont-Écrepin,équipements,"Sports, loisirs, culture",2.0,Argentan,0.424,0.426
+Ménil-Jean,équipements,"Sports, loisirs, culture",2.0,Argentan,0.55,1.0
+Les Rotours,équipements,"Sports, loisirs, culture",2.0,Falaise,0.5,1.0
+Sainte-Croix-sur-Orne,équipements,"Sports, loisirs, culture",2.0,Falaise,0.414,0.881
+La Fresnaye-au-Sauvage,équipements,"Sports, loisirs, culture",2.0,Argentan,0.538,0.937
+Rabodanges,équipements,"Sports, loisirs, culture",2.0,Falaise,0.542,1.0
+Saint-Aubert-sur-Orne,équipements,"Sports, loisirs, culture",2.0,Argentan,0.373,0.369
+La Forêt-Auvray,équipements,"Sports, loisirs, culture",2.0,Falaise,0.377,0.789
+Chênedouit,équipements,"Sports, loisirs, culture",2.0,Argentan,0.37,0.476
+Putanges-Pont-Écrepin,équipements,"Sports, loisirs, culture",2.5,Falaise,0.446,0.484
+Ménil-Jean,équipements,"Sports, loisirs, culture",2.5,Argentan,0.58,1.0
+Les Rotours,équipements,"Sports, loisirs, culture",2.5,Falaise,0.547,1.0
+Sainte-Croix-sur-Orne,équipements,"Sports, loisirs, culture",2.5,Falaise,0.44,0.949
+La Fresnaye-au-Sauvage,équipements,"Sports, loisirs, culture",2.5,Argentan,0.565,0.937
+Rabodanges,équipements,"Sports, loisirs, culture",2.5,Falaise,0.599,1.0
+Saint-Aubert-sur-Orne,équipements,"Sports, loisirs, culture",2.5,Falaise,0.374,0.523
+La Forêt-Auvray,équipements,"Sports, loisirs, culture",2.5,Falaise,0.392,0.828
+Chênedouit,équipements,"Sports, loisirs, culture",2.5,Flers,0.364,0.671
+Putanges-Pont-Écrepin,équipements,"Sports, loisirs, culture",3.0,Falaise,0.472,0.868
+Ménil-Jean,équipements,"Sports, loisirs, culture",3.0,Argentan,0.61,1.0
+Les Rotours,équipements,"Sports, loisirs, culture",3.0,Falaise,0.593,1.0
+Sainte-Croix-sur-Orne,équipements,"Sports, loisirs, culture",3.0,Falaise,0.467,1.0
+La Fresnaye-au-Sauvage,équipements,"Sports, loisirs, culture",3.0,Argentan,0.592,0.937
+Rabodanges,équipements,"Sports, loisirs, culture",3.0,Falaise,0.654,1.0
+Saint-Aubert-sur-Orne,équipements,"Sports, loisirs, culture",3.0,Falaise,0.387,0.64
+La Forêt-Auvray,équipements,"Sports, loisirs, culture",3.0,Falaise,0.406,0.838
+Chênedouit,équipements,"Sports, loisirs, culture",3.0,Flers,0.386,0.748
+Putanges-Pont-Écrepin,équipements,"Sports, loisirs, culture",5.0,Falaise,0.566,0.99
+Ménil-Jean,équipements,"Sports, loisirs, culture",5.0,Argentan,0.713,1.0
+Les Rotours,équipements,"Sports, loisirs, culture",5.0,Falaise,0.752,1.0
+Sainte-Croix-sur-Orne,équipements,"Sports, loisirs, culture",5.0,Falaise,0.574,1.0
+La Fresnaye-au-Sauvage,équipements,"Sports, loisirs, culture",5.0,Argentan,0.687,0.949
+Rabodanges,équipements,"Sports, loisirs, culture",5.0,Falaise,0.825,1.0
+Saint-Aubert-sur-Orne,équipements,"Sports, loisirs, culture",5.0,Falaise,0.437,0.757
+La Forêt-Auvray,équipements,"Sports, loisirs, culture",5.0,Falaise,0.457,0.961
+Chênedouit,équipements,"Sports, loisirs, culture",5.0,Flers,0.476,0.832
+Putanges-Pont-Écrepin,équipements,"Sports, loisirs, culture",10.0,Falaise,0.737,0.996
+Ménil-Jean,équipements,"Sports, loisirs, culture",10.0,Argentan,0.871,1.0
+Les Rotours,équipements,"Sports, loisirs, culture",10.0,Falaise,0.944,1.0
+Sainte-Croix-sur-Orne,équipements,"Sports, loisirs, culture",10.0,Falaise,0.785,1.0
+La Fresnaye-au-Sauvage,équipements,"Sports, loisirs, culture",10.0,Argentan,0.837,0.956
+Rabodanges,équipements,"Sports, loisirs, culture",10.0,Falaise,0.977,1.0
+Saint-Aubert-sur-Orne,équipements,"Sports, loisirs, culture",10.0,Falaise,0.544,0.991
+La Forêt-Auvray,équipements,"Sports, loisirs, culture",10.0,Falaise,0.534,0.966
+Chênedouit,équipements,"Sports, loisirs, culture",10.0,Flers,0.673,0.972
+Putanges-Pont-Écrepin,équipements,Services aux particuliers,1.5,Argentan,0.359,0.426
+Ménil-Jean,équipements,Services aux particuliers,1.5,Argentan,0.43,1.0
+Les Rotours,équipements,Services aux particuliers,1.5,Falaise,0.41,1.0
+Sainte-Croix-sur-Orne,équipements,Services aux particuliers,1.5,Flers,0.356,0.424
+La Fresnaye-au-Sauvage,équipements,Services aux particuliers,1.5,Argentan,0.417,0.937
+Rabodanges,équipements,Services aux particuliers,1.5,Falaise,0.437,1.0
+Saint-Aubert-sur-Orne,équipements,Services aux particuliers,1.5,Flers,0.397,0.369
+La Forêt-Auvray,équipements,Services aux particuliers,1.5,Flers,0.434,0.412
+Chênedouit,équipements,Services aux particuliers,1.5,Flers,0.464,0.972
+Putanges-Pont-Écrepin,équipements,Services aux particuliers,2.0,Falaise,0.387,0.503
+Ménil-Jean,équipements,Services aux particuliers,2.0,Argentan,0.462,1.0
+Les Rotours,équipements,Services aux particuliers,2.0,Falaise,0.461,1.0
+Sainte-Croix-sur-Orne,équipements,Services aux particuliers,2.0,Falaise,0.363,0.678
+La Fresnaye-au-Sauvage,équipements,Services aux particuliers,2.0,Argentan,0.445,0.937
+Rabodanges,équipements,Services aux particuliers,2.0,Falaise,0.498,1.0
+Saint-Aubert-sur-Orne,équipements,Services aux particuliers,2.0,Flers,0.397,0.369
+La Forêt-Auvray,équipements,Services aux particuliers,2.0,Flers,0.445,0.436
+Chênedouit,équipements,Services aux particuliers,2.0,Flers,0.487,0.972
+Putanges-Pont-Écrepin,équipements,Services aux particuliers,2.5,Falaise,0.417,0.895
+Ménil-Jean,équipements,Services aux particuliers,2.5,Argentan,0.494,1.0
+Les Rotours,équipements,Services aux particuliers,2.5,Falaise,0.512,1.0
+Sainte-Croix-sur-Orne,équipements,Services aux particuliers,2.5,Falaise,0.389,0.712
+La Fresnaye-au-Sauvage,équipements,Services aux particuliers,2.5,Argentan,0.473,0.937
+Rabodanges,équipements,Services aux particuliers,2.5,Falaise,0.56,1.0
+Saint-Aubert-sur-Orne,équipements,Services aux particuliers,2.5,Flers,0.396,0.387
+La Forêt-Auvray,équipements,Services aux particuliers,2.5,Flers,0.455,0.456
+Chênedouit,équipements,Services aux particuliers,2.5,Flers,0.51,0.972
+Putanges-Pont-Écrepin,équipements,Services aux particuliers,3.0,Falaise,0.446,0.967
+Ménil-Jean,équipements,Services aux particuliers,3.0,Argentan,0.526,1.0
+Les Rotours,équipements,Services aux particuliers,3.0,Falaise,0.562,1.0
+Sainte-Croix-sur-Orne,équipements,Services aux particuliers,3.0,Falaise,0.415,0.966
+La Fresnaye-au-Sauvage,équipements,Services aux particuliers,3.0,Argentan,0.501,0.937
+Rabodanges,équipements,Services aux particuliers,3.0,Falaise,0.619,1.0
+Saint-Aubert-sur-Orne,équipements,Services aux particuliers,3.0,Flers,0.396,0.532
+La Forêt-Auvray,équipements,Services aux particuliers,3.0,Flers,0.464,0.471
+Chênedouit,équipements,Services aux particuliers,3.0,Flers,0.532,0.972
+Putanges-Pont-Écrepin,équipements,Services aux particuliers,5.0,Falaise,0.555,0.996
+Ménil-Jean,équipements,Services aux particuliers,5.0,Argentan,0.644,1.0
+Les Rotours,équipements,Services aux particuliers,5.0,Falaise,0.735,1.0
+Sainte-Croix-sur-Orne,équipements,Services aux particuliers,5.0,Falaise,0.523,1.0
+La Fresnaye-au-Sauvage,équipements,Services aux particuliers,5.0,Argentan,0.606,0.949
+Rabodanges,équipements,Services aux particuliers,5.0,Falaise,0.808,1.0
+Saint-Aubert-sur-Orne,équipements,Services aux particuliers,5.0,Flers,0.391,0.613
+La Forêt-Auvray,équipements,Services aux particuliers,5.0,Flers,0.491,0.824
+Chênedouit,équipements,Services aux particuliers,5.0,Flers,0.618,0.979
+Putanges-Pont-Écrepin,équipements,Services aux particuliers,10.0,Falaise,0.742,0.996
+Ménil-Jean,équipements,Services aux particuliers,10.0,Argentan,0.839,1.0
+Les Rotours,équipements,Services aux particuliers,10.0,Falaise,0.943,1.0
+Sainte-Croix-sur-Orne,équipements,Services aux particuliers,10.0,Falaise,0.75,1.0
+La Fresnaye-au-Sauvage,équipements,Services aux particuliers,10.0,Argentan,0.794,0.981
+Rabodanges,équipements,Services aux particuliers,10.0,Falaise,0.975,1.0
+Saint-Aubert-sur-Orne,équipements,Services aux particuliers,10.0,Falaise,0.473,0.82
+La Forêt-Auvray,équipements,Services aux particuliers,10.0,Flers,0.51,0.961
+Chênedouit,équipements,Services aux particuliers,10.0,Flers,0.774,1.0
+Putanges-Pont-Écrepin,population,Toutes familles,1.5,Argentan,0.411,0.016
+Ménil-Jean,population,Toutes familles,1.5,Argentan,0.477,1.0
+Les Rotours,population,Toutes familles,1.5,Argentan,0.366,0.038
+Sainte-Croix-sur-Orne,population,Toutes familles,1.5,Flers,0.371,0.0
+La Fresnaye-au-Sauvage,population,Toutes familles,1.5,Argentan,0.463,0.937
+Rabodanges,population,Toutes familles,1.5,Falaise,0.367,0.804
+Saint-Aubert-sur-Orne,population,Toutes familles,1.5,Flers,0.41,0.297
+La Forêt-Auvray,population,Toutes familles,1.5,Flers,0.451,0.407
+Chênedouit,population,Toutes familles,1.5,Flers,0.474,0.972
+Putanges-Pont-Écrepin,population,Toutes familles,2.0,Argentan,0.417,0.041
+Ménil-Jean,population,Toutes familles,2.0,Argentan,0.51,1.0
+Les Rotours,population,Toutes familles,2.0,Falaise,0.389,0.99
+Sainte-Croix-sur-Orne,population,Toutes familles,2.0,Flers,0.359,0.068
+La Fresnaye-au-Sauvage,population,Toutes familles,2.0,Argentan,0.492,0.937
+Rabodanges,population,Toutes familles,2.0,Falaise,0.426,1.0
+Saint-Aubert-sur-Orne,population,Toutes familles,2.0,Flers,0.411,0.342
+La Forêt-Auvray,population,Toutes familles,2.0,Flers,0.464,0.407
+Chênedouit,population,Toutes familles,2.0,Flers,0.497,0.972
+Putanges-Pont-Écrepin,population,Toutes familles,2.5,Argentan,0.42,0.072
+Ménil-Jean,population,Toutes familles,2.5,Argentan,0.543,1.0
+Les Rotours,population,Toutes familles,2.5,Falaise,0.438,1.0
+Sainte-Croix-sur-Orne,population,Toutes familles,2.5,Flers,0.346,0.271
+La Fresnaye-au-Sauvage,population,Toutes familles,2.5,Argentan,0.519,0.937
+Rabodanges,population,Toutes familles,2.5,Falaise,0.487,1.0
+Saint-Aubert-sur-Orne,population,Toutes familles,2.5,Flers,0.412,0.369
+La Forêt-Auvray,population,Toutes familles,2.5,Flers,0.476,0.422
+Chênedouit,population,Toutes familles,2.5,Flers,0.52,0.972
+Putanges-Pont-Écrepin,population,Toutes familles,3.0,Argentan,0.42,0.368
+Ménil-Jean,population,Toutes familles,3.0,Argentan,0.574,1.0
+Les Rotours,population,Toutes familles,3.0,Falaise,0.488,1.0
+Sainte-Croix-sur-Orne,population,Toutes familles,3.0,Falaise,0.349,0.458
+La Fresnaye-au-Sauvage,population,Toutes familles,3.0,Argentan,0.547,0.937
+Rabodanges,population,Toutes familles,3.0,Falaise,0.548,1.0
+Saint-Aubert-sur-Orne,population,Toutes familles,3.0,Flers,0.412,0.369
+La Forêt-Auvray,population,Toutes familles,3.0,Flers,0.487,0.436
+Chênedouit,population,Toutes familles,3.0,Flers,0.543,0.972
+Putanges-Pont-Écrepin,population,Toutes familles,5.0,Falaise,0.479,0.507
+Ménil-Jean,population,Toutes familles,5.0,Argentan,0.688,1.0
+Les Rotours,population,Toutes familles,5.0,Falaise,0.672,1.0
+Sainte-Croix-sur-Orne,population,Toutes familles,5.0,Falaise,0.453,0.949
+La Fresnaye-au-Sauvage,population,Toutes familles,5.0,Argentan,0.649,0.937
+Rabodanges,population,Toutes familles,5.0,Falaise,0.757,1.0
+Saint-Aubert-sur-Orne,population,Toutes familles,5.0,Flers,0.412,0.532
+La Forêt-Auvray,population,Toutes familles,5.0,Flers,0.522,0.471
+Chênedouit,population,Toutes familles,5.0,Flers,0.629,0.972
+Putanges-Pont-Écrepin,population,Toutes familles,10.0,Falaise,0.68,0.993
+Ménil-Jean,population,Toutes familles,10.0,Argentan,0.866,1.0
+Les Rotours,population,Toutes familles,10.0,Falaise,0.923,1.0
+Sainte-Croix-sur-Orne,population,Toutes familles,10.0,Falaise,0.696,1.0
+La Fresnaye-au-Sauvage,population,Toutes familles,10.0,Argentan,0.824,0.949
+Rabodanges,population,Toutes familles,10.0,Falaise,0.967,1.0
+Saint-Aubert-sur-Orne,population,Toutes familles,10.0,Falaise,0.416,0.73
+La Forêt-Auvray,population,Toutes familles,10.0,Flers,0.549,0.946
+Chênedouit,population,Toutes familles,10.0,Flers,0.784,1.0

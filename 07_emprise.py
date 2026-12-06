@@ -165,8 +165,8 @@ BETAS_CONTROLE = [5.0, 10.0]
 
 def charger_poles():
     cfg = pd.read_csv(FICHIER_POLES_CONFIG, dtype=str).fillna("")
-    if cfg.iloc[0]["depcom"] != CODE_COMMUNE or cfg.iloc[0]["pole"] != BOURG:
-        raise SystemExit(f"data/poles.csv : la première ligne doit être le bourg ({BOURG}).")
+    if BOURG in set(cfg["pole"]) and cfg.iloc[0]["pole"] != BOURG:
+        raise SystemExit(f"data/poles.csv : le bourg ({BOURG}) doit être en première ligne.")
     geo = communes_geo(rafraichir=False).set_index("depcom")
     bpe = bpe_par_commune().set_index("depcom")
     manquants = sorted(set(cfg["depcom"]) - set(geo.index))
@@ -280,7 +280,7 @@ def couleurs(poles, dominants):
     teintes = ["#257de0", "#f47230", "#00b894", "#f2a600",
                "#ee7fac", "#008a17", "#6a4ce2", "#ec4647"]
     ancienne = dict(pd.read_csv(RESULTATS / "palette.csv")[["destination", "couleur"]].values)
-    pal = {BOURG: teintes[0]}
+    pal = {BOURG: teintes[0]} if BOURG in set(poles["pole"]) else {}
     ordre = [p for p in dominants.index if p != BOURG]
     for p in ordre:
         if ancienne.get(p) in teintes:
@@ -296,7 +296,9 @@ def calcul():
     adr = pd.read_csv(FICHIER_ADRESSES)
     poles = charger_poles()
     noms = list(poles["pole"])
-    b = noms.index(BOURG)
+    # Le bourg peut être absent de la liste : pas d'indice d'emprise ni de facteur
+    # de rattrapage dans ce cas (le modèle partage alors entre les seuls pôles listés).
+    b = noms.index(BOURG) if BOURG in noms else None
     print(f"{len(poles)} pôles : {', '.join(noms)}")
     T = matrice_poles(adr, poles)
     cd = adr["commune_deleguee"].to_numpy()
@@ -322,7 +324,8 @@ def calcul():
         d["pole_dominant"] = np.array(noms)[o[:, 0]]
         d["deuxieme_pole"] = np.array(noms)[o[:, 1]]
         d["marge"] = np.round(P[np.arange(len(P)), o[:, 0]] - P[np.arange(len(P)), o[:, 1]], 4)
-        d["indice_emprise"] = np.round(1 - P[:, b], 4)
+        if b is not None:
+            d["indice_emprise"] = np.round(1 - P[:, b], 4)
         d["pole_le_plus_proche"] = np.array(noms)[proche]
         par_adr.append(d)
         moy = pd.DataFrame(P, columns=noms).assign(c=cd).groupby("c").mean()
@@ -342,7 +345,7 @@ def calcul():
 
     # --- Facteur de rattrapage (adresse médiane de chaque commune déléguée) ---------
     ratt = []
-    for c in cds:
+    for c in (cds if b is not None else []):
         sous = adr[adr["commune_deleguee"] == c]
         m = adresse_mediane(sous)
         i = int(m.name)
@@ -356,7 +359,11 @@ def calcul():
                              "pole_rival": noms[k], "minutes_rival": round(T[i, k], 1),
                              "facteur": round(f, 2), "bourg_deja_premier": bool(f <= 1)})
     ratt = pd.DataFrame(ratt)
-    ratt.to_csv(FICHIER_RATTRAPAGE, index=False)
+    if b is not None:
+        ratt.to_csv(FICHIER_RATTRAPAGE, index=False)
+    else:
+        FICHIER_RATTRAPAGE.unlink(missing_ok=True)
+        print("  bourg absent des pôles : pas de facteur de rattrapage")
 
     # --- Sensibilité --------------------------------------------------------------
     sens = []
@@ -370,8 +377,9 @@ def calcul():
                 sens.append({"commune_deleguee": c, "mesure": mesure, "famille": famille,
                              "beta": beta, "pole_dominant": moy.loc[c].idxmax(),
                              "probabilite_pole_dominant": round(moy.loc[c].max(), 3),
-                             "probabilite_bourg": round(moy.at[c, BOURG], 3),
-                             "indice_emprise": round(1 - moy.at[c, BOURG], 3),
+                             **({"probabilite_bourg": round(moy.at[c, BOURG], 3),
+                                 "indice_emprise": round(1 - moy.at[c, BOURG], 3)}
+                                if b is not None else {}),
                              "part_adresses_dominant_egal_plus_proche":
                                  round(float((dom_adr[s] == proche[s]).mean()), 3)})
     sens = pd.DataFrame(sens)
@@ -422,7 +430,8 @@ def slug(f):
 def legende_poles(r):
     """Pôles colorés dans l'ordre d'importance, puis « autres pôles » en gris."""
     pal = r["pal"]
-    ordre = [BOURG] + [p for p in r["dominants_ordre"] if p != BOURG and pal[p] != GRIS]
+    ordre = ([BOURG] if BOURG in r["noms"] else []) + [
+        p for p in r["dominants_ordre"] if p != BOURG and pal[p] != GRIS]
     return ordre, [p for p in r["noms"] if pal[p] == GRIS]
 
 
@@ -437,7 +446,8 @@ def graphiques(r):
         t = g.pivot(index="commune_deleguee", columns="pole", values="probabilite_moyenne")
         t = t.reindex(cds[::-1])          # le bourg en haut, comme sur le site
         series = {p: t[p].to_numpy() * 100 for p in ordre}
-        series["Autres pôles"] = t[gris].sum(axis=1).to_numpy() * 100
+        if gris:
+            series["Autres pôles"] = t[gris].sum(axis=1).to_numpy() * 100
         fig, ax = plt.subplots(figsize=(10, 6.4), dpi=200)
         y = np.arange(len(t))
         gauche = np.zeros(len(t))
@@ -454,8 +464,14 @@ def graphiques(r):
                             fontsize=8, color="#ffffff" if lum < .45 else TEXTE)
             gauche += v
         for i, c in enumerate(t.index):
-            ax.text(101.5, i, f"{(1 - t.at[c, BOURG]) * 100:.0f} % hors de\n{NOM_COMMUNE}",
-                    va="center", ha="left", fontsize=9, color=TEXTE)
+            if r["b"] is not None:
+                txt = f"{(1 - t.at[c, BOURG]) * 100:.0f} % hors de\n{NOM_COMMUNE}"
+            else:
+                pd_ = g[(g["commune_deleguee"] == c)].set_index("pole")
+                prem = pd_["part_adresses_pole_dominant"].idxmax()
+                txt = (f"{prem} premier pôle\nde {pd_.at[prem, 'part_adresses_pole_dominant'] * 100:.0f} %"
+                       " des adresses")
+            ax.text(101.5, i, txt, va="center", ha="left", fontsize=9, color=TEXTE)
         ax.set_yticks(y, [f"{c}\n{nadr[c]} adresses" for c in t.index], fontsize=9,
                       color=TEXTE)
         ax.set_xlim(0, 100)
@@ -528,7 +544,7 @@ def carte(r):
                 f'text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 3px #fff">{e(c)}</div>'))
                       ).add_to(noms_cd)
     noms_cd.add_to(m)
-    # Cadrage sur les adresses ; dézoomer pour voir les pôles plus lointains.
+    # Cadrage sur les adresses ; dézoomer d'un cran pour voir les pôles.
     m.fit_bounds([[adr["lat"].min(), adr["lon"].min()], [adr["lat"].max(), adr["lon"].max()]],
                  padding_top_left=(250, 20), padding_bottom_right=(230, 20))
     folium.LayerControl(collapsed=False, position="topright").add_to(m)
@@ -536,8 +552,9 @@ def carte(r):
     pastille = ('<span style="display:inline-block;width:12px;height:12px;border-radius:6px;'
                 'background:{};margin-right:6px;vertical-align:-1px"></span>')
     items = "".join(f"<div>{pastille.format(pal[p])}{e(lib[p])}</div>" for p in ordre)
-    items += (f'<div title="{e(", ".join(gris))}">{pastille.format(GRIS)}Autres pôles '
-              f'<span style="color:{TEXTE_2}">({len(gris)})</span></div>')
+    if gris:
+        items += (f'<div title="{e(", ".join(gris))}">{pastille.format(GRIS)}Autres pôles '
+                  f'<span style="color:{TEXTE_2}">({len(gris)})</span></div>')
     m.get_root().html.add_child(folium.Element(f"""
     <style>.lbl,.lbl *{{pointer-events:none !important}}</style>
     <div style="position:fixed;bottom:48px;left:12px;z-index:9999;background:#fff;
@@ -555,6 +572,8 @@ def carte(r):
 
 
 def phrases(r):
+    if r["b"] is None:
+        return phrases_sans_bourg(r)
     out = []
     g = r["emp_cd"][(r["emp_cd"]["mesure"] == "équipements")
                     & (r["emp_cd"]["famille"] == FAMILLE_DEFAUT)]
@@ -582,6 +601,25 @@ def phrases(r):
                    f"devrait être {fr(f['facteur'], 1)} fois plus équipé (le premier pôle est "
                    f"aujourd'hui {f['pole_rival'] if f['pole_rival'] != BOURG else 'le bourg'})")
         out.append(f"Pour {qui}, le modèle donne {enum} pour les commerces ; {fin}.")
+    return out
+
+
+def phrases_sans_bourg(r):
+    out = []
+    g = r["emp_cd"][(r["emp_cd"]["mesure"] == "équipements")
+                    & (r["emp_cd"]["famille"] == FAMILLE_DEFAUT)]
+    for c in r["cds"]:
+        s = g[g["commune_deleguee"] == c].set_index("pole")
+        p = s["probabilite_moyenne"].sort_values(ascending=False)
+        n = int(s["adresses"].iloc[0])
+        enum = ", ".join(f"{k} ({v * 100:.0f} %)" for k, v in list(p.items())[:-1])
+        enum += f" et {p.index[-1]} ({p.iloc[-1] * 100:.0f} %)"
+        prem = s["part_adresses_pole_dominant"].idxmax()
+        part = s.at[prem, "part_adresses_pole_dominant"] * 100
+        qui = (f"les {n} adresses du bourg de Putanges" if c == BOURG
+               else f"les habitants {de(c)} ({n} adresses)")
+        out.append(f"Pour {qui}, le modèle partage les commerces entre {enum} ; "
+                   f"{prem} est le premier pôle de {part:.0f} % des adresses.")
     return out
 
 
@@ -629,18 +667,62 @@ def section(r, phr):
     stables = [c for c in cds if stab[c] == 1]
     nvar = len(s.groupby(["mesure", "famille"]))
 
-    def tete_beta(beta):
-        v = s[s["beta"] == beta]["pole_dominant"].value_counts()
-        nom = "le bourg de Putanges" if v.index[0] == BOURG else v.index[0]
-        return f"avec {fr(beta, 1 if beta % 1 else 0)}, {nom} est premier dans {v.iloc[0]} cas sur {v.sum()}"
-    sens_txt = (f"Le résultat dépend surtout de l'exposant du temps, qui dit à quel point la "
-                f"distance décourage. En essayant {nvar} mesures de la taille (les quatre "
-                f"familles et la population) et un exposant de {fr(BETAS_SENSIBILITE[0], 1)} à "
-                f"{fr(BETAS_SENSIBILITE[-1], 0)} : {tete_beta(BETAS_SENSIBILITE[0])} ; "
-                f"{tete_beta(BETAS_SENSIBILITE[-1])} (cas = commune déléguée × mesure). "
-                + (f"Le premier pôle ne change jamais pour {', '.join(stables)}."
-                   if stables else "Aucune commune déléguée ne garde le même premier pôle "
-                   "dans toutes les variantes."))
+    nb = len(s.groupby(["mesure", "famille", "beta"]))
+
+    def liste(xs, mot):
+        xs = list(xs)
+        return xs[0] if len(xs) == 1 else ", ".join(xs[:-1]) + f" {mot} " + xs[-1]
+    hesite = []
+    for c in cds:
+        if stab[c] > 1:
+            v = s[s["commune_deleguee"] == c]["pole_dominant"].value_counts()
+            hesite.append(f"{c} ({liste(v.index, 'ou')}, {v.iloc[0]} variantes sur {nb} "
+                          f"pour {v.index[0]})")
+    sens_txt = (f"Le résultat a été recalculé avec {nvar} mesures de la taille (les quatre "
+                f"familles et la population) et un exposant du temps de "
+                f"{fr(BETAS_SENSIBILITE[0], 1)} à {fr(BETAS_SENSIBILITE[-1], 0)}, soit {nb} "
+                f"variantes. "
+                + (f"Le premier pôle ne change jamais pour {liste(stables, 'et')}. "
+                   if stables else "")
+                + (f"Il change pour {' ; '.join(hesite)}." if hesite else ""))
+    if r["b"] is None:
+        villes = ", ".join(r["noms"][:-1]) + " et " + r["noms"][-1]
+        intro = (f"Le calcul précédent retient l'équipement le plus proche. Cette section "
+                 f"regarde autre chose : entre les villes moyennes autour, {villes}, laquelle "
+                 f"attire le plus chaque adresse ? On accepte souvent de faire plus de route "
+                 f"vers une ville plus grande, où l'on trouve tout en un seul déplacement. Un "
+                 f"modèle, c'est-à-dire une formule simple appliquée à chaque adresse, partage "
+                 f"les déplacements entre ces villes selon leur taille et le temps de trajet. "
+                 f"Le bourg de Putanges et Caen ne sont pas dans le calcul : les parts se "
+                 f"lisent entre ces {len(r['noms'])} villes seulement, et ne disent pas quelle "
+                 f"part des achats se fait au bourg ou ailleurs. Écoles et collège sont "
+                 f"laissés de côté : c'est la carte scolaire qui décide.")
+        note_phr = ("Le « premier pôle » d'une adresse est la ville à laquelle le modèle donne "
+                    "la plus grande part.")
+        note_poles = (f"Les {len(r['noms'])} villes moyennes autour de Putanges-le-Lac. Équipements "
+                      "de la Base permanente des équipements 2025 ; à droite, temps de trajet "
+                      "médian en voiture depuis chaque commune déléguée.")
+        ligne5 = ("Le premier pôle d'une adresse est la ville à laquelle le modèle donne la "
+                  "plus grande part ; c'est lui qui colore la carte.")
+    else:
+        intro = ("Le calcul précédent retient l'équipement le plus proche. Mais on accepte "
+                 "souvent de faire plus de route vers une ville plus grande, où l'on trouve tout "
+                 "en un seul déplacement. Cette section estime cet effet avec un modèle, "
+                 "c'est-à-dire une formule simple appliquée à chaque adresse : elle partage les "
+                 "déplacements des habitants entre les villes autour (les « pôles ») selon leur "
+                 "taille et le temps de trajet. Écoles et collège sont laissés de côté : c'est "
+                 "la carte scolaire qui décide.")
+        note_phr = ("L'adresse médiane est l'adresse située au milieu de la commune déléguée. "
+                    "Le « premier pôle » est celui auquel le modèle donne la plus grande part.")
+        note_poles = ("Communes à moins de 45 minutes du milieu de Putanges-le-Lac ayant au "
+                      "moins 18 sortes d'équipements de la gamme intermédiaire de l'Insee "
+                      "(banque, supermarché, laboratoire, piscine…) ou au moins 2 000 habitants, "
+                      "plus Briouze, Flers, Argentan et Falaise. Équipements de la Base "
+                      "permanente des équipements 2025 ; à droite, temps de trajet médian en "
+                      "voiture depuis chaque commune déléguée.")
+        ligne5 = ("Le facteur de rattrapage est le nombre par lequel il faudrait multiplier "
+                  "les équipements du bourg pour qu'il devienne le premier pôle de l'adresse "
+                  "médiane.")
     return f"""
 <style>
 .emp h3{{font-family:"Red Hat Display",sans-serif;font-size:19px;margin:1.6em 0 .4em}}
@@ -655,9 +737,9 @@ def section(r, phr):
 </style>
 <section class="emp">
 <h2>L'effet de masse des villes autour de Putanges-le-Lac</h2>
-<p class="sub">Le calcul précédent retient l'équipement le plus proche. Mais on accepte souvent de faire plus de route vers une ville plus grande, où l'on trouve tout en un seul déplacement. Cette section estime cet effet avec un modèle, c'est-à-dire une formule simple appliquée à chaque adresse : elle partage les déplacements des habitants entre les villes autour (les « pôles ») selon leur taille et le temps de trajet. Écoles et collège sont laissés de côté : c'est la carte scolaire qui décide.</p>
+<p class="sub">{e(intro)}</p>
 <h3>Une phrase par commune déléguée</h3>
-<p class="note">L'adresse médiane est l'adresse située au milieu de la commune déléguée. Le « premier pôle » est celui auquel le modèle donne la plus grande part.</p>
+<p class="note">{e(note_phr)}</p>
 <ul class="ph">{li}</ul>
 <h3>Part de chaque pôle, par commune déléguée</h3>
 <div class="choix" role="group" aria-label="Famille de besoins">{boutons}</div>
@@ -667,7 +749,7 @@ def section(r, phr):
 <p class="note">Une couche par famille de besoins. <a href="carte_emprise.html">Ouvrir la carte en plein écran</a>.</p>
 <iframe class="carte" src="carte_emprise.html" title="Carte du premier pôle de chaque adresse selon le modèle"></iframe>
 <h3>Les pôles retenus</h3>
-<p class="note">Communes à moins de 45 minutes du milieu de Putanges-le-Lac ayant au moins 18 sortes d'équipements de la gamme intermédiaire de l'Insee (banque, supermarché, laboratoire, piscine…) ou au moins 2 000 habitants, plus Briouze, Flers, Argentan et Falaise. Caen et sa banlieue (Ifs, Cormelles-le-Royal, Soliers, Bourguébus, Fontenay-le-Marmion) forment un seul pôle. Équipements de la Base permanente des équipements 2025 ; à droite, temps de trajet médian en voiture depuis chaque commune déléguée.</p>
+<p class="note">{e(note_poles)}</p>
 <div class="scroll"><table class="pol"><thead><tr>{tete}</tr></thead><tbody>{lignes}</tbody></table></div>
 <h3>La méthode en cinq lignes</h3>
 <ol>
@@ -675,7 +757,7 @@ def section(r, phr):
 <li>Exemple : un pôle quatre fois plus gros mais à deux fois plus de route attire autant (4 ÷ 2² = 1). On accepte de faire deux fois plus de route pour un pôle quatre fois plus gros.</li>
 <li>La part d'un pôle est son attirance divisée par la somme des attirances de tous les pôles : pour chaque adresse, les parts font 100 %.</li>
 <li>Les parts des adresses sont ensuite moyennées par commune déléguée.</li>
-<li>Le facteur de rattrapage est le nombre par lequel il faudrait multiplier les équipements du bourg pour qu'il devienne le premier pôle de l'adresse médiane.</li>
+<li>{e(ligne5)}</li>
 </ol>
 <p class="note">C'est le <a href="https://en.wikipedia.org/wiki/Huff_model">modèle de Huff</a> (David Huff, 1963). L'exposant 2 sur le temps est une valeur courante dans les études, pas une mesure faite ici.</p>
 <h3>Limites</h3>
@@ -702,7 +784,7 @@ def main():
     phr = phrases(r)
     (RESULTATS / "emprise_section.html").write_text(section(r, phr), encoding="utf-8")
     print("\n".join(phr))
-    print(f"\nÉcrits : {', '.join(f.name for f in [FICHIER_EMPRISE_ADR, FICHIER_EMPRISE_CD, FICHIER_SENSIBILITE, FICHIER_RATTRAPAGE, FICHIER_POLES])},"
+    print(f"\nÉcrits : {', '.join(f.name for f in [FICHIER_EMPRISE_ADR, FICHIER_EMPRISE_CD, FICHIER_SENSIBILITE, FICHIER_RATTRAPAGE, FICHIER_POLES] if f.exists())},"
           " carte_emprise.html, emprise_section.html ; page/emprise_*.png. "
           "Relancer 06_page.py pour mettre la page à jour.")
 
