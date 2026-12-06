@@ -4,7 +4,7 @@ Pour les habitants du bourg (Putanges-Pont-Écrepin), l'équipement le plus proc
 
 Pour les habitants de Chênedouit, l'équipement le plus proche est hors de Putanges-le-Lac pour 14 besoins sur 20, dans le bourg (Putanges-Pont-Écrepin) pour 6, à Chênedouit même pour 0. Temps médian : 9 minutes.
 
-Pour les habitants de La Forêt-Auvray, l'équipement le plus proche est hors de Putanges-le-Lac pour 10 besoins sur 20, dans le bourg (Putanges-Pont-Écrepin) pour 10, à La Forêt-Auvray même pour 0. Temps médian : 15 minutes.
+Pour les habitants de La Forêt-Auvray, l'équipement le plus proche est hors de Putanges-le-Lac pour 11 besoins sur 20, dans le bourg (Putanges-Pont-Écrepin) pour 9, à La Forêt-Auvray même pour 0. Temps médian : 14 minutes.
 
 Pour les habitants de La Fresnaye-au-Sauvage, l'équipement le plus proche est hors de Putanges-le-Lac pour 4 besoins sur 20, dans le bourg (Putanges-Pont-Écrepin) pour 15, dans une autre commune déléguée de Putanges-le-Lac pour 1, à La Fresnaye-au-Sauvage même pour 0. Temps médian : 6 minutes.
 

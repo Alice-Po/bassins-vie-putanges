@@ -5,6 +5,7 @@ moins de RAYON_KM de la commune, nomme les communes, situe chaque équipement de
 la commune dans sa commune déléguée (adresse BAN la plus proche), applique la
 couche locale data/equipements_locaux.csv et écrit resultats/equipements.csv.
 """
+import json
 import time
 
 import numpy as np
@@ -13,7 +14,7 @@ import requests
 from pyproj import Transformer
 from scipy.spatial import cKDTree
 
-from config import (CODE_COMMUNE, DEPARTEMENTS, DIST_LOCALE_KM, FICHIER_ADRESSES,
+from config import (CODE_COMMUNE, DATA, DEPARTEMENTS, DIST_LOCALE_KM, FICHIER_ADRESSES,
                     FICHIER_BPE, FICHIER_EQUIP_LOCAUX, FICHIER_EQUIPEMENTS,
                     NOM_COMMUNE, QUALITE_XY_MAUVAISE, RAYON_KM, TYPES, TYPES_LOCAUX)
 
@@ -75,8 +76,14 @@ def nom_equipement(bpe):
     return pd.Series(nom, index=bpe.index), adresse
 
 
-def noms_communes(essais=4):
-    """4. Noms des communes (une requête par département, avec reprises)."""
+def noms_communes(essais=5):
+    """4. Noms des communes (une requête par département, avec reprises).
+
+    Les noms obtenus sont gardés dans data/noms_communes.json : si l'API ne
+    répond pas, on reprend ceux du dernier appel réussi.
+    """
+    cache_f = DATA / "noms_communes.json"
+    cache = json.loads(cache_f.read_text()) if cache_f.exists() else {}
     noms = {}
     for dep in DEPARTEMENTS:
         for essai in range(1, essais + 1):
@@ -87,12 +94,18 @@ def noms_communes(essais=4):
                 noms.update({c["code"]: c["nom"] for c in r.json()})
                 break
             except requests.RequestException as e:
-                if essai == essais:
-                    print(f"  geo.api.gouv.fr injoignable pour le {dep} "
-                          f"({type(e).__name__}) : codes Insee affichés")
-                else:
+                if essai < essais:
                     time.sleep(3 * essai)
-    print(f"  noms de communes (geo.api.gouv.fr) : {len(noms)}")
+                    continue
+                du_cache = {c: n for c, n in cache.items() if c.startswith(dep)}
+                print(f"  geo.api.gouv.fr injoignable pour le {dep} ({type(e).__name__}) : "
+                      + (f"{len(du_cache)} noms repris de {cache_f.name}" if du_cache
+                         else "codes Insee affichés"))
+                noms.update(du_cache)
+    if noms:
+        cache_f.write_text(json.dumps({**cache, **noms}, ensure_ascii=False, indent=0,
+                                      sort_keys=True))
+    print(f"  noms de communes : {len(noms)}")
     return noms
 
 

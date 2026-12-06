@@ -11,7 +11,7 @@ C'est la règle que l'Insee applique pour délimiter ses bassins de vie (l'équi
 le plus proche par la route), appliquée ici aux communes déléguées.
 **Ce calcul décrit où sont les équipements, pas où vont les gens.**
 
-- État : chaîne complète relancée le 6 décembre 2026 avec une couche locale de 7 lignes.
+- État : chaîne complète relancée le 6 décembre 2026 avec une couche locale de 8 lignes.
 - Résultats : dossier `resultats/`. Page de consultation privée sur claude.ai,
   « Où se trouvent les équipements les plus proches des habitants de
   Putanges-le-Lac ? » (titre volontairement neutre : document de travail pour
@@ -87,7 +87,7 @@ bassins_vie_cd/
 | `data/bpe.csv` | [Insee, BPE 2025, fichier-détail des équipements](https://www.insee.fr/fr/statistiques/8217525) (`BPE25.zip`) | **millésime 2025**, état au 1er janvier 2025, fichier publié le 2/12/2026 | 1,5 Go décompressé, 2,9 millions de lignes, séparateur `;` |
 | `data/nomenclature_bpe/` | [Insee, documentation BPE 2025](https://www.insee.fr/fr/statistiques/8217525) | 2025 | `TYPEQU_2025.csv` (235 codes), liste hiérarchisée, dictionnaire des variables |
 | `osrm/basse-normandie-latest.osm.pbf` | [OpenStreetMap France, extrait Basse-Normandie](https://download.openstreetmap.fr/extracts/europe/france/) | données OSM du 5/12/2026 (somme MD5 vérifiée) | 165 Mo. Le guide prévoyait Geofabrik, injoignable depuis l'environnement de calcul : le contenu est le même |
-| noms de communes | [geo.api.gouv.fr](https://geo.api.gouv.fr) | à chaque exécution de l'étape 2 | sans réseau, les codes Insee restent affichés |
+| noms de communes | [geo.api.gouv.fr](https://geo.api.gouv.fr) | à chaque exécution de l'étape 2 | gardés dans `data/noms_communes.json` ; si l'API ne répond pas, noms du dernier appel réussi (sinon codes Insee) |
 
 **Date de référence à écrire dans le livrable : BPE au 1er janvier 2025.**
 
@@ -245,7 +245,10 @@ Choix faits en construisant la chaîne, à connaître pour la défendre :
    C108 compte pour les deux besoins écoles.
 3. **Liste des besoins** : 19 proposés faute de liste dans le guide, plus le marché
    (ajouté le 6/12). Les marchés n'existent pas dans la BPE : ils ne viennent que de
-   la couche locale, qui n'en recense que quatre (Putanges, Falaise, Briouze, Athis).
+   la couche locale, qui n'en recense que cinq (Putanges, Falaise, Briouze, Athis, Ségrie-Fontaine).
+   Ségrie-Fontaine et Athis sont deux communes déléguées d'Athis-Val de Rouvre :
+   les tableaux, qui raisonnent par commune, affichent « Athis-Val de Rouvre » ;
+   l'infobulle de la carte donne le nom du marché.
 4. **Équipement « mal géolocalisé »** : qualité `M` ou `_U`, ou erreur de
    position de 500 m ou plus, ou position tirée au hasard dans la commune
    (`QUALITE_GEOLOC = 33`).
@@ -322,8 +325,9 @@ Le résultat sera lu par des élus qui ont intérêt à le contester. État au
   la couche locale.** **Fait le 6/12 : la conclusion change d'un besoin.** Sans
   couche locale (19 besoins, sans les marchés) : 10 besoins hors commune, 9 au
   bourg. Avec la couche locale (U Utile en supérette, 20 besoins avec les
-  marchés) : 10 hors commune, 10 au bourg ; l'épicerie passe de l'extérieur au
-  U Utile, et le marché de Putanges s'ajoute au bourg. Le pôle théorique reste
+  marchés) : 11 hors commune, 9 au bourg ; l'épicerie passe de l'extérieur au
+  U Utile, et le marché le plus proche est celui de Ségrie-Fontaine (Athis-Val
+  de Rouvre, 90 % des adresses, 10 min de temps médian). Le pôle théorique reste
   le bourg dans les deux cas. **Résultat montré : avec la couche locale**,
   parce que le U Utile existe et que la BPE l'avait seulement mal classé (B210). Le dire dans le livrable : pour La Forêt-Auvray et
   Saint-Aubert-sur-Orne, le partage entre le bourg et l'extérieur tient à un
@@ -382,9 +386,9 @@ note méthodologique de l'Insee sur les bassins de vie.
 
 ## Résultats (6 décembre 2026)
 
-**Provisoires** : BPE 2025 corrigée par une couche locale de 7 lignes (U Utile
+**Provisoires** : BPE 2025 corrigée par une couche locale de 8 lignes (U Utile
 reclassé supérette ; Épicerie du Lac et Cinq de Trèfle fermés, sans effet sur le
-calcul ; quatre marchés). Rien n'a encore été relu par les maires délégués.
+calcul ; cinq marchés). Rien n'a encore été relu par les maires délégués.
 
 | Commune déléguée | Adresses | Sur place | Bourg | Autre CD | Hors commune | Pôle théorique | Temps médian |
 |---|---:|---:|---:|---:|---:|---|---:|
@@ -394,7 +398,7 @@ calcul ; quatre marchés). Rien n'a encore été relu par les maires délégués
 | La Fresnaye-au-Sauvage | 158 | 0 | 15 | 1 | 4 | bourg | 6 min |
 | Ménil-Jean | 89 | 1 | 15 | 0 | 4 | bourg | 8 min |
 | Rabodanges | 153 | 0 | 12 | 0 | 8 | bourg | 10 min |
-| La Forêt-Auvray | 204 | 0 | 10 | 0 | 10 | bourg | 15 min |
+| La Forêt-Auvray | 204 | 0 | 9 | 0 | 11 | bourg | 14 min |
 | Saint-Aubert-sur-Orne | 111 | 0 | 10 | 0 | 10 | bourg | 12 min |
 | Chênedouit | 143 | 0 | 6 | 0 | 14 | Briouze (7) | 9 min |
 
@@ -402,7 +406,9 @@ Nombre de besoins sur 20, selon la destination majoritaire des adresses.
 Temps médian : sur toutes les adresses et tous les besoins.
 
 - Le marché de Putanges est le plus proche pour toutes les communes déléguées
-  sauf Chênedouit (Briouze, 55 % des adresses).
+  sauf Chênedouit (Briouze, 55 % des adresses) et La Forêt-Auvray (Ségrie-Fontaine,
+  90 %). Ségrie-Fontaine est aussi le plus proche pour 23 % des adresses de
+  Saint-Aubert-sur-Orne.
 - Le U Utile, compté en supérette, rend l'épicerie la plus proche dans le bourg
   pour six communes déléguées.
 - Le supermarché le plus proche est hors commune partout : Briouze pour la

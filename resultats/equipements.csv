@@ -2409,6 +2409,7 @@ BPE_10743,D502,Accueil jeune enfant,MA PERSEIGNE LE MONDE DES COULEURS (CUA - CO
 BPE_10939,D502,Accueil jeune enfant,"HALTE-GARDERIE 1,2,3 SOLEIL (LIGUE DE L ENSEIGNEMENT DE NORMANDIE)",3 RUE DE GODRAS,61145,Domfront en Poiraie,,-0.64633,48.59307,431197.7,6838747.9,B,11,< 100,False,BPE,,27.5
 BPE_275,D502,Accueil jeune enfant,ESPACE BAMBINS (ASSOCIATION ESPACE BAMBINS),10 RUE D HARCOURT,14027,Les Monts d'Aunay,,-0.6319,49.02006,434443.6,6886125.8,B,11,< 100,False,BPE,,29.16
 LOCAL_5,MARCHE,Marché,Marché de Putanges,,61339,Putanges-le-Lac,Putanges-Pont-Écrepin,-0.24528,48.76403,461525.7814201078,6856448.60888056,,,,False,local,position à confirmer (lieu exact du marché),0.01
+LOCAL_9,MARCHE,Marché,Marché de Ségrie-Fontaine,,61007,Athis-Val de Rouvre,,-0.40897,48.82549,449799.509244652,6863782.730632146,,,,False,local,position à confirmer (lieu exact et jour du marché),3.0
 LOCAL_7,MARCHE,Marché,Marché de Briouze,,61063,Briouze,,-0.36697,48.69819,452276.8654853088,6849509.393492235,,,,False,local,position à confirmer (lieu exact du marché),5.69
 LOCAL_8,MARCHE,Marché,Marché d'Athis,,61007,Athis-Val de Rouvre,,-0.49914,48.81112,443114.99912353896,6862475.970534567,,,,False,local,position à confirmer (lieu exact du marché),9.01
 LOCAL_6,MARCHE,Marché,Marché de Falaise,,14258,Falaise,,-0.19963,48.89587,465472.30723719415,6870959.280939244,,,,False,local,position à confirmer (lieu exact du marché),11.55

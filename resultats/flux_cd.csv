@@ -1,11 +1,11 @@
 commune_deleguee,destination,categorie,besoins,adresses_cd,flux_pondere,couples_adresse_besoin
 Chênedouit,Briouze,hors commune,7,143,1001,1051
-Chênedouit,Putanges-Pont-Écrepin,bourg,6,143,858,856
+Chênedouit,Putanges-Pont-Écrepin,bourg,6,143,858,855
 Chênedouit,Sainte-Honorine-la-Guillaume,hors commune,5,143,715,681
-Chênedouit,Athis-Val de Rouvre,hors commune,2,143,286,227
-La Forêt-Auvray,Putanges-Pont-Écrepin,bourg,10,204,2040,1706
+Chênedouit,Athis-Val de Rouvre,hors commune,2,143,286,228
+La Forêt-Auvray,Putanges-Pont-Écrepin,bourg,9,204,1836,1541
 La Forêt-Auvray,Sainte-Honorine-la-Guillaume,hors commune,5,204,1020,881
-La Forêt-Auvray,Athis-Val de Rouvre,hors commune,3,204,612,759
+La Forêt-Auvray,Athis-Val de Rouvre,hors commune,4,204,816,924
 La Forêt-Auvray,Briouze,hors commune,2,204,408,402
 La Fresnaye-au-Sauvage,Putanges-Pont-Écrepin,bourg,15,158,2370,2252
 La Fresnaye-au-Sauvage,Briouze,hors commune,4,158,632,696
@@ -24,10 +24,10 @@ Rabodanges,Bazoches-au-Houlme,hors commune,3,153,459,453
 Rabodanges,Falaise,hors commune,3,153,459,407
 Rabodanges,Ménil-Hermei,hors commune,1,153,153,149
 Rabodanges,Saint-Pierre-du-Bû,hors commune,1,153,153,151
-Saint-Aubert-sur-Orne,Putanges-Pont-Écrepin,bourg,10,111,1110,1142
+Saint-Aubert-sur-Orne,Putanges-Pont-Écrepin,bourg,10,111,1110,1117
 Saint-Aubert-sur-Orne,Sainte-Honorine-la-Guillaume,hors commune,5,111,555,523
 Saint-Aubert-sur-Orne,Briouze,hors commune,3,111,333,327
-Saint-Aubert-sur-Orne,Athis-Val de Rouvre,hors commune,2,111,222,212
+Saint-Aubert-sur-Orne,Athis-Val de Rouvre,hors commune,2,111,222,237
 Sainte-Croix-sur-Orne,Putanges-Pont-Écrepin,bourg,16,59,944,907
 Sainte-Croix-sur-Orne,Briouze,hors commune,3,59,177,177
 Sainte-Croix-sur-Orne,Athis-Val de Rouvre,hors commune,1,59,59,61

@@ -28,9 +28,9 @@ C107  École maternelle           49     11        0
 C108  École primaire            452    117        2
 C109  École élémentaire          65     19        0
 C201  Collège                   123     32        1
-  noms de communes (geo.api.gouv.fr) : 907
+  noms de communes : 907
 
-Couche locale : 7 ligne(s)
+Couche locale : 8 ligne(s)
   ligne 2 (supprimer B210 Épicerie du Lac) : type hors calcul, correction notée sans effet
   ligne 3 (ajouter B201 U Utile (DISTRICOLLET)) : ajouté
   ligne 4 (supprimer B210 Cinq de Trèfle) : type hors calcul, correction notée sans effet
@@ -38,8 +38,9 @@ Couche locale : 7 ligne(s)
   ligne 6 (ajouter MARCHE Marché de Falaise) : ajouté
   ligne 7 (ajouter MARCHE Marché de Briouze) : ajouté
   ligne 8 (ajouter MARCHE Marché d'Athis) : ajouté
+  ligne 9 (ajouter MARCHE Marché de Ségrie-Fontaine) : ajouté
 
-Écrit : /home/user/bassins_vie_cd/resultats/equipements.csv (2413 équipements)
+Écrit : /home/user/bassins_vie_cd/resultats/equipements.csv (2414 équipements)
 
 Équipements de Putanges-le-Lac, par commune déléguée (31) :
 

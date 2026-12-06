@@ -18,7 +18,7 @@ Chênedouit,Accueil jeune enfant,143,Briouze,1.0,hors commune,0.0,0.0,0.0,1.0,11
 Chênedouit,École maternelle,143,Sainte-Honorine-la-Guillaume,0.979,hors commune,0.0,0.021,0.0,0.979,5.3,4.7
 Chênedouit,École élémentaire,143,Sainte-Honorine-la-Guillaume,0.979,hors commune,0.0,0.021,0.0,0.979,5.3,4.7
 Chênedouit,Collège,143,Briouze,0.552,hors commune,0.0,0.448,0.0,0.552,9.0,8.4
-Chênedouit,Marché,143,Briouze,0.552,hors commune,0.0,0.448,0.0,0.552,9.1,8.6
+Chênedouit,Marché,143,Briouze,0.552,hors commune,0.0,0.441,0.0,0.559,9.1,8.6
 La Forêt-Auvray,Boulangerie,204,Putanges-Pont-Écrepin,0.647,bourg,0.0,0.647,0.0,0.353,15.6,12.8
 La Forêt-Auvray,"Épicerie, supérette",204,Sainte-Honorine-la-Guillaume,0.902,hors commune,0.0,0.0,0.0,1.0,7.2,4.7
 La Forêt-Auvray,Supermarché,204,Briouze,0.892,hors commune,0.0,0.0,0.0,1.0,17.5,14.4
@@ -38,7 +38,7 @@ La Forêt-Auvray,Accueil jeune enfant,204,Athis-Val de Rouvre,0.804,hors commune
 La Forêt-Auvray,École maternelle,204,Sainte-Honorine-la-Guillaume,0.868,hors commune,0.0,0.0,0.0,1.0,7.9,4.9
 La Forêt-Auvray,École élémentaire,204,Sainte-Honorine-la-Guillaume,0.868,hors commune,0.0,0.0,0.0,1.0,7.9,4.9
 La Forêt-Auvray,Collège,204,Putanges-Pont-Écrepin,0.912,bourg,0.0,0.912,0.0,0.088,15.8,14.1
-La Forêt-Auvray,Marché,204,Putanges-Pont-Écrepin,0.912,bourg,0.0,0.912,0.0,0.088,15.8,14.3
+La Forêt-Auvray,Marché,204,Athis-Val de Rouvre,0.897,hors commune,0.0,0.103,0.0,0.897,9.9,6.5
 La Fresnaye-au-Sauvage,Boulangerie,158,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,6.3,5.1
 La Fresnaye-au-Sauvage,"Épicerie, supérette",158,Putanges-Pont-Écrepin,0.696,bourg,0.0,0.696,0.0,0.304,6.4,5.3
 La Fresnaye-au-Sauvage,Supermarché,158,Briouze,0.994,hors commune,0.0,0.0,0.0,1.0,11.2,10.5
@@ -158,7 +158,7 @@ Saint-Aubert-sur-Orne,Accueil jeune enfant,111,Briouze,0.982,hors commune,0.0,0.
 Saint-Aubert-sur-Orne,École maternelle,111,Sainte-Honorine-la-Guillaume,0.946,hors commune,0.0,0.036,0.0,0.964,9.2,6.7
 Saint-Aubert-sur-Orne,École élémentaire,111,Sainte-Honorine-la-Guillaume,0.946,hors commune,0.0,0.036,0.0,0.964,9.2,6.7
 Saint-Aubert-sur-Orne,Collège,111,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,12.8,10.8
-Saint-Aubert-sur-Orne,Marché,111,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,12.8,11.0
+Saint-Aubert-sur-Orne,Marché,111,Putanges-Pont-Écrepin,0.775,bourg,0.0,0.775,0.0,0.225,12.0,9.6
 Sainte-Croix-sur-Orne,Boulangerie,59,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,8.0,5.9
 Sainte-Croix-sur-Orne,"Épicerie, supérette",59,Putanges-Pont-Écrepin,0.881,bourg,0.0,0.881,0.0,0.119,8.3,6.0
 Sainte-Croix-sur-Orne,Supermarché,59,Briouze,1.0,hors commune,0.0,0.0,0.0,1.0,14.8,11.5
