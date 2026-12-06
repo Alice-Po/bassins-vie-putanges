@@ -37,11 +37,33 @@ TEMPS_MIN_MIN = 2.0
 # exclus : la carte scolaire décide, pas la distance ni la masse.
 FAMILLES_EMPRISE = {
     "Commerces": ["B"],
-    "Santé": ["D"],
+    "Santé et action sociale": ["D"],
     "Sports, loisirs, culture": ["F"],
     "Services aux particuliers": ["A"],
 }
 FAMILLE_DEFAUT = "Commerces"
+
+# Ce que compte chaque famille, affiché sur le site (nombre de sortes d'équipements
+# de la BPE 2025 dans le domaine, et exemples tirés de la nomenclature).
+FAMILLES_DETAIL = {
+    "Commerces": "35 sortes : grandes surfaces (supermarché, hypermarché, bricolage), "
+                 "commerces alimentaires (boulangerie, boucherie, épicerie, poissonnerie…), "
+                 "commerces non alimentaires (vêtements, chaussures, meubles, optique, "
+                 "fleuriste, quincaillerie…) et stations-service.",
+    "Santé et action sociale": "82 sortes : hôpitaux, urgences, maternités, maisons de santé ; "
+                               "médecins, spécialistes, infirmiers, kinésithérapeutes, "
+                               "dentistes ; pharmacies, laboratoires, ambulances ; mais aussi "
+                               "accueil des personnes âgées, des jeunes enfants (crèches, "
+                               "centres de loisirs) et des personnes handicapées.",
+    "Sports, loisirs, culture": "37 sortes : piscines, salles de sport, terrains de grands "
+                                "jeux, tennis, centres équestres ; baignades, randonnée ; "
+                                "cinémas, bibliothèques, conservatoires, salles de spectacle.",
+    "Services aux particuliers": "45 sortes : services publics (mairie, France services, "
+                                 "gendarmerie, finances publiques, tribunal…), poste et "
+                                 "banques, garages, contrôle technique et auto-écoles, artisans "
+                                 "du bâtiment (maçon, plombier, électricien…), coiffure, "
+                                 "restaurants, vétérinaires, agences immobilières.",
+}
 
 # Entrée de calibration (enquête) : commune_deleguee, pole, part_declaree.
 FICHIER_ENQUETE = DATA / "enquete_frequentation.csv"

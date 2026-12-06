@@ -488,8 +488,13 @@ python 06_page.py                # insère la section dans la page
 - **Point visé** : centre de la commune (geo.api.gouv.fr), surchargeable par les
   colonnes `lon`, `lat`.
 - **Taille** : nombre d'équipements BPE de la commune par domaine (commerces B,
-  santé D, sports-loisirs-culture F, services aux particuliers A ; écoles exclues),
+  santé et action sociale D, sports-loisirs-culture F, services aux particuliers A ; écoles exclues),
   ou population municipale. Flers 173 commerces, Argentan 128, Falaise 105.
+- **Familles affichées sur le site** : leur contenu (sortes d'équipements et
+  exemples) est décrit dans `FAMILLES_DETAIL` (`config_emprise.py`) ; la santé
+  s'appelle « Santé et action sociale », parce que le domaine D de la BPE compte
+  aussi l'accueil des personnes âgées, des jeunes enfants et des personnes
+  handicapées.
 - **Sorties** (`resultats/`) : `emprise_adresses.csv`, `emprise_cd.csv`,
   `emprise_sensibilite.csv` (β de 1,5 à 3, plus 5 et 10 en contrôle), `poles.csv`,
   `carte_emprise.html`, `emprise_section.html` ; graphiques `page/emprise_*.png`.

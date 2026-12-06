@@ -152,7 +152,8 @@ def candidats():
 # --- 2. Modèle ----------------------------------------------------------------------
 from config import CHEF_LIEU, FICHIER_SYNTHESE, NOM_COMMUNE, RACINE, RESULTATS  # noqa: E402
 from config_emprise import (ALPHA, BETA, BETAS_CALIBRATION, BETAS_SENSIBILITE,  # noqa: E402
-                            FAMILLE_DEFAUT, FAMILLES_EMPRISE, FICHIER_CALIBRATION,
+                            FAMILLE_DEFAUT, FAMILLES_DETAIL, FAMILLES_EMPRISE,
+                            FICHIER_CALIBRATION,
                             FICHIER_DUREES_POLES, FICHIER_EMPRISE_ADR, FICHIER_EMPRISE_CD,
                             FICHIER_ENQUETE, FICHIER_POLES, FICHIER_RATTRAPAGE,
                             FICHIER_SENSIBILITE, TEMPS_MIN_MIN)
@@ -423,7 +424,7 @@ e = html.escape
 
 
 def slug(f):
-    return {"Commerces": "commerces", "Santé": "sante", "Sports, loisirs, culture": "loisirs",
+    return {"Commerces": "commerces", "Santé et action sociale": "sante", "Sports, loisirs, culture": "loisirs",
             "Services aux particuliers": "services"}[f]
 
 
@@ -733,6 +734,8 @@ def section(r, phr):
 .emp table.pol{{min-width:1200px}} .emp table.pol td{{background:#fafafa}}
 .emp table.pol tbody th{{min-width:200px}}
 .emp table.pol th i{{display:inline-block;width:10px;height:10px;border-radius:5px;margin-right:6px}}
+.emp dl.fam-def{{max-width:80ch;margin:.6em 0;font-size:15px}}
+.emp dl.fam-def dt{{font-weight:600;margin-top:.6em}} .emp dl.fam-def dd{{margin:0;color:var(--mute)}}
 .emp ol{{max-width:80ch;padding-left:1.2em}} .emp ol li{{margin:.35em 0}}
 </style>
 <section class="emp">
@@ -741,6 +744,9 @@ def section(r, phr):
 <h3>Une phrase par commune déléguée</h3>
 <p class="note">{e(note_phr)}</p>
 <ul class="ph">{li}</ul>
+<h3>Ce que compte chaque famille</h3>
+<p class="note">La taille d'une ville est son nombre d'équipements dans la famille, d'après la Base permanente des équipements de l'Insee. Chaque équipement compte pour un : un supermarché pèse autant qu'une boulangerie, un hôpital autant qu'un cabinet d'infirmier.</p>
+<dl class="fam-def">{"".join(f"<dt>{e(f)}</dt><dd>{e(FAMILLES_DETAIL[f])}</dd>" for f in FAMILLES_EMPRISE)}</dl>
 <h3>Part de chaque pôle, par commune déléguée</h3>
 <div class="choix" role="group" aria-label="Famille de besoins">{boutons}</div>
 <img id="emp-img" src="emprise_{slug(FAMILLE_DEFAUT)}.png" alt="Part moyenne de chaque pôle selon le modèle, par commune déléguée">
