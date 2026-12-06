@@ -459,8 +459,8 @@ même jour (supérette seulement).
 
 ## Étape 7 : l'effet de masse des villes (modèle de Huff)
 
-**État (6/12) : calculé, section prête, pas encore sur le site public** (branche
-`emprise-huff`, aperçu privé sur claude.ai).
+**État (6/12) : publié sur le site** (section « L'effet de masse des villes
+autour de Putanges-le-Lac », en bas de la page).
 
 Le calcul des étapes 1 à 6 retient l'équipement le plus proche. L'étape 7 partage
 la fréquentation de chaque adresse entre des pôles selon leur taille A et le temps
