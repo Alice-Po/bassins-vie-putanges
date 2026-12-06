@@ -1,0 +1,25 @@
+depcom,nom,minutes,km,population,types_intermediaires,equipements,equip_A,equip_B,equip_D,equip_F,critere,lon,lat
+61339,Putanges-le-Lac,6.8,2.1,2093,21.0,102.0,50.0,9.0,25.0,12.0,liste de départ,-0.2889,48.7711
+61063,Briouze,15.7,11.3,1512,22.0,80.0,31.0,13.0,22.0,8.0,liste de départ,-0.3852,48.7084
+61153,Écouché-les-Vallées,18.6,10.7,2193,21.0,112.0,56.0,18.0,22.0,9.0,gamme intermédiaire et population,-0.1316,48.7232
+61007,Athis-Val de Rouvre,20.9,15.0,4201,23.0,145.0,69.0,18.0,31.0,19.0,gamme intermédiaire et population,-0.4621,48.7934
+14258,Falaise,22.0,15.3,7680,42.0,482.0,166.0,105.0,155.0,39.0,liste de départ,-0.1924,48.8986
+61006,Argentan,24.1,18.8,13527,46.0,587.0,209.0,128.0,170.0,53.0,liste de départ,-0.013,48.7263
+14516,Potigny,28.2,22.6,2089,16.0,92.0,43.0,13.0,26.0,8.0,population,-0.2462,48.9713
+61169,Flers,29.3,22.2,14432,45.0,652.0,246.0,173.0,163.0,33.0,liste de départ,-0.5603,48.7389
+61168,La Ferté Macé,29.9,23.3,5071,37.0,256.0,95.0,58.0,65.0,23.0,gamme intermédiaire et population,-0.3592,48.5688
+61391,Saint-Georges-des-Groseillers,30.2,22.3,3173,18.0,99.0,41.0,17.0,31.0,8.0,gamme intermédiaire et population,-0.5655,48.7705
+61483,Bagnoles de l'Orne Normandie,30.7,24.9,2699,23.0,165.0,52.0,39.0,44.0,13.0,gamme intermédiaire et population,-0.4174,48.5696
+61163,La Ferrière-aux-Étangs,31.4,22.1,1506,18.0,66.0,25.0,8.0,22.0,9.0,gamme intermédiaire,-0.5069,48.6527
+61474,Gouffern en Auge,34.2,27.5,3636,11.0,117.0,63.0,11.0,12.0,25.0,population,0.1126,48.7851
+61464,Sées,36.1,36.0,4168,35.0,213.0,78.0,30.0,65.0,17.0,gamme intermédiaire et population,0.1645,48.6075
+14100,Bretteville-sur-Laize,38.4,31.5,1910,27.0,127.0,61.0,18.0,31.0,15.0,gamme intermédiaire,-0.3237,49.0481
+14174,Condé-en-Normandie,39.0,26.6,5985,39.0,252.0,95.0,53.0,70.0,21.0,gamme intermédiaire et population,-0.5779,48.8852
+61096,Rives d'Andaine,39.5,29.2,2844,17.0,103.0,38.0,17.0,23.0,15.0,population,-0.4434,48.5352
+14341,Ifs,40.9,42.2,11937,40.0,448.0,213.0,60.0,112.0,31.0,gamme intermédiaire et population,-0.3385,49.1444
+14408,Saint-Martin-de-May,42.0,38.4,4529,25.0,151.0,72.0,18.0,39.0,18.0,gamme intermédiaire et population,-0.359,49.1079
+14092,Bourguébus,42.9,38.9,2613,14.0,115.0,84.0,9.0,13.0,6.0,population,-0.2912,49.1174
+14675,Soliers,43.6,40.4,2260,12.0,96.0,59.0,8.0,19.0,9.0,population,-0.2898,49.1315
+61145,Domfront en Poiraie,44.3,35.3,4113,34.0,204.0,74.0,42.0,56.0,19.0,gamme intermédiaire et population,-0.6554,48.5866
+14181,Cormelles-le-Royal,44.4,43.3,5377,23.0,197.0,97.0,18.0,51.0,24.0,gamme intermédiaire et population,-0.3262,49.1556
+14277,Fontenay-le-Marmion,44.7,36.1,2055,7.0,69.0,42.0,9.0,4.0,8.0,population,-0.344,49.0879

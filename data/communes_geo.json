@@ -1,0 +1,9554 @@
+{
+"14001": {
+"lat": 49.4007,
+"lon": 0.2806,
+"nom": "Ablon",
+"population": 1166
+},
+"14003": {
+"lat": 49.2372,
+"lon": -0.7793,
+"nom": "Agy",
+"population": 320
+},
+"14005": {
+"lat": 49.0864,
+"lon": -0.1905,
+"nom": "Valambray",
+"population": 1682
+},
+"14006": {
+"lat": 49.0914,
+"lon": -0.4358,
+"nom": "Amayé-sur-Orne",
+"population": 1079
+},
+"14007": {
+"lat": 49.0824,
+"lon": -0.7162,
+"nom": "Amayé-sur-Seulles",
+"population": 215
+},
+"14009": {
+"lat": 49.2508,
+"lon": -0.2405,
+"nom": "Amfreville",
+"population": 1394
+},
+"14012": {
+"lat": 49.244,
+"lon": -0.029,
+"nom": "Angerville",
+"population": 184
+},
+"14014": {
+"lat": 49.264,
+"lon": -0.4101,
+"nom": "Colomby-Anguerny",
+"population": 1353
+},
+"14015": {
+"lat": 49.2531,
+"lon": -0.4,
+"nom": "Anisy",
+"population": 819
+},
+"14016": {
+"lat": 49.2492,
+"lon": 0.0547,
+"nom": "Annebault",
+"population": 521
+},
+"14019": {
+"lat": 49.2295,
+"lon": -0.7304,
+"nom": "Arganchy",
+"population": 220
+},
+"14020": {
+"lat": 49.135,
+"lon": -0.1581,
+"nom": "Argences",
+"population": 3959
+},
+"14021": {
+"lat": 49.3354,
+"lon": -0.6217,
+"nom": "Arromanches-les-Bains",
+"population": 413
+},
+"14022": {
+"lat": 49.3328,
+"lon": -0.5837,
+"nom": "Asnelles",
+"population": 642
+},
+"14023": {
+"lat": 49.3605,
+"lon": -0.9383,
+"nom": "Asnières-en-Bessin",
+"population": 73
+},
+"14024": {
+"lat": 49.3106,
+"lon": -0.0275,
+"nom": "Auberville",
+"population": 609
+},
+"14025": {
+"lat": 48.9136,
+"lon": -0.2154,
+"nom": "Aubigny",
+"population": 291
+},
+"14026": {
+"lat": 49.2047,
+"lon": -0.6015,
+"nom": "Audrieu",
+"population": 1167
+},
+"14027": {
+"lat": 48.9908,
+"lon": -0.6545,
+"nom": "Les Monts d'Aunay",
+"population": 4777
+},
+"14030": {
+"lat": 49.2072,
+"lon": -0.4307,
+"nom": "Authie",
+"population": 1707
+},
+"14032": {
+"lat": 49.2842,
+"lon": 0.278,
+"nom": "Les Authieux-sur-Calonne",
+"population": 278
+},
+"14033": {
+"lat": 49.2014,
+"lon": 0.0844,
+"nom": "Auvillars",
+"population": 238
+},
+"14034": {
+"lat": 49.0959,
+"lon": -0.462,
+"nom": "Avenay",
+"population": 555
+},
+"14035": {
+"lat": 49.1931,
+"lon": -0.8325,
+"nom": "Balleroy-sur-Drôme",
+"population": 1303
+},
+"14036": {
+"lat": 49.1669,
+"lon": -0.2276,
+"nom": "Banneville-la-Campagne",
+"population": 187
+},
+"14037": {
+"lat": 49.0495,
+"lon": -0.5777,
+"nom": "Malherbe-sur-Ajon",
+"population": 578
+},
+"14038": {
+"lat": 49.3087,
+"lon": -0.489,
+"nom": "Banville",
+"population": 797
+},
+"14039": {
+"lat": 49.0151,
+"lon": -0.345,
+"nom": "Barbery",
+"population": 760
+},
+"14040": {
+"lat": 49.275,
+"lon": -0.7527,
+"nom": "Barbeville",
+"population": 240
+},
+"14041": {
+"lat": 49.3912,
+"lon": 0.1803,
+"nom": "Barneville-la-Bertran",
+"population": 121
+},
+"14042": {
+"lat": 49.1301,
+"lon": -0.4846,
+"nom": "Baron-sur-Odon",
+"population": 1154
+},
+"14043": {
+"lat": 48.9271,
+"lon": -0.0386,
+"nom": "Barou-en-Auge",
+"population": 67
+},
+"14044": {
+"lat": 49.2781,
+"lon": -0.4295,
+"nom": "Basly",
+"population": 1029
+},
+"14045": {
+"lat": 49.2069,
+"lon": -0.1368,
+"nom": "Basseneville",
+"population": 253
+},
+"14046": {
+"lat": 49.2281,
+"lon": -0.18,
+"nom": "Bavent",
+"population": 1885
+},
+"14047": {
+"lat": 49.2772,
+"lon": -0.7016,
+"nom": "Bayeux",
+"population": 12659
+},
+"14049": {
+"lat": 49.3008,
+"lon": -0.5861,
+"nom": "Bazenville",
+"population": 142
+},
+"14050": {
+"lat": 49.1554,
+"lon": -0.8797,
+"nom": "La Bazoque",
+"population": 193
+},
+"14053": {
+"lat": 48.8963,
+"lon": -0.0675,
+"nom": "Beaumais",
+"population": 165
+},
+"14054": {
+"lat": 48.8971,
+"lon": -0.9676,
+"nom": "Beaumesnil",
+"population": 207
+},
+"14055": {
+"lat": 49.2652,
+"lon": 0.1127,
+"nom": "Beaumont-en-Auge",
+"population": 376
+},
+"14057": {
+"lat": 49.1201,
+"lon": -0.2334,
+"nom": "Bellengreville",
+"population": 1598
+},
+"14059": {
+"lat": 49.3394,
+"lon": 0.0457,
+"nom": "Benerville-sur-Mer",
+"population": 367
+},
+"14060": {
+"lat": 49.2423,
+"lon": -0.2896,
+"nom": "Bénouville",
+"population": 1987
+},
+"14061": {
+"lat": 48.9616,
+"lon": -0.84,
+"nom": "Souleuvre en Bocage",
+"population": 8629
+},
+"14062": {
+"lat": 49.2879,
+"lon": -0.4348,
+"nom": "Bény-sur-Mer",
+"population": 467
+},
+"14063": {
+"lat": 49.274,
+"lon": -0.9312,
+"nom": "Bernesq",
+"population": 212
+},
+"14064": {
+"lat": 48.9485,
+"lon": -0.1057,
+"nom": "Bernières-d'Ailly",
+"population": 222
+},
+"14066": {
+"lat": 49.3162,
+"lon": -0.4173,
+"nom": "Bernières-sur-Mer",
+"population": 2437
+},
+"14068": {
+"lat": 49.2416,
+"lon": -0.3381,
+"nom": "Biéville-Beuville",
+"population": 3840
+},
+"14069": {
+"lat": 49.1276,
+"lon": 0.249,
+"nom": "Beuvillers",
+"population": 1283
+},
+"14070": {
+"lat": 49.1964,
+"lon": -0.0466,
+"nom": "Beuvron-en-Auge",
+"population": 203
+},
+"14076": {
+"lat": 49.2287,
+"lon": -0.3043,
+"nom": "Blainville-sur-Orne",
+"population": 6106
+},
+"14077": {
+"lat": 49.2501,
+"lon": 0.2813,
+"nom": "Blangy-le-Château",
+"population": 828
+},
+"14078": {
+"lat": 49.2774,
+"lon": -0.8349,
+"nom": "Blay",
+"population": 354
+},
+"14079": {
+"lat": 49.3229,
+"lon": 0.0316,
+"nom": "Blonville-sur-Mer",
+"population": 1621
+},
+"14080": {
+"lat": 48.9061,
+"lon": -0.4412,
+"nom": "Le Bô",
+"population": 117
+},
+"14082": {
+"lat": 49.1302,
+"lon": 0.1331,
+"nom": "La Boissière",
+"population": 187
+},
+"14083": {
+"lat": 49.2173,
+"lon": 0.0944,
+"nom": "Bonnebosq",
+"population": 649
+},
+"14084": {
+"lat": 49.0041,
+"lon": -0.5857,
+"nom": "Bonnemaison",
+"population": 398
+},
+"14085": {
+"lat": 49.2748,
+"lon": 0.3364,
+"nom": "Bonneville-la-Louvet",
+"population": 825
+},
+"14086": {
+"lat": 49.3283,
+"lon": 0.1179,
+"nom": "Bonneville-sur-Touques",
+"population": 307
+},
+"14087": {
+"lat": 48.9245,
+"lon": -0.3676,
+"nom": "Bonnœil",
+"population": 125
+},
+"14088": {
+"lat": 48.9575,
+"lon": -0.2377,
+"nom": "Bons-Tassilly",
+"population": 392
+},
+"14089": {
+"lat": 49.11,
+"lon": -0.5215,
+"nom": "Bougy",
+"population": 376
+},
+"14090": {
+"lat": 49.0522,
+"lon": -0.3682,
+"nom": "Boulon",
+"population": 844
+},
+"14091": {
+"lat": 49.2672,
+"lon": 0.0601,
+"nom": "Bourgeauville",
+"population": 104
+},
+"14092": {
+"lat": 49.1174,
+"lon": -0.2912,
+"nom": "Bourguébus",
+"population": 2613
+},
+"14093": {
+"lat": 49.2684,
+"lon": 0.0251,
+"nom": "Branville",
+"population": 238
+},
+"14096": {
+"lat": 48.9997,
+"lon": -0.7795,
+"nom": "Brémoy",
+"population": 262
+},
+"14097": {
+"lat": 49.0294,
+"lon": -0.2582,
+"nom": "Bretteville-le-Rabet",
+"population": 297
+},
+"14098": {
+"lat": 49.1963,
+"lon": -0.5398,
+"nom": "Thue et Mue",
+"population": 6182
+},
+"14100": {
+"lat": 49.0481,
+"lon": -0.3237,
+"nom": "Bretteville-sur-Laize",
+"population": 1910
+},
+"14101": {
+"lat": 49.1728,
+"lon": -0.4212,
+"nom": "Bretteville-sur-Odon",
+"population": 4494
+},
+"14102": {
+"lat": 49.2273,
+"lon": 0.2221,
+"nom": "Le Breuil-en-Auge",
+"population": 952
+},
+"14103": {
+"lat": 49.2547,
+"lon": -0.8581,
+"nom": "Le Breuil-en-Bessin",
+"population": 409
+},
+"14104": {
+"lat": 49.2278,
+"lon": 0.2926,
+"nom": "Le Brévedent",
+"population": 201
+},
+"14106": {
+"lat": 49.2369,
+"lon": -0.2177,
+"nom": "Bréville-les-Monts",
+"population": 661
+},
+"14107": {
+"lat": 49.2887,
+"lon": -0.9579,
+"nom": "Bricqueville",
+"population": 151
+},
+"14110": {
+"lat": 49.2445,
+"lon": -0.1028,
+"nom": "Brucourt",
+"population": 129
+},
+"14111": {
+"lat": 49.1886,
+"lon": -0.6388,
+"nom": "Bucéels",
+"population": 456
+},
+"14116": {
+"lat": 49.034,
+"lon": -0.1777,
+"nom": "Le Bû-sur-Rouvres",
+"population": 119
+},
+"14117": {
+"lat": 49.2837,
+"lon": -0.1201,
+"nom": "Cabourg",
+"population": 3725
+},
+"14118": {
+"lat": 49.1846,
+"lon": -0.3722,
+"nom": "Caen",
+"population": 109400
+},
+"14119": {
+"lat": 49.1532,
+"lon": -0.2622,
+"nom": "Cagny",
+"population": 2066
+},
+"14120": {
+"lat": 49.0615,
+"lon": -0.7609,
+"nom": "Cahagnes",
+"population": 1405
+},
+"14121": {
+"lat": 49.1634,
+"lon": -0.7757,
+"nom": "Cahagnolles",
+"population": 252
+},
+"14122": {
+"lat": 49.0359,
+"lon": -0.5147,
+"nom": "La Caine",
+"population": 159
+},
+"14123": {
+"lat": 49.2317,
+"lon": -0.4394,
+"nom": "Cairon",
+"population": 2066
+},
+"14124": {
+"lat": 49.3399,
+"lon": -1.0147,
+"nom": "La Cambe",
+"population": 548
+},
+"14125": {
+"lat": 49.2308,
+"lon": -0.3843,
+"nom": "Cambes-en-Plaine",
+"population": 1830
+},
+"14126": {
+"lat": 49.1491,
+"lon": 0.0543,
+"nom": "Cambremer",
+"population": 1294
+},
+"14127": {
+"lat": 48.8893,
+"lon": -0.937,
+"nom": "Campagnolles",
+"population": 562
+},
+"14130": {
+"lat": 49.2458,
+"lon": -0.7991,
+"nom": "Campigny",
+"population": 184
+},
+"14131": {
+"lat": 49.3173,
+"lon": 0.1368,
+"nom": "Canapville",
+"population": 224
+},
+"14132": {
+"lat": 49.3318,
+"lon": -0.9843,
+"nom": "Canchy",
+"population": 202
+},
+"14134": {
+"lat": 49.1359,
+"lon": -0.1206,
+"nom": "Canteloup",
+"population": 187
+},
+"14135": {
+"lat": 49.2405,
+"lon": -0.6121,
+"nom": "Carcagny",
+"population": 272
+},
+"14136": {
+"lat": 49.3472,
+"lon": -1.052,
+"nom": "Cardonville",
+"population": 90
+},
+"14137": {
+"lat": 49.1872,
+"lon": -0.4452,
+"nom": "Carpiquet",
+"population": 3428
+},
+"14138": {
+"lat": 49.2416,
+"lon": -1.0033,
+"nom": "Cartigny-l'Épinay",
+"population": 300
+},
+"14140": {
+"lat": 49.1966,
+"lon": -0.8024,
+"nom": "Castillon",
+"population": 368
+},
+"14141": {
+"lat": 49.0336,
+"lon": 0.0917,
+"nom": "Castillon-en-Auge",
+"population": 166
+},
+"14143": {
+"lat": 49.113,
+"lon": -0.8053,
+"nom": "Caumont-sur-Aure",
+"population": 2431
+},
+"14145": {
+"lat": 49.0504,
+"lon": -0.2586,
+"nom": "Cauvicourt",
+"population": 564
+},
+"14146": {
+"lat": 48.9544,
+"lon": -0.5602,
+"nom": "Cauville",
+"population": 170
+},
+"14147": {
+"lat": 49.0155,
+"lon": 0.3244,
+"nom": "Cernay",
+"population": 137
+},
+"14149": {
+"lat": 49.0855,
+"lon": -0.1206,
+"nom": "Cesny-aux-Vignes",
+"population": 421
+},
+"14150": {
+"lat": 48.9645,
+"lon": -0.3761,
+"nom": "Cesny-les-Sources",
+"population": 1411
+},
+"14159": {
+"lat": 49.2085,
+"lon": -0.6424,
+"nom": "Chouain",
+"population": 229
+},
+"14160": {
+"lat": 49.0644,
+"lon": -0.2824,
+"nom": "Cintheaux",
+"population": 170
+},
+"14161": {
+"lat": 49.2408,
+"lon": 0.1308,
+"nom": "Clarbec",
+"population": 314
+},
+"14162": {
+"lat": 48.9041,
+"lon": -0.491,
+"nom": "Clécy",
+"population": 1286
+},
+"14163": {
+"lat": 49.1433,
+"lon": -0.0916,
+"nom": "Cléville",
+"population": 389
+},
+"14165": {
+"lat": 49.3513,
+"lon": -0.8475,
+"nom": "Colleville-sur-Mer",
+"population": 207
+},
+"14166": {
+"lat": 49.276,
+"lon": -0.3062,
+"nom": "Colleville-Montgomery",
+"population": 2586
+},
+"14167": {
+"lat": 49.1998,
+"lon": -0.2918,
+"nom": "Colombelles",
+"population": 7243
+},
+"14168": {
+"lat": 49.3039,
+"lon": -0.9841,
+"nom": "Colombières",
+"population": 206
+},
+"14169": {
+"lat": 49.2996,
+"lon": -0.5021,
+"nom": "Colombiers-sur-Seulles",
+"population": 152
+},
+"14171": {
+"lat": 48.9475,
+"lon": -0.4445,
+"nom": "Combray",
+"population": 153
+},
+"14172": {
+"lat": 49.3352,
+"lon": -0.7423,
+"nom": "Commes",
+"population": 471
+},
+"14173": {
+"lat": 49.0373,
+"lon": -0.14,
+"nom": "Condé-sur-Ifs",
+"population": 454
+},
+"14174": {
+"lat": 48.8852,
+"lon": -0.5779,
+"nom": "Condé-en-Normandie",
+"population": 5985
+},
+"14175": {
+"lat": 49.2223,
+"lon": -0.6436,
+"nom": "Condé-sur-Seulles",
+"population": 302
+},
+"14177": {
+"lat": 49.2013,
+"lon": 0.1918,
+"nom": "Coquainvilliers",
+"population": 849
+},
+"14179": {
+"lat": 49.1143,
+"lon": 0.3789,
+"nom": "Cordebugle",
+"population": 160
+},
+"14180": {
+"lat": 48.8528,
+"lon": -0.2231,
+"nom": "Cordey",
+"population": 154
+},
+"14181": {
+"lat": 49.1556,
+"lon": -0.3262,
+"nom": "Cormelles-le-Royal",
+"population": 5377
+},
+"14182": {
+"lat": 49.1251,
+"lon": -0.877,
+"nom": "Cormolain",
+"population": 392
+},
+"14183": {
+"lat": 48.8947,
+"lon": -0.4229,
+"nom": "Cossesseville",
+"population": 103
+},
+"14184": {
+"lat": 49.2678,
+"lon": -0.7846,
+"nom": "Cottun",
+"population": 240
+},
+"14190": {
+"lat": 48.9695,
+"lon": -0.0352,
+"nom": "Courcy",
+"population": 148
+},
+"14191": {
+"lat": 49.3201,
+"lon": -0.4515,
+"nom": "Courseulles-sur-Mer",
+"population": 4268
+},
+"14193": {
+"lat": 49.1209,
+"lon": 0.3306,
+"nom": "Courtonne-la-Meurdrac",
+"population": 683
+},
+"14194": {
+"lat": 49.0856,
+"lon": 0.3755,
+"nom": "Courtonne-les-Deux-Églises",
+"population": 627
+},
+"14195": {
+"lat": 49.0294,
+"lon": -0.5784,
+"nom": "Courvaudon",
+"population": 291
+},
+"14196": {
+"lat": 49.3147,
+"lon": -0.5476,
+"nom": "Crépon",
+"population": 222
+},
+"14197": {
+"lat": 49.288,
+"lon": -0.3545,
+"nom": "Cresserons",
+"population": 1068
+},
+"14198": {
+"lat": 49.2386,
+"lon": 0.0128,
+"nom": "Cresseveuille",
+"population": 257
+},
+"14200": {
+"lat": 49.2831,
+"lon": -0.5634,
+"nom": "Creully sur Seulles",
+"population": 2261
+},
+"14202": {
+"lat": 49.392,
+"lon": 0.1386,
+"nom": "Cricquebœuf",
+"population": 246
+},
+"14203": {
+"lat": 49.2372,
+"lon": -0.074,
+"nom": "Cricqueville-en-Auge",
+"population": 185
+},
+"14204": {
+"lat": 49.3783,
+"lon": -1.0002,
+"nom": "Cricqueville-en-Bessin",
+"population": 168
+},
+"14205": {
+"lat": 49.1956,
+"lon": -0.5742,
+"nom": "Cristot",
+"population": 207
+},
+"14206": {
+"lat": 48.8761,
+"lon": -0.0558,
+"nom": "Crocy",
+"population": 285
+},
+"14207": {
+"lat": 49.005,
+"lon": -0.4501,
+"nom": "Croisilles",
+"population": 645
+},
+"14209": {
+"lat": 49.2732,
+"lon": -0.8207,
+"nom": "Crouay",
+"population": 510
+},
+"14211": {
+"lat": 48.9568,
+"lon": -0.5309,
+"nom": "Culey-le-Patry",
+"population": 384
+},
+"14214": {
+"lat": 49.2841,
+"lon": -0.7612,
+"nom": "Cussy",
+"population": 167
+},
+"14215": {
+"lat": 49.1938,
+"lon": -0.2609,
+"nom": "Cuverville",
+"population": 2267
+},
+"14216": {
+"lat": 48.9224,
+"lon": -0.1245,
+"nom": "Damblainville",
+"population": 227
+},
+"14218": {
+"lat": 49.2444,
+"lon": 0.0328,
+"nom": "Danestal",
+"population": 352
+},
+"14220": {
+"lat": 49.3539,
+"lon": 0.075,
+"nom": "Deauville",
+"population": 3539
+},
+"14221": {
+"lat": 49.1751,
+"lon": -0.2606,
+"nom": "Démouville",
+"population": 3035
+},
+"14223": {
+"lat": 48.8727,
+"lon": -0.3456,
+"nom": "Le Détroit",
+"population": 94
+},
+"14224": {
+"lat": 49.3554,
+"lon": -0.9678,
+"nom": "Deux-Jumeaux",
+"population": 61
+},
+"14225": {
+"lat": 49.2818,
+"lon": -0.0894,
+"nom": "Dives-sur-Mer",
+"population": 5122
+},
+"14226": {
+"lat": 48.9464,
+"lon": -0.425,
+"nom": "Donnay",
+"population": 330
+},
+"14227": {
+"lat": 49.2648,
+"lon": -0.0204,
+"nom": "Douville-en-Auge",
+"population": 221
+},
+"14228": {
+"lat": 49.2924,
+"lon": -0.3875,
+"nom": "Douvres-la-Délivrande",
+"population": 5143
+},
+"14229": {
+"lat": 49.2296,
+"lon": -0.0467,
+"nom": "Dozulé",
+"population": 2244
+},
+"14230": {
+"lat": 49.2514,
+"lon": 0.1052,
+"nom": "Drubec",
+"population": 111
+},
+"14231": {
+"lat": 49.2111,
+"lon": 0.0231,
+"nom": "Beaufour-Druval",
+"population": 453
+},
+"14232": {
+"lat": 49.2256,
+"lon": -0.6102,
+"nom": "Ducy-Sainte-Marguerite",
+"population": 177
+},
+"14236": {
+"lat": 49.2281,
+"lon": -0.6845,
+"nom": "Ellon",
+"population": 636
+},
+"14237": {
+"lat": 49.1549,
+"lon": -0.2254,
+"nom": "Émiéville",
+"population": 626
+},
+"14238": {
+"lat": 49.3312,
+"lon": 0.1514,
+"nom": "Englesqueville-en-Auge",
+"population": 113
+},
+"14239": {
+"lat": 49.3768,
+"lon": -0.95,
+"nom": "Englesqueville-la-Percée",
+"population": 92
+},
+"14240": {
+"lat": 48.9473,
+"lon": -0.1607,
+"nom": "Épaney",
+"population": 488
+},
+"14241": {
+"lat": 49.0723,
+"lon": -0.6222,
+"nom": "Épinay-sur-Odon",
+"population": 632
+},
+"14242": {
+"lat": 49.2195,
+"lon": -0.3634,
+"nom": "Épron",
+"population": 2093
+},
+"14243": {
+"lat": 49.4034,
+"lon": 0.2092,
+"nom": "Équemauville",
+"population": 1574
+},
+"14244": {
+"lat": 48.9041,
+"lon": -0.1543,
+"nom": "Eraines",
+"population": 279
+},
+"14245": {
+"lat": 49.011,
+"lon": -0.125,
+"nom": "Ernes",
+"population": 327
+},
+"14246": {
+"lat": 49.2062,
+"lon": -0.2474,
+"nom": "Escoville",
+"population": 920
+},
+"14248": {
+"lat": 49,
+"lon": -0.4125,
+"nom": "Espins",
+"population": 244
+},
+"14249": {
+"lat": 49.1135,
+"lon": -0.4757,
+"nom": "Esquay-Notre-Dame",
+"population": 1444
+},
+"14250": {
+"lat": 49.2694,
+"lon": -0.6266,
+"nom": "Esquay-sur-Seulles",
+"population": 299
+},
+"14251": {
+"lat": 48.9691,
+"lon": -0.458,
+"nom": "Esson",
+"population": 576
+},
+"14252": {
+"lat": 49.0062,
+"lon": -0.2422,
+"nom": "Estrées-la-Campagne",
+"population": 245
+},
+"14254": {
+"lat": 49.146,
+"lon": -0.4269,
+"nom": "Éterville",
+"population": 1529
+},
+"14256": {
+"lat": 49.3229,
+"lon": -0.7936,
+"nom": "Étréham",
+"population": 324
+},
+"14257": {
+"lat": 49.0951,
+"lon": -0.5048,
+"nom": "Évrecy",
+"population": 2066
+},
+"14258": {
+"lat": 48.8986,
+"lon": -0.1924,
+"nom": "Falaise",
+"population": 7680
+},
+"14260": {
+"lat": 49.1888,
+"lon": 0.2725,
+"nom": "Fauguernon",
+"population": 221
+},
+"14261": {
+"lat": 49.2398,
+"lon": 0.3207,
+"nom": "Le Faulq",
+"population": 319
+},
+"14266": {
+"lat": 49.1125,
+"lon": -0.4095,
+"nom": "Feuguerolles-Bully",
+"population": 1520
+},
+"14269": {
+"lat": 49.2437,
+"lon": 0.2322,
+"nom": "Fierville-les-Parcs",
+"population": 237
+},
+"14270": {
+"lat": 49.1536,
+"lon": 0.3188,
+"nom": "Firfol",
+"population": 366
+},
+"14271": {
+"lat": 49.1476,
+"lon": -0.3784,
+"nom": "Fleury-sur-Orne",
+"population": 5941
+},
+"14272": {
+"lat": 49.2639,
+"lon": -0.9719,
+"nom": "La Folie",
+"population": 108
+},
+"14273": {
+"lat": 48.9732,
+"lon": 0.4052,
+"nom": "La Folletière-Abenon",
+"population": 138
+},
+"14274": {
+"lat": 49.1381,
+"lon": -0.4536,
+"nom": "Fontaine-Étoupefour",
+"population": 2810
+},
+"14275": {
+"lat": 49.2797,
+"lon": -0.4679,
+"nom": "Fontaine-Henry",
+"population": 528
+},
+"14276": {
+"lat": 48.9731,
+"lon": -0.2913,
+"nom": "Fontaine-le-Pin",
+"population": 333
+},
+"14277": {
+"lat": 49.0879,
+"lon": -0.344,
+"nom": "Fontenay-le-Marmion",
+"population": 2055
+},
+"14278": {
+"lat": 49.175,
+"lon": -0.5856,
+"nom": "Fontenay-le-Pesnel",
+"population": 1258
+},
+"14280": {
+"lat": 49.2042,
+"lon": 0.1381,
+"nom": "Formentin",
+"population": 269
+},
+"14281": {
+"lat": 49.3485,
+"lon": -0.9153,
+"nom": "Formigny La Bataille",
+"population": 765
+},
+"14282": {
+"lat": 49.1353,
+"lon": -0.8066,
+"nom": "Foulognes",
+"population": 220
+},
+"14283": {
+"lat": 48.8561,
+"lon": -0.0782,
+"nom": "Fourches",
+"population": 215
+},
+"14284": {
+"lat": 48.8628,
+"lon": -0.2683,
+"nom": "Fourneaux-le-Val",
+"population": 155
+},
+"14285": {
+"lat": 49.1996,
+"lon": 0.1107,
+"nom": "Le Fournet",
+"population": 77
+},
+"14286": {
+"lat": 49.3562,
+"lon": 0.2331,
+"nom": "Fourneville",
+"population": 488
+},
+"14287": {
+"lat": 49.1314,
+"lon": -0.2463,
+"nom": "Frénouville",
+"population": 2050
+},
+"14288": {
+"lat": 49.2562,
+"lon": -0.4925,
+"nom": "Le Fresne-Camilly",
+"population": 951
+},
+"14289": {
+"lat": 48.8869,
+"lon": -0.1251,
+"nom": "Fresné-la-Mère",
+"population": 566
+},
+"14290": {
+"lat": 49.0645,
+"lon": -0.3449,
+"nom": "Fresney-le-Puceux",
+"population": 808
+},
+"14291": {
+"lat": 49.0057,
+"lon": -0.3869,
+"nom": "Fresney-le-Vieux",
+"population": 331
+},
+"14293": {
+"lat": 49.1722,
+"lon": 0.3759,
+"nom": "Fumichon",
+"population": 268
+},
+"14297": {
+"lat": 49.1163,
+"lon": -0.5069,
+"nom": "Gavrus",
+"population": 635
+},
+"14298": {
+"lat": 49.3643,
+"lon": -1.083,
+"nom": "Géfosse-Fontenay",
+"population": 129
+},
+"14299": {
+"lat": 49.3568,
+"lon": 0.2762,
+"nom": "Genneville",
+"population": 806
+},
+"14301": {
+"lat": 49.1765,
+"lon": -0.2863,
+"nom": "Giberville",
+"population": 5077
+},
+"14302": {
+"lat": 49.2727,
+"lon": 0.0688,
+"nom": "Glanville",
+"population": 158
+},
+"14303": {
+"lat": 49.1237,
+"lon": 0.2805,
+"nom": "Glos",
+"population": 931
+},
+"14304": {
+"lat": 49.3829,
+"lon": 0.2392,
+"nom": "Gonneville-sur-Honfleur",
+"population": 859
+},
+"14305": {
+"lat": 49.2918,
+"lon": -0.0352,
+"nom": "Gonneville-sur-Mer",
+"population": 652
+},
+"14306": {
+"lat": 49.2595,
+"lon": -0.1887,
+"nom": "Gonneville-en-Auge",
+"population": 390
+},
+"14308": {
+"lat": 49.2229,
+"lon": -0.1118,
+"nom": "Goustranville",
+"population": 378
+},
+"14309": {
+"lat": 49.036,
+"lon": -0.3089,
+"nom": "Gouvix",
+"population": 825
+},
+"14310": {
+"lat": 49.0074,
+"lon": -0.2697,
+"nom": "Grainville-Langannerie",
+"population": 812
+},
+"14311": {
+"lat": 49.1377,
+"lon": -0.5332,
+"nom": "Grainville-sur-Odon",
+"population": 1105
+},
+"14312": {
+"lat": 49.3727,
+"lon": -1.0515,
+"nom": "Grandcamp-Maisy",
+"population": 1522
+},
+"14316": {
+"lat": 49.2627,
+"lon": -0.0609,
+"nom": "Grangues",
+"population": 288
+},
+"14318": {
+"lat": 49.3301,
+"lon": -0.4877,
+"nom": "Graye-sur-Mer",
+"population": 773
+},
+"14319": {
+"lat": 49.147,
+"lon": -0.2924,
+"nom": "Grentheville",
+"population": 1025
+},
+"14320": {
+"lat": 49.0482,
+"lon": -0.4425,
+"nom": "Grimbosq",
+"population": 286
+},
+"14322": {
+"lat": 49.2501,
+"lon": -0.7105,
+"nom": "Guéron",
+"population": 247
+},
+"14325": {
+"lat": 49.2832,
+"lon": -0.3224,
+"nom": "Hermanville-sur-Mer",
+"population": 3323
+},
+"14326": {
+"lat": 49.1657,
+"lon": 0.2979,
+"nom": "Hermival-les-Vaux",
+"population": 861
+},
+"14327": {
+"lat": 49.2042,
+"lon": -0.3324,
+"nom": "Hérouville-Saint-Clair",
+"population": 23470
+},
+"14328": {
+"lat": 49.2154,
+"lon": -0.2615,
+"nom": "Hérouvillette",
+"population": 1354
+},
+"14329": {
+"lat": 49.2637,
+"lon": -0.0024,
+"nom": "Heuland",
+"population": 148
+},
+"14332": {
+"lat": 48.8568,
+"lon": -0.1642,
+"nom": "La Hoguette",
+"population": 662
+},
+"14333": {
+"lat": 49.4086,
+"lon": 0.2297,
+"nom": "Honfleur",
+"population": 6640
+},
+"14334": {
+"lat": 49.1409,
+"lon": 0.4079,
+"nom": "L'Hôtellerie",
+"population": 313
+},
+"14335": {
+"lat": 49.1763,
+"lon": -0.0814,
+"nom": "Hotot-en-Auge",
+"population": 285
+},
+"14336": {
+"lat": 49.1453,
+"lon": -0.6545,
+"nom": "Hottot-les-Bagues",
+"population": 452
+},
+"14337": {
+"lat": 49.1247,
+"lon": 0.0947,
+"nom": "La Houblonnière",
+"population": 324
+},
+"14338": {
+"lat": 49.297,
+"lon": -0.0674,
+"nom": "Houlgate",
+"population": 1834
+},
+"14341": {
+"lat": 49.1444,
+"lon": -0.3385,
+"nom": "Ifs",
+"population": 11937
+},
+"14342": {
+"lat": 49.2852,
+"lon": -1.057,
+"nom": "Isigny-sur-Mer",
+"population": 3543
+},
+"14343": {
+"lat": 48.8371,
+"lon": -0.3507,
+"nom": "Les Isles-Bardel",
+"population": 73
+},
+"14344": {
+"lat": 49.1644,
+"lon": -0.1628,
+"nom": "Janville",
+"population": 382
+},
+"14345": {
+"lat": 48.9751,
+"lon": -0.08,
+"nom": "Jort",
+"population": 303
+},
+"14346": {
+"lat": 49.2051,
+"lon": -0.6861,
+"nom": "Juaye-Mondaye",
+"population": 703
+},
+"14347": {
+"lat": 49.0029,
+"lon": -0.7444,
+"nom": "Dialan sur Chaîne",
+"population": 1006
+},
+"14348": {
+"lat": 49.1558,
+"lon": -0.6037,
+"nom": "Juvigny-sur-Seulles",
+"population": 77
+},
+"14349": {
+"lat": 49.0812,
+"lon": -0.3963,
+"nom": "Laize-Clinchamps",
+"population": 2155
+},
+"14352": {
+"lat": 48.8968,
+"lon": -1.0013,
+"nom": "Landelles-et-Coupigny",
+"population": 818
+},
+"14353": {
+"lat": 49.0738,
+"lon": -0.5687,
+"nom": "Landes-sur-Ajon",
+"population": 451
+},
+"14354": {
+"lat": 49.3136,
+"lon": -0.3805,
+"nom": "Langrune-sur-Mer",
+"population": 1916
+},
+"14355": {
+"lat": 49.2847,
+"lon": -0.5113,
+"nom": "Ponts sur Seulles",
+"population": 1212
+},
+"14357": {
+"lat": 48.9278,
+"lon": -0.6531,
+"nom": "Terres de Druance",
+"population": 906
+},
+"14358": {
+"lat": 49.18,
+"lon": 0.0499,
+"nom": "Léaupartie",
+"population": 86
+},
+"14360": {
+"lat": 48.9165,
+"lon": -0.2954,
+"nom": "Leffard",
+"population": 204
+},
+"14362": {
+"lat": 49.0701,
+"lon": 0.1293,
+"nom": "Lessard-et-le-Chêne",
+"population": 152
+},
+"14364": {
+"lat": 49.1738,
+"lon": -0.6786,
+"nom": "Lingèvres",
+"population": 448
+},
+"14365": {
+"lat": 49.3011,
+"lon": -0.3329,
+"nom": "Lion-sur-Mer",
+"population": 2486
+},
+"14366": {
+"lat": 49.1478,
+"lon": 0.2426,
+"nom": "Lisieux",
+"population": 19645
+},
+"14367": {
+"lat": 49.2437,
+"lon": -1.0557,
+"nom": "Lison",
+"population": 451
+},
+"14368": {
+"lat": 48.9572,
+"lon": 0.213,
+"nom": "Lisores",
+"population": 260
+},
+"14369": {
+"lat": 49.1537,
+"lon": -0.9094,
+"nom": "Litteau",
+"population": 271
+},
+"14370": {
+"lat": 49.2344,
+"lon": -0.8796,
+"nom": "Le Molay-Littry",
+"population": 3124
+},
+"14371": {
+"lat": 49.0014,
+"lon": 0.2231,
+"nom": "Livarot-Pays-d'Auge",
+"population": 6207
+},
+"14374": {
+"lat": 49.0453,
+"lon": -0.8037,
+"nom": "Les Loges",
+"population": 136
+},
+"14375": {
+"lat": 48.8652,
+"lon": -0.3065,
+"nom": "Les Loges-Saulces",
+"population": 156
+},
+"14377": {
+"lat": 49.3298,
+"lon": -0.6911,
+"nom": "Longues-sur-Mer",
+"population": 585
+},
+"14378": {
+"lat": 49.3329,
+"lon": -0.9542,
+"nom": "Longueville",
+"population": 295
+},
+"14379": {
+"lat": 49.0447,
+"lon": -0.6444,
+"nom": "Longvillers",
+"population": 353
+},
+"14380": {
+"lat": 49.2275,
+"lon": -0.5763,
+"nom": "Loucelles",
+"population": 221
+},
+"14381": {
+"lat": 48.9506,
+"lon": -0.0465,
+"nom": "Louvagny",
+"population": 58
+},
+"14383": {
+"lat": 49.1533,
+"lon": -0.3959,
+"nom": "Louvigny",
+"population": 2612
+},
+"14384": {
+"lat": 49.3075,
+"lon": -0.3562,
+"nom": "Luc-sur-Mer",
+"population": 3275
+},
+"14385": {
+"lat": 49.3122,
+"lon": -0.667,
+"nom": "Magny-en-Bessin",
+"population": 164
+},
+"14389": {
+"lat": 49.0598,
+"lon": -0.6715,
+"nom": "Maisoncelles-Pelvey",
+"population": 252
+},
+"14390": {
+"lat": 49.0593,
+"lon": -0.5402,
+"nom": "Maisoncelles-sur-Ajon",
+"population": 208
+},
+"14391": {
+"lat": 49.315,
+"lon": -0.7525,
+"nom": "Maisons",
+"population": 435
+},
+"14393": {
+"lat": 49.0734,
+"lon": -0.4578,
+"nom": "Maizet",
+"population": 360
+},
+"14394": {
+"lat": 49.0103,
+"lon": -0.1694,
+"nom": "Maizières",
+"population": 437
+},
+"14396": {
+"lat": 49.1329,
+"lon": -0.4263,
+"nom": "Maltot",
+"population": 1060
+},
+"14397": {
+"lat": 49.3065,
+"lon": -0.8643,
+"nom": "Mandeville-en-Bessin",
+"population": 303
+},
+"14398": {
+"lat": 49.1792,
+"lon": 0.1406,
+"nom": "Manerbe",
+"population": 544
+},
+"14399": {
+"lat": 49.2647,
+"lon": 0.2288,
+"nom": "Manneville-la-Pipard",
+"population": 257
+},
+"14400": {
+"lat": 49.2903,
+"lon": -0.6014,
+"nom": "Le Manoir",
+"population": 195
+},
+"14401": {
+"lat": 49.3351,
+"lon": -0.6585,
+"nom": "Manvieux",
+"population": 129
+},
+"14402": {
+"lat": 48.8829,
+"lon": -0.0227,
+"nom": "Le Marais-la-Chapelle",
+"population": 92
+},
+"14403": {
+"lat": 49.1403,
+"lon": 0.3706,
+"nom": "Marolles",
+"population": 749
+},
+"14404": {
+"lat": 48.9448,
+"lon": -0.351,
+"nom": "Martainville",
+"population": 116
+},
+"14405": {
+"lat": 48.8909,
+"lon": -0.2899,
+"nom": "Martigny-sur-l'Ante",
+"population": 316
+},
+"14406": {
+"lat": 49.2516,
+"lon": -0.5574,
+"nom": "Moulins-en-Bessin",
+"population": 1125
+},
+"14407": {
+"lat": 49.2551,
+"lon": -0.3638,
+"nom": "Mathieu",
+"population": 2331
+},
+"14408": {
+"lat": 49.1079,
+"lon": -0.359,
+"nom": "Saint-Martin-de-May",
+"population": 4529
+},
+"14409": {
+"lat": 49.267,
+"lon": -0.1999,
+"nom": "Merville-Franceville-Plage",
+"population": 2231
+},
+"14410": {
+"lat": 49.1312,
+"lon": -0.0765,
+"nom": "Méry-Bissières-en-Auge",
+"population": 1082
+},
+"14411": {
+"lat": 48.9532,
+"lon": -0.3933,
+"nom": "Meslay",
+"population": 338
+},
+"14412": {
+"lat": 49.0469,
+"lon": -0.6116,
+"nom": "Le Mesnil-au-Grain",
+"population": 74
+},
+"14419": {
+"lat": 49.093,
+"lon": 0.1766,
+"nom": "Le Mesnil-Eudes",
+"population": 252
+},
+"14421": {
+"lat": 49.1055,
+"lon": 0.2821,
+"nom": "Le Mesnil-Guillaume",
+"population": 551
+},
+"14424": {
+"lat": 48.8801,
+"lon": -0.9731,
+"nom": "Le Mesnil-Robert",
+"population": 181
+},
+"14425": {
+"lat": 49.0896,
+"lon": 0.1117,
+"nom": "Le Mesnil-Simon",
+"population": 158
+},
+"14426": {
+"lat": 49.2591,
+"lon": 0.2637,
+"nom": "Le Mesnil-sur-Blangy",
+"population": 175
+},
+"14427": {
+"lat": 48.8573,
+"lon": -0.3816,
+"nom": "Le Mesnil-Villement",
+"population": 282
+},
+"14430": {
+"lat": 49.3243,
+"lon": -0.5768,
+"nom": "Meuvaines",
+"population": 136
+},
+"14431": {
+"lat": 49.086,
+"lon": -0.0169,
+"nom": "Mézidon Vallée d'Auge",
+"population": 9766
+},
+"14435": {
+"lat": 49.1087,
+"lon": 0.1301,
+"nom": "Les Monceaux",
+"population": 198
+},
+"14436": {
+"lat": 49.2521,
+"lon": -0.6874,
+"nom": "Monceaux-en-Bessin",
+"population": 601
+},
+"14437": {
+"lat": 49.1707,
+"lon": -0.3097,
+"nom": "Mondeville",
+"population": 10331
+},
+"14438": {
+"lat": 49.141,
+"lon": -0.5124,
+"nom": "Mondrainville",
+"population": 594
+},
+"14439": {
+"lat": 49.3107,
+"lon": -1.035,
+"nom": "Monfréville",
+"population": 101
+},
+"14445": {
+"lat": 49.1887,
+"lon": -0.9032,
+"nom": "Montfiquet",
+"population": 81
+},
+"14446": {
+"lat": 49.0415,
+"lon": -0.535,
+"nom": "Montigny",
+"population": 86
+},
+"14448": {
+"lat": 49.1687,
+"lon": 0.0672,
+"nom": "Montreuil-en-Auge",
+"population": 65
+},
+"14449": {
+"lat": 49.1182,
+"lon": -0.6167,
+"nom": "Monts-en-Bessin",
+"population": 422
+},
+"14452": {
+"lat": 48.9245,
+"lon": -0.0797,
+"nom": "Morteaux-Coulibœuf",
+"population": 601
+},
+"14453": {
+"lat": 49.3077,
+"lon": -0.8196,
+"nom": "Mosles",
+"population": 368
+},
+"14454": {
+"lat": 49.1477,
+"lon": -0.4874,
+"nom": "Mouen",
+"population": 1788
+},
+"14455": {
+"lat": 48.9922,
+"lon": -0.348,
+"nom": "Moulines",
+"population": 272
+},
+"14456": {
+"lat": 49.1123,
+"lon": -0.1898,
+"nom": "Moult-Chicheboville",
+"population": 3441
+},
+"14457": {
+"lat": 48.8965,
+"lon": 0.0115,
+"nom": "Les Moutiers-en-Auge",
+"population": 130
+},
+"14458": {
+"lat": 49.0219,
+"lon": -0.439,
+"nom": "Les Moutiers-en-Cinglais",
+"population": 528
+},
+"14460": {
+"lat": 49.1974,
+"lon": 0.3491,
+"nom": "Moyaux",
+"population": 1383
+},
+"14461": {
+"lat": 49.067,
+"lon": -0.424,
+"nom": "Mutrécy",
+"population": 593
+},
+"14465": {
+"lat": 49.2378,
+"lon": -0.6462,
+"nom": "Nonant",
+"population": 520
+},
+"14466": {
+"lat": 49.2025,
+"lon": 0.2376,
+"nom": "Norolles",
+"population": 361
+},
+"14467": {
+"lat": 48.8958,
+"lon": -0.2431,
+"nom": "Noron-l'Abbaye",
+"population": 327
+},
+"14468": {
+"lat": 49.2237,
+"lon": -0.7756,
+"nom": "Noron-la-Poterie",
+"population": 332
+},
+"14469": {
+"lat": 48.9129,
+"lon": -0.0164,
+"nom": "Norrey-en-Auge",
+"population": 93
+},
+"14473": {
+"lat": 49.1185,
+"lon": 0.0442,
+"nom": "Notre-Dame-de-Livaye",
+"population": 105
+},
+"14474": {
+"lat": 49.1357,
+"lon": -0.0145,
+"nom": "Notre-Dame-d'Estrées-Corbon",
+"population": 185
+},
+"14475": {
+"lat": 49.1111,
+"lon": -0.57,
+"nom": "Val d'Arry",
+"population": 2496
+},
+"14476": {
+"lat": 48.9689,
+"lon": -0.1685,
+"nom": "Olendon",
+"population": 190
+},
+"14478": {
+"lat": 49.0261,
+"lon": 0.3824,
+"nom": "Orbec",
+"population": 1975
+},
+"14480": {
+"lat": 49.3331,
+"lon": -1.0864,
+"nom": "Osmanville",
+"population": 510
+},
+"14482": {
+"lat": 49.0853,
+"lon": -0.1038,
+"nom": "Ouézy",
+"population": 227
+},
+"14483": {
+"lat": 49.0246,
+"lon": -0.4908,
+"nom": "Ouffières",
+"population": 200
+},
+"14484": {
+"lat": 49.1635,
+"lon": 0.3355,
+"nom": "Ouilly-du-Houley",
+"population": 256
+},
+"14486": {
+"lat": 48.9912,
+"lon": -0.2132,
+"nom": "Ouilly-le-Tesson",
+"population": 571
+},
+"14487": {
+"lat": 49.1785,
+"lon": 0.2124,
+"nom": "Ouilly-le-Vicomte",
+"population": 756
+},
+"14488": {
+"lat": 49.2709,
+"lon": -0.2564,
+"nom": "Ouistreham",
+"population": 9212
+},
+"14491": {
+"lat": 49.0895,
+"lon": -0.61,
+"nom": "Parfouru-sur-Odon",
+"population": 198
+},
+"14492": {
+"lat": 49.3977,
+"lon": 0.162,
+"nom": "Pennedepie",
+"population": 306
+},
+"14494": {
+"lat": 49.2644,
+"lon": -0.0935,
+"nom": "Périers-en-Auge",
+"population": 119
+},
+"14495": {
+"lat": 49.2575,
+"lon": -0.3366,
+"nom": "Périers-sur-le-Dan",
+"population": 587
+},
+"14496": {
+"lat": 48.918,
+"lon": -0.6054,
+"nom": "Périgny",
+"population": 58
+},
+"14497": {
+"lat": 48.9573,
+"lon": -0.1276,
+"nom": "Perrières",
+"population": 332
+},
+"14498": {
+"lat": 48.8747,
+"lon": -0.1089,
+"nom": "Pertheville-Ners",
+"population": 234
+},
+"14499": {
+"lat": 49.2412,
+"lon": -0.1688,
+"nom": "Petiville",
+"population": 560
+},
+"14500": {
+"lat": 49.2563,
+"lon": 0.1993,
+"nom": "Pierrefitte-en-Auge",
+"population": 152
+},
+"14501": {
+"lat": 48.9066,
+"lon": -0.3856,
+"nom": "Pierrefitte-en-Cinglais",
+"population": 237
+},
+"14502": {
+"lat": 48.8851,
+"lon": -0.324,
+"nom": "Pierrepont",
+"population": 83
+},
+"14504": {
+"lat": 49.2124,
+"lon": 0.3448,
+"nom": "Le Pin",
+"population": 797
+},
+"14506": {
+"lat": 49.1645,
+"lon": -0.8288,
+"nom": "Planquery",
+"population": 249
+},
+"14509": {
+"lat": 49.2785,
+"lon": -0.3626,
+"nom": "Plumetot",
+"population": 200
+},
+"14510": {
+"lat": 48.9102,
+"lon": -0.4163,
+"nom": "La Pommeraye",
+"population": 66
+},
+"14511": {
+"lat": 48.9361,
+"lon": -0.9833,
+"nom": "Pont-Bellanger",
+"population": 60
+},
+"14512": {
+"lat": 48.8877,
+"lon": -0.5832,
+"nom": "Pontécoulant",
+"population": 71
+},
+"14514": {
+"lat": 49.2905,
+"lon": 0.1829,
+"nom": "Pont-l'Évêque",
+"population": 5145
+},
+"14515": {
+"lat": 49.3387,
+"lon": -0.7727,
+"nom": "Port-en-Bessin-Huppain",
+"population": 1876
+},
+"14516": {
+"lat": 48.9713,
+"lon": -0.2462,
+"nom": "Potigny",
+"population": 2089
+},
+"14519": {
+"lat": 49.0523,
+"lon": -0.5084,
+"nom": "Préaux-Bocage",
+"population": 107
+},
+"14520": {
+"lat": 49.1523,
+"lon": 0.138,
+"nom": "Le Pré-d'Auge",
+"population": 841
+},
+"14522": {
+"lat": 49.0726,
+"lon": 0.2526,
+"nom": "Prêtreville",
+"population": 391
+},
+"14524": {
+"lat": 49.2133,
+"lon": -0.0652,
+"nom": "Putot-en-Auge",
+"population": 307
+},
+"14527": {
+"lat": 49.1184,
+"lon": -0.0192,
+"nom": "Belle Vie en Auge",
+"population": 538
+},
+"14528": {
+"lat": 49.3449,
+"lon": 0.3006,
+"nom": "Quetteville",
+"population": 397
+},
+"14529": {
+"lat": 49.2552,
+"lon": -0.7627,
+"nom": "Ranchy",
+"population": 270
+},
+"14530": {
+"lat": 49.2277,
+"lon": -0.2644,
+"nom": "Ranville",
+"population": 2074
+},
+"14531": {
+"lat": 48.8588,
+"lon": -0.346,
+"nom": "Rapilly",
+"population": 44
+},
+"14533": {
+"lat": 49.1982,
+"lon": 0.0416,
+"nom": "Repentigny",
+"population": 102
+},
+"14534": {
+"lat": 49.2753,
+"lon": 0.1532,
+"nom": "Reux",
+"population": 415
+},
+"14535": {
+"lat": 49.2977,
+"lon": -0.4647,
+"nom": "Reviers",
+"population": 627
+},
+"14536": {
+"lat": 49.4086,
+"lon": 0.2641,
+"nom": "La Rivière-Saint-Sauveur",
+"population": 2527
+},
+"14538": {
+"lat": 49.1092,
+"lon": -0.3053,
+"nom": "Castine-en-Plaine",
+"population": 1774
+},
+"14540": {
+"lat": 49.1693,
+"lon": 0.2512,
+"nom": "Rocques",
+"population": 285
+},
+"14541": {
+"lat": 49.178,
+"lon": 0.0916,
+"nom": "La Roque-Baignard",
+"population": 104
+},
+"14542": {
+"lat": 49.2231,
+"lon": -0.4495,
+"nom": "Rosel",
+"population": 696
+},
+"14543": {
+"lat": 49.2153,
+"lon": -0.4913,
+"nom": "Rots",
+"population": 2544
+},
+"14546": {
+"lat": 49.0026,
+"lon": -0.1852,
+"nom": "Rouvres",
+"population": 220
+},
+"14547": {
+"lat": 49.2831,
+"lon": -0.8799,
+"nom": "Rubercy",
+"population": 152
+},
+"14550": {
+"lat": 49.1874,
+"lon": 0.0193,
+"nom": "Rumesnil",
+"population": 87
+},
+"14552": {
+"lat": 49.3158,
+"lon": -0.6293,
+"nom": "Ryes",
+"population": 482
+},
+"14554": {
+"lat": 49.087,
+"lon": -0.2811,
+"nom": "Le Castelet",
+"population": 1850
+},
+"14555": {
+"lat": 49.3005,
+"lon": 0.2862,
+"nom": "Saint-André-d'Hébertot",
+"population": 451
+},
+"14556": {
+"lat": 49.1234,
+"lon": -0.3893,
+"nom": "Saint-André-sur-Orne",
+"population": 1664
+},
+"14557": {
+"lat": 49.3307,
+"lon": 0.092,
+"nom": "Saint-Arnoult",
+"population": 1092
+},
+"14558": {
+"lat": 49.2617,
+"lon": -0.2844,
+"nom": "Saint-Aubin-d'Arquenay",
+"population": 1118
+},
+"14559": {
+"lat": 48.8336,
+"lon": -1.1339,
+"nom": "Saint-Aubin-des-Bois",
+"population": 226
+},
+"14562": {
+"lat": 49.3225,
+"lon": -0.3914,
+"nom": "Saint-Aubin-sur-Mer",
+"population": 2101
+},
+"14563": {
+"lat": 49.3245,
+"lon": 0.2766,
+"nom": "Saint-Benoît-d'Hébertot",
+"population": 446
+},
+"14565": {
+"lat": 49.3231,
+"lon": -0.6023,
+"nom": "Saint-Côme-de-Fresné",
+"population": 256
+},
+"14566": {
+"lat": 49.2139,
+"lon": -0.4001,
+"nom": "Saint-Contest",
+"population": 2465
+},
+"14569": {
+"lat": 49.3163,
+"lon": -0.5095,
+"nom": "Sainte-Croix-sur-Mer",
+"population": 243
+},
+"14570": {
+"lat": 49.0614,
+"lon": 0.3336,
+"nom": "Valorbiquet",
+"population": 2439
+},
+"14571": {
+"lat": 49.0987,
+"lon": 0.317,
+"nom": "Saint-Denis-de-Mailloc",
+"population": 296
+},
+"14572": {
+"lat": 48.8626,
+"lon": -0.5028,
+"nom": "Saint-Denis-de-Méré",
+"population": 754
+},
+"14574": {
+"lat": 49.1467,
+"lon": 0.192,
+"nom": "Saint-Désir",
+"population": 1756
+},
+"14575": {
+"lat": 49.2951,
+"lon": 0.1169,
+"nom": "Saint-Étienne-la-Thillaye",
+"population": 386
+},
+"14576": {
+"lat": 48.957,
+"lon": 0.1621,
+"nom": "Val-de-Vie",
+"population": 502
+},
+"14578": {
+"lat": 49.3511,
+"lon": 0.1926,
+"nom": "Saint-Gatien-des-Bois",
+"population": 1295
+},
+"14579": {
+"lat": 49.0317,
+"lon": -0.6975,
+"nom": "Seulline",
+"population": 1312
+},
+"14581": {
+"lat": 49.1338,
+"lon": -0.6993,
+"nom": "Aurseulles",
+"population": 1896
+},
+"14582": {
+"lat": 49.0797,
+"lon": 0.1974,
+"nom": "Saint-Germain-de-Livet",
+"population": 688
+},
+"14586": {
+"lat": 49.3299,
+"lon": -1.0427,
+"nom": "Saint-Germain-du-Pert",
+"population": 148
+},
+"14587": {
+"lat": 49.1961,
+"lon": -0.4227,
+"nom": "Saint-Germain-la-Blanche-Herbe",
+"population": 2482
+},
+"14588": {
+"lat": 48.9223,
+"lon": -0.3283,
+"nom": "Saint-Germain-Langot",
+"population": 350
+},
+"14589": {
+"lat": 49.0007,
+"lon": -0.302,
+"nom": "Saint-Germain-le-Vasson",
+"population": 966
+},
+"14590": {
+"lat": 49.1379,
+"lon": -0.7855,
+"nom": "Sainte-Honorine-de-Ducy",
+"population": 136
+},
+"14591": {
+"lat": 49.3356,
+"lon": -0.8111,
+"nom": "Aure sur Mer",
+"population": 692
+},
+"14592": {
+"lat": 49.0714,
+"lon": -0.4874,
+"nom": "Sainte-Honorine-du-Fay",
+"population": 1362
+},
+"14593": {
+"lat": 49.2408,
+"lon": 0.1646,
+"nom": "Saint-Hymer",
+"population": 656
+},
+"14595": {
+"lat": 49.0932,
+"lon": 0.2426,
+"nom": "Saint-Jean-de-Livet",
+"population": 229
+},
+"14598": {
+"lat": 49.2194,
+"lon": -0.0115,
+"nom": "Saint-Jouin",
+"population": 300
+},
+"14601": {
+"lat": 49.2873,
+"lon": 0.2296,
+"nom": "Saint-Julien-sur-Calonne",
+"population": 178
+},
+"14602": {
+"lat": 48.9364,
+"lon": -0.5355,
+"nom": "Saint-Lambert",
+"population": 262
+},
+"14603": {
+"lat": 49.0303,
+"lon": -0.3885,
+"nom": "Saint-Laurent-de-Condel",
+"population": 512
+},
+"14605": {
+"lat": 49.3578,
+"lon": -0.877,
+"nom": "Saint-Laurent-sur-Mer",
+"population": 268
+},
+"14606": {
+"lat": 49.2313,
+"lon": -0.0142,
+"nom": "Saint-Léger-Dubosq",
+"population": 251
+},
+"14607": {
+"lat": 49.0972,
+"lon": -0.6778,
+"nom": "Saint-Louet-sur-Seulles",
+"population": 148
+},
+"14609": {
+"lat": 49.2603,
+"lon": -0.7276,
+"nom": "Saint-Loup-Hors",
+"population": 504
+},
+"14610": {
+"lat": 49.1863,
+"lon": -0.5025,
+"nom": "Saint-Manvieu-Norrey",
+"population": 2160
+},
+"14613": {
+"lat": 49.2552,
+"lon": -1.0024,
+"nom": "Saint-Marcouf",
+"population": 84
+},
+"14614": {
+"lat": 49.2193,
+"lon": -0.9909,
+"nom": "Sainte-Marguerite-d'Elle",
+"population": 757
+},
+"14619": {
+"lat": 48.9302,
+"lon": -1.0287,
+"nom": "Sainte-Marie-Outre-l'Eau",
+"population": 124
+},
+"14620": {
+"lat": 49.3058,
+"lon": 0.1547,
+"nom": "Saint-Martin-aux-Chartrains",
+"population": 429
+},
+"14621": {
+"lat": 49.0314,
+"lon": 0.3522,
+"nom": "Saint-Martin-de-Bienfaite-la-Cressonnière",
+"population": 536
+},
+"14622": {
+"lat": 49.2473,
+"lon": -0.9358,
+"nom": "Saint-Martin-de-Blagny",
+"population": 118
+},
+"14625": {
+"lat": 49.111,
+"lon": 0.2231,
+"nom": "Saint-Martin-de-la-Lieue",
+"population": 763
+},
+"14626": {
+"lat": 49.089,
+"lon": 0.283,
+"nom": "Saint-Martin-de-Mailloc",
+"population": 1040
+},
+"14627": {
+"lat": 48.8713,
+"lon": -0.2424,
+"nom": "Saint-Martin-de-Mieux",
+"population": 396
+},
+"14630": {
+"lat": 49.2572,
+"lon": -0.6659,
+"nom": "Saint-Martin-des-Entrées",
+"population": 784
+},
+"14635": {
+"lat": 48.9296,
+"lon": -0.4426,
+"nom": "Saint-Omer",
+"population": 191
+},
+"14637": {
+"lat": 49.1608,
+"lon": -0.1187,
+"nom": "Saint-Ouen-du-Mesnil-Oger",
+"population": 233
+},
+"14639": {
+"lat": 49.1501,
+"lon": 0.1036,
+"nom": "Saint-Ouen-le-Pin",
+"population": 250
+},
+"14640": {
+"lat": 49.1648,
+"lon": -0.187,
+"nom": "Saint-Pair",
+"population": 245
+},
+"14643": {
+"lat": 49.1988,
+"lon": -0.7532,
+"nom": "Saint-Paul-du-Vernay",
+"population": 831
+},
+"14644": {
+"lat": 49.2119,
+"lon": 0.2702,
+"nom": "Saint-Philbert-des-Champs",
+"population": 639
+},
+"14645": {
+"lat": 49.2936,
+"lon": 0.0377,
+"nom": "Saint-Pierre-Azif",
+"population": 163
+},
+"14646": {
+"lat": 48.9213,
+"lon": -0.2234,
+"nom": "Saint-Pierre-Canivet",
+"population": 462
+},
+"14648": {
+"lat": 49.1144,
+"lon": 0.168,
+"nom": "Saint-Pierre-des-Ifs",
+"population": 453
+},
+"14649": {
+"lat": 48.8643,
+"lon": -0.2064,
+"nom": "Saint-Pierre-du-Bû",
+"population": 436
+},
+"14650": {
+"lat": 49.0346,
+"lon": -0.7662,
+"nom": "Saint-Pierre-du-Fresne",
+"population": 183
+},
+"14651": {
+"lat": 49.1625,
+"lon": -0.1399,
+"nom": "Saint-Pierre-du-Jonquet",
+"population": 293
+},
+"14652": {
+"lat": 49.3791,
+"lon": -0.9768,
+"nom": "Saint-Pierre-du-Mont",
+"population": 72
+},
+"14654": {
+"lat": 48.9873,
+"lon": 0.0252,
+"nom": "Saint-Pierre-en-Auge",
+"population": 7100
+},
+"14656": {
+"lat": 48.9413,
+"lon": -0.4889,
+"nom": "Saint-Rémy",
+"population": 996
+},
+"14657": {
+"lat": 49.191,
+"lon": -0.1518,
+"nom": "Saint-Samson",
+"population": 307
+},
+"14658": {
+"lat": 48.8297,
+"lon": -1.028,
+"nom": "Noues de Sienne",
+"population": 4207
+},
+"14659": {
+"lat": 49.0531,
+"lon": -0.2141,
+"nom": "Saint-Sylvain",
+"population": 1474
+},
+"14660": {
+"lat": 49.291,
+"lon": 0.0043,
+"nom": "Saint-Vaast-en-Auge",
+"population": 125
+},
+"14661": {
+"lat": 49.1377,
+"lon": -0.6314,
+"nom": "Saint-Vaast-sur-Seulles",
+"population": 161
+},
+"14663": {
+"lat": 49.291,
+"lon": -0.6753,
+"nom": "Saint-Vigor-le-Grand",
+"population": 2443
+},
+"14664": {
+"lat": 49.1171,
+"lon": -0.8438,
+"nom": "Sallen",
+"population": 322
+},
+"14665": {
+"lat": 49.2617,
+"lon": -0.2342,
+"nom": "Sallenelles",
+"population": 287
+},
+"14666": {
+"lat": 49.1861,
+"lon": -0.2262,
+"nom": "Sannerville",
+"population": 1905
+},
+"14667": {
+"lat": 49.2727,
+"lon": -0.8658,
+"nom": "Saon",
+"population": 226
+},
+"14668": {
+"lat": 49.2746,
+"lon": -0.8833,
+"nom": "Saonnet",
+"population": 325
+},
+"14669": {
+"lat": 48.9864,
+"lon": -0.1422,
+"nom": "Sassy",
+"population": 217
+},
+"14672": {
+"lat": 49.0572,
+"lon": -0.8295,
+"nom": "Val de Drôme",
+"population": 899
+},
+"14674": {
+"lat": 49.0313,
+"lon": -0.2156,
+"nom": "Soignolles",
+"population": 115
+},
+"14675": {
+"lat": 49.1315,
+"lon": -0.2898,
+"nom": "Soliers",
+"population": 2260
+},
+"14676": {
+"lat": 49.2938,
+"lon": -0.6445,
+"nom": "Sommervieu",
+"population": 987
+},
+"14677": {
+"lat": 48.94,
+"lon": -0.2166,
+"nom": "Soulangy",
+"population": 249
+},
+"14678": {
+"lat": 48.979,
+"lon": -0.2322,
+"nom": "Soumont-Saint-Quentin",
+"population": 659
+},
+"14679": {
+"lat": 49.2379,
+"lon": -0.7477,
+"nom": "Subles",
+"population": 690
+},
+"14680": {
+"lat": 49.3015,
+"lon": -0.7418,
+"nom": "Sully",
+"population": 171
+},
+"14681": {
+"lat": 49.3268,
+"lon": -0.8576,
+"nom": "Surrain",
+"population": 138
+},
+"14682": {
+"lat": 49.3024,
+"lon": 0.2252,
+"nom": "Surville",
+"population": 473
+},
+"14684": {
+"lat": 49.1506,
+"lon": -0.5684,
+"nom": "Tessel",
+"population": 243
+},
+"14685": {
+"lat": 49.2553,
+"lon": -0.4454,
+"nom": "Thaon",
+"population": 1894
+},
+"14687": {
+"lat": 49.3483,
+"lon": 0.2507,
+"nom": "Le Theil-en-Auge",
+"population": 199
+},
+"14689": {
+"lat": 48.9871,
+"lon": -0.5222,
+"nom": "Thury-Harcourt-le-Hom",
+"population": 3600
+},
+"14692": {
+"lat": 49.1716,
+"lon": -0.6241,
+"nom": "Tilly-sur-Seulles",
+"population": 1800
+},
+"14694": {
+"lat": 49.218,
+"lon": 0.1705,
+"nom": "Le Torquesne",
+"population": 529
+},
+"14698": {
+"lat": 49.2022,
+"lon": -0.2255,
+"nom": "Touffréville",
+"population": 392
+},
+"14699": {
+"lat": 49.3564,
+"lon": 0.1091,
+"nom": "Touques",
+"population": 3913
+},
+"14700": {
+"lat": 49.2937,
+"lon": -0.7821,
+"nom": "Tour-en-Bessin",
+"population": 692
+},
+"14701": {
+"lat": 49.3237,
+"lon": 0.0817,
+"nom": "Tourgéville",
+"population": 846
+},
+"14705": {
+"lat": 49.2307,
+"lon": -0.936,
+"nom": "Tournières",
+"population": 148
+},
+"14706": {
+"lat": 49.3195,
+"lon": 0.1957,
+"nom": "Tourville-en-Auge",
+"population": 257
+},
+"14707": {
+"lat": 49.1382,
+"lon": -0.4986,
+"nom": "Tourville-sur-Odon",
+"population": 1153
+},
+"14708": {
+"lat": 49.0733,
+"lon": -0.6903,
+"nom": "Tracy-Bocage",
+"population": 312
+},
+"14709": {
+"lat": 49.33,
+"lon": -0.644,
+"nom": "Tracy-sur-Mer",
+"population": 341
+},
+"14710": {
+"lat": 48.9004,
+"lon": -0.3481,
+"nom": "Tréprel",
+"population": 112
+},
+"14711": {
+"lat": 49.3002,
+"lon": -0.9156,
+"nom": "Trévières",
+"population": 925
+},
+"14712": {
+"lat": 49.1941,
+"lon": -0.1844,
+"nom": "Troarn",
+"population": 3439
+},
+"14713": {
+"lat": 49.0457,
+"lon": -0.4817,
+"nom": "Montillières-sur-Orne",
+"population": 557
+},
+"14714": {
+"lat": 49.2303,
+"lon": -0.8187,
+"nom": "Le Tronquay",
+"population": 745
+},
+"14715": {
+"lat": 49.3726,
+"lon": 0.1034,
+"nom": "Trouville-sur-Mer",
+"population": 4619
+},
+"14716": {
+"lat": 49.1914,
+"lon": -0.726,
+"nom": "Trungy",
+"population": 209
+},
+"14719": {
+"lat": 49.0267,
+"lon": -0.2967,
+"nom": "Urville",
+"population": 779
+},
+"14720": {
+"lat": 48.9459,
+"lon": -0.2905,
+"nom": "Ussy",
+"population": 869
+},
+"14721": {
+"lat": 49.0833,
+"lon": -0.5345,
+"nom": "Vacognes-Neuilly",
+"population": 681
+},
+"14723": {
+"lat": 49.2375,
+"lon": 0.0967,
+"nom": "Valsemé",
+"population": 261
+},
+"14724": {
+"lat": 49.2631,
+"lon": -0.1445,
+"nom": "Varaville",
+"population": 1022
+},
+"14726": {
+"lat": 48.8619,
+"lon": -0.7173,
+"nom": "Valdallière",
+"population": 5696
+},
+"14728": {
+"lat": 49.2789,
+"lon": -0.7388,
+"nom": "Vaucelles",
+"population": 599
+},
+"14731": {
+"lat": 49.3089,
+"lon": 0.0614,
+"nom": "Vauville",
+"population": 201
+},
+"14732": {
+"lat": 49.3095,
+"lon": -0.709,
+"nom": "Vaux-sur-Aure",
+"population": 286
+},
+"14733": {
+"lat": 49.2603,
+"lon": -0.6271,
+"nom": "Vaux-sur-Seulles",
+"population": 327
+},
+"14734": {
+"lat": 49.1416,
+"lon": -0.6001,
+"nom": "Vendes",
+"population": 341
+},
+"14735": {
+"lat": 49.007,
+"lon": -0.08,
+"nom": "Vendeuvre",
+"population": 800
+},
+"14737": {
+"lat": 48.9192,
+"lon": -0.1718,
+"nom": "Versainville",
+"population": 520
+},
+"14738": {
+"lat": 49.1625,
+"lon": -0.4666,
+"nom": "Verson",
+"population": 4059
+},
+"14739": {
+"lat": 49.333,
+"lon": -0.5265,
+"nom": "Ver-sur-Mer",
+"population": 1581
+},
+"14740": {
+"lat": 49.0054,
+"lon": 0.4048,
+"nom": "La Vespière-Friardel",
+"population": 1179
+},
+"14741": {
+"lat": 48.9176,
+"lon": -0.4598,
+"nom": "Le Vey",
+"population": 139
+},
+"14742": {
+"lat": 48.9531,
+"lon": -0.0756,
+"nom": "Vicques",
+"population": 67
+},
+"14743": {
+"lat": 49.1777,
+"lon": -0.0081,
+"nom": "Victot-en-Auge",
+"population": 145
+},
+"14744": {
+"lat": 49.2826,
+"lon": -0.6279,
+"nom": "Vienne-en-Bessin",
+"population": 265
+},
+"14745": {
+"lat": 49.3681,
+"lon": -0.901,
+"nom": "Vierville-sur-Mer",
+"population": 232
+},
+"14747": {
+"lat": 49.1133,
+"lon": -0.4423,
+"nom": "Vieux",
+"population": 727
+},
+"14748": {
+"lat": 49.3135,
+"lon": 0.2413,
+"nom": "Vieux-Bourg",
+"population": 104
+},
+"14751": {
+"lat": 48.8566,
+"lon": -0.0989,
+"nom": "Vignats",
+"population": 284
+},
+"14752": {
+"lat": 49.0782,
+"lon": -0.6491,
+"nom": "Villers-Bocage",
+"population": 3088
+},
+"14753": {
+"lat": 48.9324,
+"lon": -0.2551,
+"nom": "Villers-Canivet",
+"population": 720
+},
+"14754": {
+"lat": 49.3113,
+"lon": 0.0061,
+"nom": "Villers-sur-Mer",
+"population": 2440
+},
+"14755": {
+"lat": 49.3902,
+"lon": 0.121,
+"nom": "Villerville",
+"population": 620
+},
+"14756": {
+"lat": 48.9089,
+"lon": -0.5428,
+"nom": "La Villette",
+"population": 217
+},
+"14758": {
+"lat": 49.236,
+"lon": -0.4108,
+"nom": "Villons-les-Buissons",
+"population": 848
+},
+"14759": {
+"lat": 48.8993,
+"lon": -0.1381,
+"nom": "Villy-lez-Falaise",
+"population": 274
+},
+"14760": {
+"lat": 49.1052,
+"lon": -0.6408,
+"nom": "Villy-Bocage",
+"population": 728
+},
+"14761": {
+"lat": 49.1391,
+"lon": -0.1954,
+"nom": "Vimont",
+"population": 887
+},
+"14762": {
+"lat": 48.8199,
+"lon": -0.87,
+"nom": "Vire Normandie",
+"population": 17457
+},
+"14764": {
+"lat": 48.8748,
+"lon": -0.4228,
+"nom": "Pont-d'Ouilly",
+"population": 1018
+},
+"50002": {
+"lat": 49.1153,
+"lon": -1.1272,
+"nom": "Agneaux",
+"population": 4286
+},
+"50003": {
+"lat": 49.0298,
+"lon": -1.5807,
+"nom": "Agon-Coutainville",
+"population": 3020
+},
+"50004": {
+"lat": 49.2154,
+"lon": -1.0787,
+"nom": "Airel",
+"population": 515
+},
+"50006": {
+"lat": 49.1565,
+"lon": -1.1856,
+"nom": "Amigny",
+"population": 151
+},
+"50008": {
+"lat": 48.8456,
+"lon": -1.528,
+"nom": "Anctoville-sur-Boscq",
+"population": 435
+},
+"50013": {
+"lat": 49.6369,
+"lon": -1.2836,
+"nom": "Anneville-en-Saire",
+"population": 370
+},
+"50016": {
+"lat": 49.3275,
+"lon": -1.3333,
+"nom": "Appeville",
+"population": 200
+},
+"50019": {
+"lat": 48.5268,
+"lon": -1.4786,
+"nom": "Aucey-la-Plaine",
+"population": 412
+},
+"50021": {
+"lat": 49.4183,
+"lon": -1.2246,
+"nom": "Audouville-la-Hubert",
+"population": 78
+},
+"50022": {
+"lat": 49.5392,
+"lon": -1.3234,
+"nom": "Aumeville-Lestre",
+"population": 132
+},
+"50023": {
+"lat": 49.3001,
+"lon": -1.3212,
+"nom": "Auvers",
+"population": 683
+},
+"50024": {
+"lat": 49.2152,
+"lon": -1.3046,
+"nom": "Auxais",
+"population": 176
+},
+"50025": {
+"lat": 48.6759,
+"lon": -1.3452,
+"nom": "Avranches",
+"population": 10143
+},
+"50026": {
+"lat": 49.4563,
+"lon": -1.3123,
+"nom": "Azeville",
+"population": 79
+},
+"50027": {
+"lat": 48.7052,
+"lon": -1.4313,
+"nom": "Bacilly",
+"population": 921
+},
+"50028": {
+"lat": 48.924,
+"lon": -1.3038,
+"nom": "La Baleine",
+"population": 105
+},
+"50029": {
+"lat": 48.6091,
+"lon": -0.8433,
+"nom": "Barenton",
+"population": 1161
+},
+"50030": {
+"lat": 49.6689,
+"lon": -1.2652,
+"nom": "Barfleur",
+"population": 542
+},
+"50031": {
+"lat": 49.3787,
+"lon": -1.7753,
+"nom": "Barneville-Carteret",
+"population": 2223
+},
+"50032": {
+"lat": 49.1053,
+"lon": -1.0127,
+"nom": "La Barre-de-Semilly",
+"population": 1029
+},
+"50033": {
+"lat": 49.4277,
+"lon": -1.8029,
+"nom": "Baubigny",
+"population": 132
+},
+"50034": {
+"lat": 49.0866,
+"lon": -1.0675,
+"nom": "Baudre",
+"population": 613
+},
+"50036": {
+"lat": 49.3107,
+"lon": -1.3675,
+"nom": "Baupte",
+"population": 436
+},
+"50038": {
+"lat": 48.8362,
+"lon": -1.3667,
+"nom": "Beauchamps",
+"population": 441
+},
+"50039": {
+"lat": 48.9613,
+"lon": -1.1434,
+"nom": "Beaucoudray",
+"population": 136
+},
+"50040": {
+"lat": 48.7416,
+"lon": -0.9616,
+"nom": "Beauficel",
+"population": 122
+},
+"50041": {
+"lat": 49.6546,
+"lon": -1.8214,
+"nom": "La Hague",
+"population": 11484
+},
+"50042": {
+"lat": 48.6045,
+"lon": -1.5287,
+"nom": "Beauvoir",
+"population": 419
+},
+"50044": {
+"lat": 49.0547,
+"lon": -1.3513,
+"nom": "Belval",
+"population": 333
+},
+"50045": {
+"lat": 49.5309,
+"lon": -1.7743,
+"nom": "Benoîtville",
+"population": 640
+},
+"50046": {
+"lat": 49.1395,
+"lon": -0.9435,
+"nom": "Bérigny",
+"population": 442
+},
+"50048": {
+"lat": 48.8583,
+"lon": -1.1601,
+"nom": "Beslon",
+"population": 562
+},
+"50049": {
+"lat": 49.3766,
+"lon": -1.6318,
+"nom": "Besneville",
+"population": 661
+},
+"50050": {
+"lat": 48.9655,
+"lon": -1.0038,
+"nom": "Beuvrigny",
+"population": 131
+},
+"50052": {
+"lat": 49.3499,
+"lon": -1.3633,
+"nom": "Beuzeville-la-Bastille",
+"population": 148
+},
+"50054": {
+"lat": 49.0739,
+"lon": -0.8897,
+"nom": "Biéville",
+"population": 198
+},
+"50055": {
+"lat": 49.4303,
+"lon": -1.4866,
+"nom": "Biniville",
+"population": 118
+},
+"50058": {
+"lat": 49.0716,
+"lon": -1.5688,
+"nom": "Blainville-sur-Mer",
+"population": 1600
+},
+"50059": {
+"lat": 49.3745,
+"lon": -1.2944,
+"nom": "Blosville",
+"population": 310
+},
+"50060": {
+"lat": 48.869,
+"lon": -1.2511,
+"nom": "La Bloutière",
+"population": 423
+},
+"50062": {
+"lat": 48.8066,
+"lon": -1.1316,
+"nom": "Boisyvon",
+"population": 100
+},
+"50064": {
+"lat": 49.3873,
+"lon": -1.4645,
+"nom": "La Bonneville",
+"population": 173
+},
+"50066": {
+"lat": 48.7627,
+"lon": -1.5291,
+"nom": "Jullouville",
+"population": 2394
+},
+"50069": {
+"lat": 48.7944,
+"lon": -1.2892,
+"nom": "Bourguenolles",
+"population": 349
+},
+"50070": {
+"lat": 49.3907,
+"lon": -1.2543,
+"nom": "Boutteville",
+"population": 57
+},
+"50072": {
+"lat": 49.083,
+"lon": -1.5013,
+"nom": "Brainville",
+"population": 214
+},
+"50074": {
+"lat": 48.727,
+"lon": -1.1761,
+"nom": "Brécey",
+"population": 2172
+},
+"50076": {
+"lat": 48.8979,
+"lon": -1.5278,
+"nom": "Bréhal",
+"population": 3487
+},
+"50077": {
+"lat": 49.6514,
+"lon": -1.5084,
+"nom": "Bretteville",
+"population": 1027
+},
+"50078": {
+"lat": 49.2551,
+"lon": -1.6267,
+"nom": "Bretteville-sur-Ay",
+"population": 444
+},
+"50079": {
+"lat": 49.5375,
+"lon": -1.6643,
+"nom": "Breuville",
+"population": 406
+},
+"50081": {
+"lat": 48.8697,
+"lon": -1.5549,
+"nom": "Bréville-sur-Mer",
+"population": 791
+},
+"50082": {
+"lat": 49.4621,
+"lon": -1.6628,
+"nom": "Bricquebec-en-Cotentin",
+"population": 5893
+},
+"50083": {
+"lat": 49.5347,
+"lon": -1.7193,
+"nom": "Bricquebosq",
+"population": 638
+},
+"50084": {
+"lat": 49.0382,
+"lon": -1.4755,
+"nom": "Bricqueville-la-Blouette",
+"population": 530
+},
+"50085": {
+"lat": 48.9204,
+"lon": -1.5206,
+"nom": "Bricqueville-sur-Mer",
+"population": 1261
+},
+"50086": {
+"lat": 49.6251,
+"lon": -1.4102,
+"nom": "Brillevast",
+"population": 318
+},
+"50087": {
+"lat": 49.5521,
+"lon": -1.5783,
+"nom": "Brix",
+"population": 2165
+},
+"50088": {
+"lat": 48.7226,
+"lon": -0.9668,
+"nom": "Brouains",
+"population": 140
+},
+"50090": {
+"lat": 48.5245,
+"lon": -0.9747,
+"nom": "Buais-Les-Monts",
+"population": 611
+},
+"50092": {
+"lat": 49.0853,
+"lon": -1.3846,
+"nom": "Cambernon",
+"population": 677
+},
+"50093": {
+"lat": 49.072,
+"lon": -1.2832,
+"nom": "Cametours",
+"population": 434
+},
+"50094": {
+"lat": 49.0893,
+"lon": -1.3397,
+"nom": "Camprond",
+"population": 374
+},
+"50095": {
+"lat": 49.0706,
+"lon": -1.1583,
+"nom": "Canisy",
+"population": 1707
+},
+"50096": {
+"lat": 49.642,
+"lon": -1.3625,
+"nom": "Canteloup",
+"population": 220
+},
+"50097": {
+"lat": 49.3472,
+"lon": -1.6314,
+"nom": "Canville-la-Rocque",
+"population": 125
+},
+"50098": {
+"lat": 49.0659,
+"lon": -1.2499,
+"nom": "Carantilly",
+"population": 619
+},
+"50099": {
+"lat": 49.3061,
+"lon": -1.2118,
+"nom": "Carentan-les-Marais",
+"population": 10218
+},
+"50101": {
+"lat": 49.6579,
+"lon": -1.4493,
+"nom": "Carneville",
+"population": 240
+},
+"50102": {
+"lat": 48.7505,
+"lon": -1.5568,
+"nom": "Carolles",
+"population": 774
+},
+"50105": {
+"lat": 49.3565,
+"lon": -1.5654,
+"nom": "Catteville",
+"population": 106
+},
+"50106": {
+"lat": 49.1914,
+"lon": -1.1221,
+"nom": "Cavigny",
+"population": 269
+},
+"50108": {
+"lat": 48.6302,
+"lon": -1.3895,
+"nom": "Céaux",
+"population": 414
+},
+"50109": {
+"lat": 48.9075,
+"lon": -1.4389,
+"nom": "Cérences",
+"population": 1852
+},
+"50110": {
+"lat": 49.1967,
+"lon": -0.938,
+"nom": "Cerisy-la-Forêt",
+"population": 1004
+},
+"50111": {
+"lat": 49.037,
+"lon": -1.271,
+"nom": "Cerisy-la-Salle",
+"population": 1005
+},
+"50112": {
+"lat": 48.764,
+"lon": -1.2442,
+"nom": "La Chaise-Baudouin",
+"population": 435
+},
+"50115": {
+"lat": 48.767,
+"lon": -1.3923,
+"nom": "Le Grippon",
+"population": 391
+},
+"50117": {
+"lat": 48.7405,
+"lon": -1.5259,
+"nom": "Champeaux",
+"population": 349
+},
+"50118": {
+"lat": 48.8357,
+"lon": -1.3188,
+"nom": "Champrepus",
+"population": 322
+},
+"50120": {
+"lat": 48.8918,
+"lon": -1.4784,
+"nom": "Chanteloup",
+"population": 407
+},
+"50121": {
+"lat": 48.8094,
+"lon": -1.1677,
+"nom": "La Chapelle-Cécelin",
+"population": 245
+},
+"50124": {
+"lat": 48.6634,
+"lon": -1.1495,
+"nom": "La Chapelle-Urée",
+"population": 172
+},
+"50126": {
+"lat": 48.7368,
+"lon": -1.3346,
+"nom": "Chavoy",
+"population": 126
+},
+"50129": {
+"lat": 49.6277,
+"lon": -1.6356,
+"nom": "Cherbourg-en-Cotentin",
+"population": 78258
+},
+"50130": {
+"lat": 48.8011,
+"lon": -1.2009,
+"nom": "Chérencé-le-Héron",
+"population": 436
+},
+"50135": {
+"lat": 49.6496,
+"lon": -1.3696,
+"nom": "Clitourps",
+"population": 225
+},
+"50137": {
+"lat": 48.8704,
+"lon": -1.1914,
+"nom": "La Colombe",
+"population": 626
+},
+"50138": {
+"lat": 49.453,
+"lon": -1.4938,
+"nom": "Colomby",
+"population": 569
+},
+"50139": {
+"lat": 49.0503,
+"lon": -1.0409,
+"nom": "Condé-sur-Vire",
+"population": 4137
+},
+"50142": {
+"lat": 49.6869,
+"lon": -1.3685,
+"nom": "Vicq-sur-Mer",
+"population": 1093
+},
+"50143": {
+"lat": 48.8707,
+"lon": -1.5321,
+"nom": "Coudeville-sur-Mer",
+"population": 887
+},
+"50144": {
+"lat": 48.786,
+"lon": -1.0997,
+"nom": "Coulouvray-Boisbenâtre",
+"population": 531
+},
+"50145": {
+"lat": 49.0517,
+"lon": -1.392,
+"nom": "Courcy",
+"population": 639
+},
+"50146": {
+"lat": 48.63,
+"lon": -1.4243,
+"nom": "Courtils",
+"population": 210
+},
+"50147": {
+"lat": 49.0552,
+"lon": -1.4451,
+"nom": "Coutances",
+"population": 8321
+},
+"50148": {
+"lat": 49.1618,
+"lon": -1.0099,
+"nom": "Couvains",
+"population": 562
+},
+"50149": {
+"lat": 49.561,
+"lon": -1.6828,
+"nom": "Couville",
+"population": 1249
+},
+"50150": {
+"lat": 49.554,
+"lon": -1.3333,
+"nom": "Crasville",
+"population": 223
+},
+"50151": {
+"lat": 49.1994,
+"lon": -1.5616,
+"nom": "Créances",
+"population": 2067
+},
+"50152": {
+"lat": 48.7102,
+"lon": -1.1132,
+"nom": "Les Cresnays",
+"population": 227
+},
+"50155": {
+"lat": 48.5821,
+"lon": -1.3807,
+"nom": "Crollon",
+"population": 301
+},
+"50156": {
+"lat": 49.3846,
+"lon": -1.4764,
+"nom": "Crosville-sur-Douve",
+"population": 62
+},
+"50158": {
+"lat": 48.7302,
+"lon": -1.1028,
+"nom": "Cuves",
+"population": 256
+},
+"50159": {
+"lat": 49.0325,
+"lon": -1.221,
+"nom": "Dangy",
+"population": 648
+},
+"50161": {
+"lat": 49.2088,
+"lon": -1.1661,
+"nom": "Le Dézert",
+"population": 601
+},
+"50162": {
+"lat": 49.6318,
+"lon": -1.5278,
+"nom": "Digosville",
+"population": 1681
+},
+"50164": {
+"lat": 48.9937,
+"lon": -1.0293,
+"nom": "Domjean",
+"population": 999
+},
+"50165": {
+"lat": 48.852,
+"lon": -1.5732,
+"nom": "Donville-les-Bains",
+"population": 3146
+},
+"50166": {
+"lat": 49.3335,
+"lon": -1.5515,
+"nom": "Doville",
+"population": 321
+},
+"50167": {
+"lat": 48.7199,
+"lon": -1.4898,
+"nom": "Dragey-Ronthon",
+"population": 785
+},
+"50168": {
+"lat": 48.62,
+"lon": -1.2661,
+"nom": "Ducey-Les Chéris",
+"population": 2784
+},
+"50169": {
+"lat": 49.4578,
+"lon": -1.3813,
+"nom": "Écausseville",
+"population": 112
+},
+"50172": {
+"lat": 49.4614,
+"lon": -1.3399,
+"nom": "Émondeville",
+"population": 341
+},
+"50174": {
+"lat": 48.8333,
+"lon": -1.3799,
+"nom": "Équilly",
+"population": 194
+},
+"50175": {
+"lat": 49.4738,
+"lon": -1.395,
+"nom": "Éroudeville",
+"population": 194
+},
+"50176": {
+"lat": 49.4707,
+"lon": -1.5709,
+"nom": "L'Étang-Bertrand",
+"population": 350
+},
+"50177": {
+"lat": 49.3859,
+"lon": -1.4366,
+"nom": "Étienville",
+"population": 368
+},
+"50178": {
+"lat": 49.6805,
+"lon": -1.455,
+"nom": "Fermanville",
+"population": 1283
+},
+"50181": {
+"lat": 49.1463,
+"lon": -1.3154,
+"nom": "Feugères",
+"population": 356
+},
+"50182": {
+"lat": 49.1752,
+"lon": -1.4919,
+"nom": "La Feuillie",
+"population": 302
+},
+"50183": {
+"lat": 49.3948,
+"lon": -1.6652,
+"nom": "Fierville-les-Mines",
+"population": 348
+},
+"50184": {
+"lat": 49.5327,
+"lon": -1.8658,
+"nom": "Flamanville",
+"population": 1639
+},
+"50185": {
+"lat": 48.8497,
+"lon": -1.2649,
+"nom": "Fleury",
+"population": 1101
+},
+"50186": {
+"lat": 49.4755,
+"lon": -1.4516,
+"nom": "Flottemanville",
+"population": 230
+},
+"50188": {
+"lat": 48.8201,
+"lon": -1.4191,
+"nom": "Folligny",
+"population": 1119
+},
+"50190": {
+"lat": 49.4922,
+"lon": -1.3053,
+"nom": "Fontenay-sur-Mer",
+"population": 161
+},
+"50192": {
+"lat": 48.9651,
+"lon": -1.0388,
+"nom": "Fourneaux",
+"population": 131
+},
+"50193": {
+"lat": 48.7086,
+"lon": -0.8207,
+"nom": "Le Fresne-Poret",
+"population": 226
+},
+"50194": {
+"lat": 49.4445,
+"lon": -1.3515,
+"nom": "Fresville",
+"population": 373
+},
+"50195": {
+"lat": 48.7707,
+"lon": -0.9668,
+"nom": "Gathemo",
+"population": 265
+},
+"50196": {
+"lat": 49.6793,
+"lon": -1.2942,
+"nom": "Gatteville-le-Phare",
+"population": 465
+},
+"50197": {
+"lat": 48.8903,
+"lon": -1.3244,
+"nom": "Gavray-sur-Sienne",
+"population": 2047
+},
+"50198": {
+"lat": 49.1269,
+"lon": -1.5543,
+"nom": "Geffosses",
+"population": 501
+},
+"50199": {
+"lat": 48.6831,
+"lon": -1.4785,
+"nom": "Genêts",
+"population": 451
+},
+"50200": {
+"lat": 48.6735,
+"lon": -0.7991,
+"nom": "Ger",
+"population": 824
+},
+"50205": {
+"lat": 48.6896,
+"lon": -1.2844,
+"nom": "La Godefroy",
+"population": 301
+},
+"50207": {
+"lat": 49.4403,
+"lon": -1.5136,
+"nom": "Golleville",
+"population": 163
+},
+"50208": {
+"lat": 49.231,
+"lon": -1.4019,
+"nom": "Gonfreville",
+"population": 164
+},
+"50209": {
+"lat": 49.6205,
+"lon": -1.4697,
+"nom": "Gonneville-Le Theil",
+"population": 1513
+},
+"50210": {
+"lat": 49.2647,
+"lon": -1.3902,
+"nom": "Gorges",
+"population": 350
+},
+"50214": {
+"lat": 48.9253,
+"lon": -1.0901,
+"nom": "Gouvets",
+"population": 295
+},
+"50215": {
+"lat": 49.1077,
+"lon": -1.5315,
+"nom": "Gouville-sur-Mer",
+"population": 3274
+},
+"50216": {
+"lat": 49.2358,
+"lon": -1.1961,
+"nom": "Graignes-Mesnil-Angot",
+"population": 797
+},
+"50217": {
+"lat": 48.6888,
+"lon": -1.1778,
+"nom": "Le Grand-Celland",
+"population": 592
+},
+"50218": {
+"lat": 48.8724,
+"lon": -1.7657,
+"nom": "Granville",
+"population": 12510
+},
+"50219": {
+"lat": 49.0663,
+"lon": -1.4883,
+"nom": "Gratot",
+"population": 679
+},
+"50221": {
+"lat": 48.956,
+"lon": -1.3522,
+"nom": "Grimesnil",
+"population": 71
+},
+"50222": {
+"lat": 49.5078,
+"lon": -1.7336,
+"nom": "Grosville",
+"population": 809
+},
+"50225": {
+"lat": 48.9683,
+"lon": -1.2186,
+"nom": "Le Guislain",
+"population": 135
+},
+"50227": {
+"lat": 49.4502,
+"lon": -1.4113,
+"nom": "Le Ham",
+"population": 309
+},
+"50228": {
+"lat": 48.9483,
+"lon": -1.2625,
+"nom": "Hambye",
+"population": 1072
+},
+"50229": {
+"lat": 48.5438,
+"lon": -1.226,
+"nom": "Hamelin",
+"population": 111
+},
+"50230": {
+"lat": 49.5777,
+"lon": -1.6461,
+"nom": "Hardinvast",
+"population": 928
+},
+"50231": {
+"lat": 48.9748,
+"lon": -1.541,
+"nom": "Hauteville-sur-Mer",
+"population": 707
+},
+"50232": {
+"lat": 49.1255,
+"lon": -1.3038,
+"nom": "Hauteville-la-Guichard",
+"population": 440
+},
+"50233": {
+"lat": 49.4302,
+"lon": -1.4697,
+"nom": "Hautteville-Bocage",
+"population": 152
+},
+"50234": {
+"lat": 48.982,
+"lon": -1.1901,
+"nom": "La Haye-Bellefond",
+"population": 63
+},
+"50235": {
+"lat": 49.3933,
+"lon": -1.732,
+"nom": "La Haye-d'Ectot",
+"population": 285
+},
+"50236": {
+"lat": 49.2873,
+"lon": -1.5966,
+"nom": "La Haye",
+"population": 4029
+},
+"50237": {
+"lat": 48.8134,
+"lon": -1.3732,
+"nom": "La Haye-Pesnel",
+"population": 1302
+},
+"50238": {
+"lat": 49.5744,
+"lon": -1.8044,
+"nom": "Héauville",
+"population": 456
+},
+"50239": {
+"lat": 49.1306,
+"lon": -1.1926,
+"nom": "Thèreval",
+"population": 1775
+},
+"50240": {
+"lat": 49.5611,
+"lon": -1.7843,
+"nom": "Helleville",
+"population": 567
+},
+"50241": {
+"lat": 49.4624,
+"lon": -1.4373,
+"nom": "Hémevez",
+"population": 189
+},
+"50243": {
+"lat": 49.0357,
+"lon": -1.5159,
+"nom": "Heugueville-sur-Sienne",
+"population": 458
+},
+"50246": {
+"lat": 49.3716,
+"lon": -1.2572,
+"nom": "Hiesville",
+"population": 72
+},
+"50247": {
+"lat": 48.8083,
+"lon": -1.4014,
+"nom": "Hocquigny",
+"population": 196
+},
+"50251": {
+"lat": 49.5078,
+"lon": -1.4293,
+"nom": "Huberville",
+"population": 361
+},
+"50252": {
+"lat": 48.8709,
+"lon": -1.4652,
+"nom": "Hudimesnil",
+"population": 928
+},
+"50253": {
+"lat": 48.6103,
+"lon": -1.4498,
+"nom": "Huisnes-sur-Mer",
+"population": 169
+},
+"50256": {
+"lat": 48.6236,
+"lon": -1.1798,
+"nom": "Isigny-le-Buat",
+"population": 3183
+},
+"50258": {
+"lat": 49.4698,
+"lon": -1.3523,
+"nom": "Joganville",
+"population": 84
+},
+"50259": {
+"lat": 48.5934,
+"lon": -1.3465,
+"nom": "Juilley",
+"population": 691
+},
+"50260": {
+"lat": 48.679,
+"lon": -1.0161,
+"nom": "Juvigny les Vallées",
+"population": 1674
+},
+"50261": {
+"lat": 49.0797,
+"lon": -0.914,
+"nom": "Lamberville",
+"population": 167
+},
+"50262": {
+"lat": 48.8171,
+"lon": -1.2835,
+"nom": "La Lande-d'Airou",
+"population": 535
+},
+"50263": {
+"lat": 48.5673,
+"lon": -1.0271,
+"nom": "Lapenty",
+"population": 381
+},
+"50265": {
+"lat": 49.2505,
+"lon": -1.4558,
+"nom": "Laulne",
+"population": 186
+},
+"50266": {
+"lat": 48.9343,
+"lon": -1.3805,
+"nom": "Lengronne",
+"population": 467
+},
+"50267": {
+"lat": 49.2236,
+"lon": -1.5257,
+"nom": "Lessay",
+"population": 2278
+},
+"50268": {
+"lat": 49.5235,
+"lon": -1.3227,
+"nom": "Lestre",
+"population": 242
+},
+"50269": {
+"lat": 49.3504,
+"lon": -1.3244,
+"nom": "Liesville-sur-Douve",
+"population": 218
+},
+"50270": {
+"lat": 49.4819,
+"lon": -1.4724,
+"nom": "Lieusaint",
+"population": 408
+},
+"50271": {
+"lat": 48.7388,
+"lon": -1.0255,
+"nom": "Lingeard",
+"population": 80
+},
+"50272": {
+"lat": 48.9529,
+"lon": -1.5302,
+"nom": "Tourneville-sur-Mer",
+"population": 1666
+},
+"50273": {
+"lat": 49.3053,
+"lon": -1.4417,
+"nom": "Montsenelle",
+"population": 1450
+},
+"50274": {
+"lat": 48.5372,
+"lon": -1.084,
+"nom": "Les Loges-Marchis",
+"population": 1051
+},
+"50275": {
+"lat": 48.754,
+"lon": -1.1623,
+"nom": "Les Loges-sur-Brécey",
+"population": 115
+},
+"50276": {
+"lat": 48.7301,
+"lon": -1.3927,
+"nom": "Lolif",
+"population": 604
+},
+"50277": {
+"lat": 48.8605,
+"lon": -1.5371,
+"nom": "Longueville",
+"population": 638
+},
+"50278": {
+"lat": 48.8633,
+"lon": -1.4257,
+"nom": "Le Loreur",
+"population": 258
+},
+"50279": {
+"lat": 49.0976,
+"lon": -1.3026,
+"nom": "Le Lorey",
+"population": 555
+},
+"50281": {
+"lat": 48.7871,
+"lon": -1.411,
+"nom": "La Lucerne-d'Outremer",
+"population": 880
+},
+"50282": {
+"lat": 48.7621,
+"lon": -1.3329,
+"nom": "Le Luot",
+"population": 275
+},
+"50283": {
+"lat": 49.1399,
+"lon": -1.0457,
+"nom": "La Luzerne",
+"population": 87
+},
+"50285": {
+"lat": 49.4538,
+"lon": -1.5535,
+"nom": "Magneville",
+"population": 321
+},
+"50288": {
+"lat": 48.6979,
+"lon": -1.3877,
+"nom": "Marcey-les-Grèves",
+"population": 1275
+},
+"50289": {
+"lat": 49.1927,
+"lon": -1.3133,
+"nom": "Marchésieux",
+"population": 665
+},
+"50290": {
+"lat": 48.6539,
+"lon": -1.245,
+"nom": "Marcilly",
+"population": 355
+},
+"50291": {
+"lat": 48.9005,
+"lon": -1.1253,
+"nom": "Margueray",
+"population": 119
+},
+"50292": {
+"lat": 49.1256,
+"lon": -1.2609,
+"nom": "Marigny-Le-Lozon",
+"population": 2761
+},
+"50294": {
+"lat": 49.5979,
+"lon": -1.6415,
+"nom": "Martinvast",
+"population": 1348
+},
+"50295": {
+"lat": 48.9568,
+"lon": -1.1993,
+"nom": "Maupertuis",
+"population": 145
+},
+"50296": {
+"lat": 49.6566,
+"lon": -1.4842,
+"nom": "Maupertus-sur-Mer",
+"population": 238
+},
+"50297": {
+"lat": 49.1697,
+"lon": -1.0985,
+"nom": "La Meauffe",
+"population": 993
+},
+"50298": {
+"lat": 49.2826,
+"lon": -1.3008,
+"nom": "Méautis",
+"population": 648
+},
+"50299": {
+"lat": 49.3731,
+"lon": -1.6926,
+"nom": "Le Mesnil",
+"population": 189
+},
+"50300": {
+"lat": 48.6992,
+"lon": -1.0651,
+"nom": "Le Mesnil-Adelée",
+"population": 157
+},
+"50302": {
+"lat": 49.1045,
+"lon": -1.2128,
+"nom": "Le Mesnil-Amey",
+"population": 288
+},
+"50304": {
+"lat": 48.945,
+"lon": -1.4125,
+"nom": "Le Mesnil-Aubert",
+"population": 197
+},
+"50305": {
+"lat": 49.5959,
+"lon": -1.5285,
+"nom": "Le Mesnil-au-Val",
+"population": 729
+},
+"50310": {
+"lat": 49.164,
+"lon": -1.2382,
+"nom": "Le Mesnil-Eury",
+"population": 188
+},
+"50311": {
+"lat": 48.8639,
+"lon": -1.3035,
+"nom": "Le Mesnil-Garnier",
+"population": 220
+},
+"50312": {
+"lat": 48.7221,
+"lon": -1.0599,
+"nom": "Le Mesnil-Gilbert",
+"population": 146
+},
+"50315": {
+"lat": 48.632,
+"lon": -1.0801,
+"nom": "Le Mesnillard",
+"population": 257
+},
+"50317": {
+"lat": 48.6686,
+"lon": -1.2184,
+"nom": "Le Mesnil-Ozenne",
+"population": 265
+},
+"50321": {
+"lat": 49.1395,
+"lon": -1.0758,
+"nom": "Le Mesnil-Rouxelin",
+"population": 469
+},
+"50324": {
+"lat": 49.2254,
+"lon": -1.1644,
+"nom": "Le Mesnil-Véneron",
+"population": 107
+},
+"50326": {
+"lat": 48.8603,
+"lon": -1.3414,
+"nom": "Le Mesnil-Villeman",
+"population": 238
+},
+"50327": {
+"lat": 48.8602,
+"lon": -1.4042,
+"nom": "La Meurdraquière",
+"population": 195
+},
+"50328": {
+"lat": 49.189,
+"lon": -1.4588,
+"nom": "Millières",
+"population": 759
+},
+"50332": {
+"lat": 49.3995,
+"lon": -1.7818,
+"nom": "Les Moitiers-d'Allonne",
+"population": 742
+},
+"50334": {
+"lat": 48.937,
+"lon": -1.1328,
+"nom": "Montabot",
+"population": 271
+},
+"50335": {
+"lat": 49.5699,
+"lon": -1.4162,
+"nom": "Montaigu-la-Brisette",
+"population": 495
+},
+"50336": {
+"lat": 48.8917,
+"lon": -1.2716,
+"nom": "Montaigu-les-Bois",
+"population": 204
+},
+"50338": {
+"lat": 48.8809,
+"lon": -1.1056,
+"nom": "Montbray",
+"population": 340
+},
+"50340": {
+"lat": 49.1171,
+"lon": -1.3478,
+"nom": "Montcuit",
+"population": 180
+},
+"50341": {
+"lat": 49.4989,
+"lon": -1.3886,
+"nom": "Montebourg",
+"population": 1925
+},
+"50342": {
+"lat": 49.655,
+"lon": -1.2627,
+"nom": "Montfarville",
+"population": 798
+},
+"50345": {
+"lat": 49.0891,
+"lon": -1.4191,
+"nom": "Monthuchon",
+"population": 705
+},
+"50347": {
+"lat": 48.5287,
+"lon": -1.2953,
+"nom": "Montjoie-Saint-Martin",
+"population": 250
+},
+"50349": {
+"lat": 48.9932,
+"lon": -1.5305,
+"nom": "Montmartin-sur-Mer",
+"population": 1425
+},
+"50350": {
+"lat": 49.0266,
+"lon": -1.3218,
+"nom": "Montpinchon",
+"population": 543
+},
+"50351": {
+"lat": 49.1096,
+"lon": -0.9005,
+"nom": "Montrabot",
+"population": 70
+},
+"50352": {
+"lat": 49.1307,
+"lon": -1.2429,
+"nom": "Montreuil-sur-Lozon",
+"population": 339
+},
+"50353": {
+"lat": 48.6245,
+"lon": -1.5278,
+"nom": "Le Mont-Saint-Michel",
+"population": 23
+},
+"50356": {
+"lat": 49.203,
+"lon": -1.0548,
+"nom": "Moon-sur-Elle",
+"population": 781
+},
+"50357": {
+"lat": 48.8811,
+"lon": -1.0704,
+"nom": "Morigny",
+"population": 70
+},
+"50359": {
+"lat": 48.6077,
+"lon": -0.9259,
+"nom": "Mortain-Bocage",
+"population": 2961
+},
+"50360": {
+"lat": 49.4748,
+"lon": -1.5178,
+"nom": "Morville",
+"population": 277
+},
+"50361": {
+"lat": 48.7831,
+"lon": -1.3514,
+"nom": "La Mouche",
+"population": 249
+},
+"50362": {
+"lat": 48.5489,
+"lon": -1.0466,
+"nom": "Moulines",
+"population": 280
+},
+"50363": {
+"lat": 48.9955,
+"lon": -1.1354,
+"nom": "Moyon Villages",
+"population": 1489
+},
+"50364": {
+"lat": 49.1373,
+"lon": -1.4755,
+"nom": "Muneville-le-Bingard",
+"population": 725
+},
+"50365": {
+"lat": 48.9379,
+"lon": -1.4835,
+"nom": "Muneville-sur-Mer",
+"population": 491
+},
+"50368": {
+"lat": 49.2414,
+"lon": -1.3724,
+"nom": "Nay",
+"population": 70
+},
+"50369": {
+"lat": 49.5039,
+"lon": -1.5507,
+"nom": "Négreville",
+"population": 845
+},
+"50370": {
+"lat": 49.4258,
+"lon": -1.5624,
+"nom": "Néhou",
+"population": 609
+},
+"50371": {
+"lat": 48.6604,
+"lon": -0.9461,
+"nom": "Le Neufbourg",
+"population": 397
+},
+"50372": {
+"lat": 49.3133,
+"lon": -1.5279,
+"nom": "Neufmesnil",
+"population": 176
+},
+"50373": {
+"lat": 49.4233,
+"lon": -1.334,
+"nom": "Neuville-au-Plain",
+"population": 81
+},
+"50374": {
+"lat": 49.3494,
+"lon": -1.5966,
+"nom": "Neuville-en-Beaumont",
+"population": 27
+},
+"50376": {
+"lat": 49.0327,
+"lon": -1.4107,
+"nom": "Nicorps",
+"population": 354
+},
+"50378": {
+"lat": 48.9941,
+"lon": -1.2663,
+"nom": "Notre-Dame-de-Cenilly",
+"population": 637
+},
+"50379": {
+"lat": 48.7464,
+"lon": -1.198,
+"nom": "Notre-Dame-de-Livoye",
+"population": 164
+},
+"50382": {
+"lat": 49.6195,
+"lon": -1.6803,
+"nom": "Nouainville",
+"population": 607
+},
+"50384": {
+"lat": 49.5473,
+"lon": -1.367,
+"nom": "Octeville-l'Avenel",
+"population": 235
+},
+"50387": {
+"lat": 49.4245,
+"lon": -1.4419,
+"nom": "Orglandes",
+"population": 346
+},
+"50388": {
+"lat": 49.0092,
+"lon": -1.4763,
+"nom": "Orval sur Sienne",
+"population": 1233
+},
+"50389": {
+"lat": 49.0221,
+"lon": -1.3655,
+"nom": "Ouville",
+"population": 439
+},
+"50390": {
+"lat": 49.5037,
+"lon": -1.3421,
+"nom": "Ozeville",
+"population": 159
+},
+"50391": {
+"lat": 48.6071,
+"lon": -1.0655,
+"nom": "Grandparigny",
+"population": 2605
+},
+"50393": {
+"lat": 48.9174,
+"lon": -1.1939,
+"nom": "Percy-en-Normandie",
+"population": 2641
+},
+"50394": {
+"lat": 49.1929,
+"lon": -1.4136,
+"nom": "Périers",
+"population": 2376
+},
+"50395": {
+"lat": 49.612,
+"lon": -1.314,
+"nom": "La Pernelle",
+"population": 286
+},
+"50397": {
+"lat": 48.7344,
+"lon": -0.9989,
+"nom": "Perriers-en-Beauficel",
+"population": 207
+},
+"50398": {
+"lat": 49.0572,
+"lon": -0.8939,
+"nom": "Le Perron",
+"population": 188
+},
+"50399": {
+"lat": 48.6984,
+"lon": -1.2152,
+"nom": "Le Petit-Celland",
+"population": 176
+},
+"50400": {
+"lat": 49.38,
+"lon": -1.3964,
+"nom": "Picauville",
+"population": 3228
+},
+"50401": {
+"lat": 49.4665,
+"lon": -1.773,
+"nom": "Pierreville",
+"population": 757
+},
+"50402": {
+"lat": 49.5118,
+"lon": -1.811,
+"nom": "Les Pieux",
+"population": 3249
+},
+"50403": {
+"lat": 49.1641,
+"lon": -1.5558,
+"nom": "Pirou",
+"population": 1514
+},
+"50405": {
+"lat": 49.2792,
+"lon": -1.4345,
+"nom": "Le Plessis-Lastelle",
+"population": 237
+},
+"50407": {
+"lat": 48.6154,
+"lon": -1.3203,
+"nom": "Poilley",
+"population": 969
+},
+"50408": {
+"lat": 48.6251,
+"lon": -1.3539,
+"nom": "Pontaubault",
+"population": 579
+},
+"50409": {
+"lat": 49.1829,
+"lon": -1.1735,
+"nom": "Pont-Hébert",
+"population": 1897
+},
+"50410": {
+"lat": 48.5612,
+"lon": -1.462,
+"nom": "Pontorson",
+"population": 4280
+},
+"50411": {
+"lat": 48.7124,
+"lon": -1.3277,
+"nom": "Ponts",
+"population": 708
+},
+"50412": {
+"lat": 49.3403,
+"lon": -1.6888,
+"nom": "Port-Bail-sur-Mer",
+"population": 2520
+},
+"50413": {
+"lat": 48.6042,
+"lon": -1.3766,
+"nom": "Précey",
+"population": 559
+},
+"50417": {
+"lat": 49.5853,
+"lon": -1.3266,
+"nom": "Quettehou",
+"population": 1811
+},
+"50419": {
+"lat": 48.968,
+"lon": -1.4322,
+"nom": "Quettreville-sur-Sienne",
+"population": 3167
+},
+"50420": {
+"lat": 49.0739,
+"lon": -1.2102,
+"nom": "Quibou",
+"population": 858
+},
+"50421": {
+"lat": 49.5107,
+"lon": -1.3056,
+"nom": "Quinéville",
+"population": 258
+},
+"50422": {
+"lat": 49.2094,
+"lon": -1.3449,
+"nom": "Raids",
+"population": 216
+},
+"50423": {
+"lat": 49.1465,
+"lon": -1.1314,
+"nom": "Rampan",
+"population": 230
+},
+"50425": {
+"lat": 49.5196,
+"lon": -1.6634,
+"nom": "Rauville-la-Bigot",
+"population": 1082
+},
+"50426": {
+"lat": 49.3894,
+"lon": -1.5044,
+"nom": "Rauville-la-Place",
+"population": 399
+},
+"50428": {
+"lat": 48.6771,
+"lon": -1.1126,
+"nom": "Reffuveille",
+"population": 550
+},
+"50429": {
+"lat": 49.0153,
+"lon": -1.5361,
+"nom": "Regnéville-sur-Mer",
+"population": 730
+},
+"50430": {
+"lat": 49.4109,
+"lon": -1.4752,
+"nom": "Reigneville-Bocage",
+"population": 34
+},
+"50431": {
+"lat": 49.1757,
+"lon": -1.2445,
+"nom": "Remilly Les Marais",
+"population": 1062
+},
+"50433": {
+"lat": 49.6271,
+"lon": -1.2542,
+"nom": "Réville",
+"population": 1040
+},
+"50435": {
+"lat": 49.5027,
+"lon": -1.598,
+"nom": "Rocheville",
+"population": 620
+},
+"50436": {
+"lat": 48.6317,
+"lon": -0.9934,
+"nom": "Romagny Fontenay",
+"population": 1243
+},
+"50437": {
+"lat": 48.9849,
+"lon": -1.3319,
+"nom": "Roncey",
+"population": 770
+},
+"50442": {
+"lat": 49.4814,
+"lon": -1.8256,
+"nom": "Le Rozel",
+"population": 258
+},
+"50443": {
+"lat": 48.4977,
+"lon": -1.4594,
+"nom": "Sacey",
+"population": 508
+},
+"50444": {
+"lat": 49.0411,
+"lon": -0.9306,
+"nom": "Saint-Amand-Villages",
+"population": 2525
+},
+"50445": {
+"lat": 49.2405,
+"lon": -1.2515,
+"nom": "Saint-André-de-Bohon",
+"population": 375
+},
+"50446": {
+"lat": 49.1357,
+"lon": -1.0232,
+"nom": "Saint-André-de-l'Épine",
+"population": 555
+},
+"50447": {
+"lat": 48.8064,
+"lon": -1.4999,
+"nom": "Saint-Aubin-des-Préaux",
+"population": 488
+},
+"50448": {
+"lat": 48.5684,
+"lon": -1.291,
+"nom": "Saint-Aubin-de-Terregatte",
+"population": 645
+},
+"50450": {
+"lat": 48.6838,
+"lon": -0.9495,
+"nom": "Saint-Barthélemy",
+"population": 342
+},
+"50451": {
+"lat": 48.7003,
+"lon": -1.2978,
+"nom": "Saint-Brice",
+"population": 140
+},
+"50452": {
+"lat": 48.5424,
+"lon": -1.1321,
+"nom": "Saint-Brice-de-Landelles",
+"population": 652
+},
+"50453": {
+"lat": 48.8344,
+"lon": -1.1866,
+"nom": "Sainte-Cécile",
+"population": 792
+},
+"50454": {
+"lat": 49.5561,
+"lon": -1.7351,
+"nom": "Saint-Christophe-du-Foc",
+"population": 409
+},
+"50455": {
+"lat": 49.1871,
+"lon": -1.0448,
+"nom": "Saint-Clair-sur-l'Elle",
+"population": 959
+},
+"50456": {
+"lat": 48.6685,
+"lon": -0.8937,
+"nom": "Saint-Clément-Rancoudray",
+"population": 555
+},
+"50457": {
+"lat": 49.4161,
+"lon": -1.5093,
+"nom": "Sainte-Colombe",
+"population": 181
+},
+"50461": {
+"lat": 49.4848,
+"lon": -1.4155,
+"nom": "Saint-Cyr-Bocage",
+"population": 213
+},
+"50462": {
+"lat": 48.5694,
+"lon": -0.8288,
+"nom": "Saint-Cyr-du-Bailleul",
+"population": 345
+},
+"50463": {
+"lat": 48.9413,
+"lon": -1.3232,
+"nom": "Saint-Denis-le-Gast",
+"population": 530
+},
+"50464": {
+"lat": 48.9932,
+"lon": -1.3748,
+"nom": "Saint-Denis-le-Vêtu",
+"population": 590
+},
+"50467": {
+"lat": 49.4907,
+"lon": -1.3558,
+"nom": "Saint-Floxel",
+"population": 489
+},
+"50468": {
+"lat": 49.2263,
+"lon": -1.1091,
+"nom": "Saint-Fromond",
+"population": 758
+},
+"50469": {
+"lat": 49.6597,
+"lon": -1.3096,
+"nom": "Sainte-Geneviève",
+"population": 299
+},
+"50471": {
+"lat": 49.3638,
+"lon": -1.7289,
+"nom": "Saint-Georges-de-la-Rivière",
+"population": 250
+},
+"50472": {
+"lat": 48.7395,
+"lon": -1.2211,
+"nom": "Saint-Georges-de-Livoye",
+"population": 204
+},
+"50473": {
+"lat": 49.1511,
+"lon": -0.9792,
+"nom": "Saint-Georges-d'Elle",
+"population": 380
+},
+"50474": {
+"lat": 48.6152,
+"lon": -0.771,
+"nom": "Saint-Georges-de-Rouelley",
+"population": 515
+},
+"50475": {
+"lat": 49.1374,
+"lon": -1.1069,
+"nom": "Saint-Georges-Montcocq",
+"population": 988
+},
+"50476": {
+"lat": 49.1172,
+"lon": -0.9171,
+"nom": "Saint-Germain-d'Elle",
+"population": 209
+},
+"50478": {
+"lat": 49.5278,
+"lon": -1.4008,
+"nom": "Saint-Germain-de-Tournebut",
+"population": 418
+},
+"50479": {
+"lat": 49.4376,
+"lon": -1.2444,
+"nom": "Saint-Germain-de-Varreville",
+"population": 109
+},
+"50480": {
+"lat": 49.4887,
+"lon": -1.7762,
+"nom": "Saint-Germain-le-Gaillard",
+"population": 801
+},
+"50481": {
+"lat": 49.2339,
+"lon": -1.6072,
+"nom": "Saint-Germain-sur-Ay",
+"population": 926
+},
+"50482": {
+"lat": 49.2229,
+"lon": -1.382,
+"nom": "Saint-Germain-sur-Sèves",
+"population": 181
+},
+"50483": {
+"lat": 49.0953,
+"lon": -1.1615,
+"nom": "Saint-Gilles",
+"population": 1030
+},
+"50484": {
+"lat": 48.568,
+"lon": -1.1387,
+"nom": "Saint-Hilaire-du-Harcouët",
+"population": 5770
+},
+"50486": {
+"lat": 49.4221,
+"lon": -1.6153,
+"nom": "Saint-Jacques-de-Néhou",
+"population": 625
+},
+"50487": {
+"lat": 48.5209,
+"lon": -1.3638,
+"nom": "Saint-James",
+"population": 5018
+},
+"50488": {
+"lat": 49.2336,
+"lon": -1.1401,
+"nom": "Saint-Jean-de-Daye",
+"population": 656
+},
+"50489": {
+"lat": 48.7258,
+"lon": -1.3598,
+"nom": "Saint-Jean-de-la-Haize",
+"population": 535
+},
+"50490": {
+"lat": 49.3669,
+"lon": -1.737,
+"nom": "Saint-Jean-de-la-Rivière",
+"population": 363
+},
+"50491": {
+"lat": 49.19,
+"lon": -0.996,
+"nom": "Saint-Jean-de-Savigny",
+"population": 416
+},
+"50492": {
+"lat": 49.0934,
+"lon": -0.9551,
+"nom": "Saint-Jean-d'Elle",
+"population": 2516
+},
+"50493": {
+"lat": 48.8244,
+"lon": -1.4661,
+"nom": "Saint-Jean-des-Champs",
+"population": 1534
+},
+"50495": {
+"lat": 48.7704,
+"lon": -1.2031,
+"nom": "Saint-Jean-du-Corail-des-Bois",
+"population": 70
+},
+"50496": {
+"lat": 48.7253,
+"lon": -1.5162,
+"nom": "Saint-Jean-le-Thomas",
+"population": 401
+},
+"50498": {
+"lat": 49.5346,
+"lon": -1.5256,
+"nom": "Saint-Joseph",
+"population": 822
+},
+"50499": {
+"lat": 48.7455,
+"lon": -1.1094,
+"nom": "Saint-Laurent-de-Cuves",
+"population": 496
+},
+"50500": {
+"lat": 48.5745,
+"lon": -1.2448,
+"nom": "Saint-Laurent-de-Terregatte",
+"population": 637
+},
+"50502": {
+"lat": 49.1123,
+"lon": -1.0812,
+"nom": "Saint-Lô",
+"population": 19471
+},
+"50504": {
+"lat": 48.9942,
+"lon": -0.9902,
+"nom": "Saint-Louet-sur-Vire",
+"population": 210
+},
+"50505": {
+"lat": 48.6648,
+"lon": -1.306,
+"nom": "Saint-Loup",
+"population": 686
+},
+"50506": {
+"lat": 49.0639,
+"lon": -1.5429,
+"nom": "Saint-Malo-de-la-Lande",
+"population": 460
+},
+"50507": {
+"lat": 49.4755,
+"lon": -1.2527,
+"nom": "Saint-Marcouf",
+"population": 355
+},
+"50509": {
+"lat": 49.3963,
+"lon": -1.2129,
+"nom": "Sainte-Marie-du-Mont",
+"population": 685
+},
+"50510": {
+"lat": 49.1658,
+"lon": -1.3553,
+"nom": "Saint-Martin-d'Aubigny",
+"population": 606
+},
+"50511": {
+"lat": 49.5302,
+"lon": -1.3681,
+"nom": "Saint-Martin-d'Audouville",
+"population": 158
+},
+"50512": {
+"lat": 49.042,
+"lon": -1.1726,
+"nom": "Saint-Martin-de-Bonfossé",
+"population": 530
+},
+"50513": {
+"lat": 48.9782,
+"lon": -1.286,
+"nom": "Saint-Martin-de-Cenilly",
+"population": 208
+},
+"50514": {
+"lat": 48.7487,
+"lon": -0.8574,
+"nom": "Chaulieu",
+"population": 274
+},
+"50517": {
+"lat": 49.429,
+"lon": -1.2359,
+"nom": "Saint-Martin-de-Varreville",
+"population": 173
+},
+"50518": {
+"lat": 48.7801,
+"lon": -1.1601,
+"nom": "Saint-Martin-le-Bouillant",
+"population": 301
+},
+"50519": {
+"lat": 49.5524,
+"lon": -1.6473,
+"nom": "Saint-Martin-le-Gréard",
+"population": 606
+},
+"50521": {
+"lat": 48.8159,
+"lon": -1.1525,
+"nom": "Saint-Maur-des-Bois",
+"population": 153
+},
+"50522": {
+"lat": 49.3925,
+"lon": -1.6993,
+"nom": "Saint-Maurice-en-Cotentin",
+"population": 253
+},
+"50523": {
+"lat": 49.4205,
+"lon": -1.2967,
+"nom": "Sainte-Mère-Église",
+"population": 2896
+},
+"50525": {
+"lat": 48.7647,
+"lon": -1.0237,
+"nom": "Saint-Michel-de-Montjoie",
+"population": 342
+},
+"50528": {
+"lat": 49.3205,
+"lon": -1.58,
+"nom": "Saint-Nicolas-de-Pierrepont",
+"population": 296
+},
+"50529": {
+"lat": 48.7627,
+"lon": -1.1938,
+"nom": "Saint-Nicolas-des-Bois",
+"population": 98
+},
+"50531": {
+"lat": 48.6767,
+"lon": -1.2402,
+"nom": "Saint-Ovin",
+"population": 762
+},
+"50532": {
+"lat": 48.8014,
+"lon": -1.5441,
+"nom": "Saint-Pair-sur-Mer",
+"population": 4507
+},
+"50533": {
+"lat": 49.2281,
+"lon": -1.4421,
+"nom": "Saint-Patrice-de-Claids",
+"population": 180
+},
+"50535": {
+"lat": 48.7515,
+"lon": -1.2904,
+"nom": "Le Parc",
+"population": 921
+},
+"50536": {
+"lat": 49.4187,
+"lon": -1.6871,
+"nom": "Saint-Pierre-d'Arthéglise",
+"population": 172
+},
+"50537": {
+"lat": 49.0401,
+"lon": -1.4356,
+"nom": "Saint-Pierre-de-Coutances",
+"population": 387
+},
+"50538": {
+"lat": 49.1234,
+"lon": -1.0026,
+"nom": "Saint-Pierre-de-Semilly",
+"population": 421
+},
+"50539": {
+"lat": 49.6724,
+"lon": -1.4024,
+"nom": "Saint-Pierre-Église",
+"population": 1765
+},
+"50540": {
+"lat": 48.7852,
+"lon": -1.4892,
+"nom": "Saint-Pierre-Langers",
+"population": 617
+},
+"50541": {
+"lat": 48.8293,
+"lon": -1.5032,
+"nom": "Saint-Planchers",
+"population": 1486
+},
+"50542": {
+"lat": 48.753,
+"lon": -1.0568,
+"nom": "Saint-Pois",
+"population": 454
+},
+"50543": {
+"lat": 48.6475,
+"lon": -1.3029,
+"nom": "Saint-Quentin-sur-le-Homme",
+"population": 1338
+},
+"50546": {
+"lat": 49.0365,
+"lon": -1.132,
+"nom": "Bourgvallées",
+"population": 3326
+},
+"50548": {
+"lat": 49.3355,
+"lon": -1.607,
+"nom": "Saint-Sauveur-de-Pierrepont",
+"population": 126
+},
+"50549": {
+"lat": 48.8416,
+"lon": -1.4344,
+"nom": "Saint-Sauveur-la-Pommeraye",
+"population": 397
+},
+"50550": {
+"lat": 49.1342,
+"lon": -1.4117,
+"nom": "Saint-Sauveur-Villages",
+"population": 3208
+},
+"50551": {
+"lat": 49.3828,
+"lon": -1.5452,
+"nom": "Saint-Sauveur-le-Vicomte",
+"population": 2114
+},
+"50552": {
+"lat": 49.1929,
+"lon": -1.3734,
+"nom": "Saint-Sébastien-de-Raids",
+"population": 322
+},
+"50553": {
+"lat": 48.5568,
+"lon": -1.3188,
+"nom": "Saint-Senier-de-Beuvron",
+"population": 324
+},
+"50554": {
+"lat": 48.6911,
+"lon": -1.3156,
+"nom": "Saint-Senier-sous-Avranches",
+"population": 1451
+},
+"50556": {
+"lat": 49.0734,
+"lon": -1.0594,
+"nom": "Sainte-Suzanne-sur-Vire",
+"population": 685
+},
+"50562": {
+"lat": 49.5937,
+"lon": -1.266,
+"nom": "Saint-Vaast-la-Hougue",
+"population": 1648
+},
+"50563": {
+"lat": 48.9097,
+"lon": -1.0596,
+"nom": "Saint-Vigor-des-Monts",
+"population": 284
+},
+"50564": {
+"lat": 49.254,
+"lon": -1.2958,
+"nom": "Terre-et-Marais",
+"population": 1271
+},
+"50565": {
+"lat": 48.7448,
+"lon": -1.4441,
+"nom": "Sartilly-Baie-Bocage",
+"population": 2778
+},
+"50567": {
+"lat": 49.5701,
+"lon": -1.4914,
+"nom": "Saussemesnil",
+"population": 927
+},
+"50568": {
+"lat": 49.0121,
+"lon": -1.4245,
+"nom": "Saussey",
+"population": 463
+},
+"50569": {
+"lat": 49.0572,
+"lon": -1.3299,
+"nom": "Savigny",
+"population": 430
+},
+"50570": {
+"lat": 48.5161,
+"lon": -1.0279,
+"nom": "Savigny-le-Vieux",
+"population": 399
+},
+"50571": {
+"lat": 49.3871,
+"lon": -1.2837,
+"nom": "Sébeville",
+"population": 34
+},
+"50572": {
+"lat": 49.4302,
+"lon": -1.7718,
+"nom": "Sénoville",
+"population": 188
+},
+"50574": {
+"lat": 48.6019,
+"lon": -1.4114,
+"nom": "Servon",
+"population": 252
+},
+"50575": {
+"lat": 49.5933,
+"lon": -1.6864,
+"nom": "Sideville",
+"population": 856
+},
+"50576": {
+"lat": 49.5602,
+"lon": -1.8303,
+"nom": "Siouville-Hague",
+"population": 931
+},
+"50577": {
+"lat": 49.4229,
+"lon": -1.7038,
+"nom": "Sortosville-en-Beaumont",
+"population": 297
+},
+"50578": {
+"lat": 49.4834,
+"lon": -1.4293,
+"nom": "Sortosville",
+"population": 80
+},
+"50579": {
+"lat": 49.5208,
+"lon": -1.605,
+"nom": "Sottevast",
+"population": 1459
+},
+"50580": {
+"lat": 49.5375,
+"lon": -1.7516,
+"nom": "Sotteville",
+"population": 485
+},
+"50582": {
+"lat": 48.7333,
+"lon": -0.8965,
+"nom": "Sourdeval",
+"population": 3026
+},
+"50584": {
+"lat": 48.7533,
+"lon": -1.3589,
+"nom": "Subligny",
+"population": 375
+},
+"50585": {
+"lat": 49.4555,
+"lon": -1.7875,
+"nom": "Surtainville",
+"population": 1166
+},
+"50587": {
+"lat": 49.3619,
+"lon": -1.5839,
+"nom": "Taillepied",
+"population": 18
+},
+"50588": {
+"lat": 49.5402,
+"lon": -1.4675,
+"nom": "Tamerville",
+"population": 691
+},
+"50589": {
+"lat": 48.5856,
+"lon": -1.4446,
+"nom": "Tanis",
+"population": 268
+},
+"50590": {
+"lat": 48.8052,
+"lon": -1.3338,
+"nom": "Le Tanu",
+"population": 430
+},
+"50591": {
+"lat": 48.5509,
+"lon": -0.889,
+"nom": "Le Teilleul",
+"population": 1706
+},
+"50592": {
+"lat": 48.9629,
+"lon": -1.0599,
+"nom": "Tessy-Bocage",
+"population": 2217
+},
+"50593": {
+"lat": 49.5907,
+"lon": -1.3959,
+"nom": "Teurthéville-Bocage",
+"population": 594
+},
+"50594": {
+"lat": 49.5812,
+"lon": -1.7385,
+"nom": "Teurthéville-Hague",
+"population": 1037
+},
+"50596": {
+"lat": 49.6514,
+"lon": -1.4151,
+"nom": "Théville",
+"population": 310
+},
+"50597": {
+"lat": 48.721,
+"lon": -1.2756,
+"nom": "Tirepied-sur-Sée",
+"population": 957
+},
+"50598": {
+"lat": 49.6707,
+"lon": -1.3322,
+"nom": "Tocqueville",
+"population": 258
+},
+"50599": {
+"lat": 49.5798,
+"lon": -1.6083,
+"nom": "Tollevast",
+"population": 1654
+},
+"50601": {
+"lat": 48.9961,
+"lon": -0.974,
+"nom": "Torigny-les-Villes",
+"population": 4444
+},
+"50603": {
+"lat": 49.0491,
+"lon": -1.5233,
+"nom": "Tourville-sur-Sienne",
+"population": 787
+},
+"50604": {
+"lat": 49.5379,
+"lon": -1.8272,
+"nom": "Tréauville",
+"population": 719
+},
+"50606": {
+"lat": 49.2119,
+"lon": -1.2501,
+"nom": "Tribehou",
+"population": 525
+},
+"50607": {
+"lat": 48.7871,
+"lon": -1.2438,
+"nom": "La Trinité",
+"population": 405
+},
+"50609": {
+"lat": 49.406,
+"lon": -1.2701,
+"nom": "Turqueville",
+"population": 129
+},
+"50610": {
+"lat": 49.4495,
+"lon": -1.4432,
+"nom": "Urville",
+"population": 190
+},
+"50612": {
+"lat": 48.6741,
+"lon": -1.4255,
+"nom": "Vains",
+"population": 743
+},
+"50613": {
+"lat": 49.6488,
+"lon": -1.3149,
+"nom": "Valcanville",
+"population": 389
+},
+"50615": {
+"lat": 49.5122,
+"lon": -1.4758,
+"nom": "Valognes",
+"population": 6969
+},
+"50616": {
+"lat": 48.659,
+"lon": -1.3758,
+"nom": "Le Val-Saint-Père",
+"population": 1898
+},
+"50617": {
+"lat": 49.3394,
+"lon": -1.4956,
+"nom": "Varenguebec",
+"population": 321
+},
+"50618": {
+"lat": 49.6717,
+"lon": -1.3711,
+"nom": "Varouville",
+"population": 216
+},
+"50619": {
+"lat": 49.6187,
+"lon": -1.3564,
+"nom": "Le Vast",
+"population": 321
+},
+"50621": {
+"lat": 49.5159,
+"lon": -1.3581,
+"nom": "Vaudreville",
+"population": 77
+},
+"50624": {
+"lat": 49.0834,
+"lon": -1.4585,
+"nom": "La Vendelée",
+"population": 459
+},
+"50626": {
+"lat": 48.8973,
+"lon": -1.3855,
+"nom": "Ver",
+"population": 386
+},
+"50628": {
+"lat": 48.7152,
+"lon": -1.2266,
+"nom": "Vernix",
+"population": 154
+},
+"50629": {
+"lat": 49.2516,
+"lon": -1.4933,
+"nom": "Vesly",
+"population": 728
+},
+"50633": {
+"lat": 49.6315,
+"lon": -1.3185,
+"nom": "Le Vicel",
+"population": 119
+},
+"50634": {
+"lat": 49.5673,
+"lon": -1.3712,
+"nom": "Videcosville",
+"population": 93
+},
+"50637": {
+"lat": 48.9687,
+"lon": -1.1692,
+"nom": "Villebaudon",
+"population": 327
+},
+"50639": {
+"lat": 48.8247,
+"lon": -1.2399,
+"nom": "Villedieu-les-Poêles-Rouffigny",
+"population": 3903
+},
+"50641": {
+"lat": 49.1612,
+"lon": -1.0605,
+"nom": "Villiers-Fossard",
+"population": 646
+},
+"50643": {
+"lat": 49.5694,
+"lon": -1.7147,
+"nom": "Virandeville",
+"population": 816
+},
+"50647": {
+"lat": 48.8439,
+"lon": -1.5509,
+"nom": "Yquelon",
+"population": 1240
+},
+"50648": {
+"lat": 49.4945,
+"lon": -1.5129,
+"nom": "Yvetot-Bocage",
+"population": 1212
+},
+"53001": {
+"lat": 48.0221,
+"lon": -0.8803,
+"nom": "Ahuillé",
+"population": 1852
+},
+"53002": {
+"lat": 48.2327,
+"lon": -0.7399,
+"nom": "Alexain",
+"population": 610
+},
+"53003": {
+"lat": 48.4242,
+"lon": -0.6268,
+"nom": "Ambrières-les-Vallées",
+"population": 2619
+},
+"53005": {
+"lat": 48.1769,
+"lon": -0.7911,
+"nom": "Andouillé",
+"population": 2321
+},
+"53007": {
+"lat": 48.0942,
+"lon": -0.624,
+"nom": "Argentré",
+"population": 2906
+},
+"53008": {
+"lat": 48.3058,
+"lon": -0.5539,
+"nom": "Aron",
+"population": 1828
+},
+"53009": {
+"lat": 47.9816,
+"lon": -0.5932,
+"nom": "Arquenay",
+"population": 674
+},
+"53010": {
+"lat": 48.1553,
+"lon": -0.3195,
+"nom": "Assé-le-Bérenger",
+"population": 395
+},
+"53011": {
+"lat": 47.9593,
+"lon": -0.8493,
+"nom": "Astillé",
+"population": 895
+},
+"53012": {
+"lat": 47.8868,
+"lon": -0.9335,
+"nom": "Athée",
+"population": 451
+},
+"53013": {
+"lat": 48.3575,
+"lon": -0.2035,
+"nom": "Averton",
+"population": 552
+},
+"53015": {
+"lat": 48.1765,
+"lon": -0.9012,
+"nom": "La Baconnière",
+"population": 1965
+},
+"53016": {
+"lat": 48.2485,
+"lon": -0.3573,
+"nom": "Bais",
+"population": 1222
+},
+"53017": {
+"lat": 47.9362,
+"lon": -0.3801,
+"nom": "Val-du-Maine",
+"population": 952
+},
+"53018": {
+"lat": 47.9026,
+"lon": -1.0561,
+"nom": "Ballots",
+"population": 1278
+},
+"53019": {
+"lat": 47.9859,
+"lon": -0.3491,
+"nom": "Bannes",
+"population": 119
+},
+"53021": {
+"lat": 48.2704,
+"lon": -0.5853,
+"nom": "La Bazoge-Montpinçon",
+"population": 953
+},
+"53022": {
+"lat": 48.0041,
+"lon": -0.5028,
+"nom": "La Bazouge-de-Chemeré",
+"population": 497
+},
+"53023": {
+"lat": 48.1883,
+"lon": -0.602,
+"nom": "La Bazouge-des-Alleux",
+"population": 558
+},
+"53025": {
+"lat": 48.03,
+"lon": -0.6002,
+"nom": "Bazougers",
+"population": 1079
+},
+"53026": {
+"lat": 47.9941,
+"lon": -0.9848,
+"nom": "Beaulieu-sur-Oudon",
+"population": 483
+},
+"53027": {
+"lat": 47.9111,
+"lon": -0.4435,
+"nom": "Beaumont-Pied-de-Bœuf",
+"population": 203
+},
+"53028": {
+"lat": 48.2545,
+"lon": -0.5635,
+"nom": "Belgeard",
+"population": 555
+},
+"53029": {
+"lat": 47.7918,
+"lon": -0.5633,
+"nom": "Bierné-les-Villages",
+"population": 1285
+},
+"53030": {
+"lat": 47.954,
+"lon": -0.6307,
+"nom": "Le Bignon-du-Maine",
+"population": 322
+},
+"53031": {
+"lat": 48.221,
+"lon": -0.798,
+"nom": "La Bigottière",
+"population": 489
+},
+"53033": {
+"lat": 47.773,
+"lon": -0.9788,
+"nom": "La Boissière",
+"population": 115
+},
+"53034": {
+"lat": 48.0715,
+"lon": -0.6996,
+"nom": "Bonchamp-lès-Laval",
+"population": 6302
+},
+"53035": {
+"lat": 47.8075,
+"lon": -0.9851,
+"nom": "Bouchamps-lès-Craon",
+"population": 595
+},
+"53036": {
+"lat": 47.8601,
+"lon": -0.4852,
+"nom": "Bouère",
+"population": 1058
+},
+"53037": {
+"lat": 47.8722,
+"lon": -0.3939,
+"nom": "Bouessay",
+"population": 714
+},
+"53038": {
+"lat": 48.4272,
+"lon": -0.1369,
+"nom": "Boulay-les-Ifs",
+"population": 136
+},
+"53039": {
+"lat": 48.164,
+"lon": -0.9766,
+"nom": "Le Bourgneuf-la-Forêt",
+"population": 1769
+},
+"53040": {
+"lat": 48.1552,
+"lon": -1.0435,
+"nom": "Bourgon",
+"population": 616
+},
+"53041": {
+"lat": 47.8853,
+"lon": -1.1769,
+"nom": "Brains-sur-les-Marches",
+"population": 279
+},
+"53042": {
+"lat": 48.391,
+"lon": -0.7738,
+"nom": "Brecé",
+"population": 821
+},
+"53043": {
+"lat": 48.157,
+"lon": -0.5194,
+"nom": "Brée",
+"population": 591
+},
+"53045": {
+"lat": 48.0899,
+"lon": -0.9713,
+"nom": "La Brûlatte",
+"population": 673
+},
+"53046": {
+"lat": 47.92,
+"lon": -0.4991,
+"nom": "Le Buret",
+"population": 315
+},
+"53047": {
+"lat": 48.3916,
+"lon": -0.9003,
+"nom": "Carelles",
+"population": 246
+},
+"53048": {
+"lat": 48.2269,
+"lon": -0.8647,
+"nom": "Chailland",
+"population": 1187
+},
+"53049": {
+"lat": 48.1562,
+"lon": -0.6484,
+"nom": "Châlons-du-Maine",
+"population": 682
+},
+"53051": {
+"lat": 48.3588,
+"lon": -0.5162,
+"nom": "Champéon",
+"population": 636
+},
+"53052": {
+"lat": 48.433,
+"lon": -0.1062,
+"nom": "Champfrémont",
+"population": 282
+},
+"53053": {
+"lat": 48.2938,
+"lon": -0.3741,
+"nom": "Champgenéteux",
+"population": 492
+},
+"53054": {
+"lat": 48.1131,
+"lon": -0.7961,
+"nom": "Changé",
+"population": 6502
+},
+"53055": {
+"lat": 48.4148,
+"lon": -0.5521,
+"nom": "Chantrigné",
+"population": 599
+},
+"53056": {
+"lat": 48.1293,
+"lon": -0.6556,
+"nom": "La Chapelle-Anthenaise",
+"population": 970
+},
+"53057": {
+"lat": 48.3191,
+"lon": -0.4308,
+"nom": "La Chapelle-au-Riboul",
+"population": 505
+},
+"53058": {
+"lat": 47.8998,
+"lon": -0.9044,
+"nom": "La Chapelle-Craonnaise",
+"population": 308
+},
+"53059": {
+"lat": 48.0941,
+"lon": -0.5354,
+"nom": "La Chapelle-Rainsouin",
+"population": 412
+},
+"53061": {
+"lat": 48.415,
+"lon": -0.4057,
+"nom": "Charchigné",
+"population": 459
+},
+"53062": {
+"lat": 47.821,
+"lon": -0.701,
+"nom": "Château-Gontier-sur-Mayenne",
+"population": 16584
+},
+"53063": {
+"lat": 47.8057,
+"lon": -0.5998,
+"nom": "Châtelain",
+"population": 470
+},
+"53064": {
+"lat": 48.3352,
+"lon": -0.7574,
+"nom": "Châtillon-sur-Colmont",
+"population": 949
+},
+"53066": {
+"lat": 47.7782,
+"lon": -0.7662,
+"nom": "Chemazé",
+"population": 1352
+},
+"53067": {
+"lat": 47.9758,
+"lon": -0.4472,
+"nom": "Chémeré-le-Roi",
+"population": 431
+},
+"53068": {
+"lat": 47.8006,
+"lon": -0.9265,
+"nom": "Chérancé",
+"population": 155
+},
+"53069": {
+"lat": 48.4393,
+"lon": -0.4046,
+"nom": "Chevaigné-du-Maine",
+"population": 150
+},
+"53071": {
+"lat": 48.3873,
+"lon": -0.8459,
+"nom": "Colombiers-du-Plessis",
+"population": 482
+},
+"53072": {
+"lat": 48.2343,
+"lon": -0.6264,
+"nom": "Commer",
+"population": 1286
+},
+"53073": {
+"lat": 47.8062,
+"lon": -1.124,
+"nom": "Congrier",
+"population": 932
+},
+"53074": {
+"lat": 48.2563,
+"lon": -0.6924,
+"nom": "Contest",
+"population": 834
+},
+"53075": {
+"lat": 47.9189,
+"lon": -0.8746,
+"nom": "Cosmes",
+"population": 302
+},
+"53076": {
+"lat": 47.9707,
+"lon": -0.3233,
+"nom": "Cossé-en-Champagne",
+"population": 299
+},
+"53077": {
+"lat": 47.9452,
+"lon": -0.9284,
+"nom": "Cossé-le-Vivien",
+"population": 3174
+},
+"53078": {
+"lat": 47.7914,
+"lon": -0.6374,
+"nom": "Coudray",
+"population": 869
+},
+"53079": {
+"lat": 48.4479,
+"lon": -0.7093,
+"nom": "Couesmes-Vaucé",
+"population": 379
+},
+"53080": {
+"lat": 48.4827,
+"lon": -0.2918,
+"nom": "Couptrain",
+"population": 103
+},
+"53082": {
+"lat": 47.9852,
+"lon": -0.8914,
+"nom": "Courbeveille",
+"population": 631
+},
+"53083": {
+"lat": 48.3019,
+"lon": -0.2583,
+"nom": "Courcité",
+"population": 797
+},
+"53084": {
+"lat": 47.8431,
+"lon": -0.9396,
+"nom": "Craon",
+"population": 4431
+},
+"53085": {
+"lat": 48.3858,
+"lon": -0.2614,
+"nom": "Crennes-sur-Fraubée",
+"population": 192
+},
+"53086": {
+"lat": 48.1968,
+"lon": -1.0391,
+"nom": "La Croixille",
+"population": 629
+},
+"53087": {
+"lat": 47.9541,
+"lon": -0.4911,
+"nom": "La Cropte",
+"population": 235
+},
+"53088": {
+"lat": 47.9637,
+"lon": -1.1114,
+"nom": "Cuillé",
+"population": 888
+},
+"53089": {
+"lat": 47.7563,
+"lon": -0.6335,
+"nom": "Daon",
+"population": 543
+},
+"53090": {
+"lat": 47.8818,
+"lon": -0.881,
+"nom": "Denazé",
+"population": 194
+},
+"53091": {
+"lat": 48.4697,
+"lon": -0.8715,
+"nom": "Désertines",
+"population": 468
+},
+"53093": {
+"lat": 48.4489,
+"lon": -0.9649,
+"nom": "La Dorée",
+"population": 286
+},
+"53094": {
+"lat": 47.9924,
+"lon": -0.7149,
+"nom": "Entrammes",
+"population": 2294
+},
+"53096": {
+"lat": 48.2954,
+"lon": -0.9316,
+"nom": "Ernée",
+"population": 5499
+},
+"53097": {
+"lat": 48.1423,
+"lon": -0.4328,
+"nom": "Évron",
+"population": 8252
+},
+"53098": {
+"lat": 47.9124,
+"lon": -1.1344,
+"nom": "Fontaine-Couverte",
+"population": 420
+},
+"53099": {
+"lat": 48.0291,
+"lon": -0.7058,
+"nom": "Forcé",
+"population": 1099
+},
+"53100": {
+"lat": 48.4834,
+"lon": -0.9499,
+"nom": "Fougerolles-du-Plessis",
+"population": 1215
+},
+"53101": {
+"lat": 47.8711,
+"lon": -0.6641,
+"nom": "Fromentières",
+"population": 848
+},
+"53102": {
+"lat": 47.9407,
+"lon": -1.1141,
+"nom": "Gastines",
+"population": 165
+},
+"53103": {
+"lat": 48.1029,
+"lon": -0.8966,
+"nom": "Le Genest-Saint-Isle",
+"population": 2166
+},
+"53104": {
+"lat": 47.8605,
+"lon": -0.585,
+"nom": "Gennes-Longuefuye",
+"population": 1354
+},
+"53105": {
+"lat": 48.1509,
+"lon": -0.5944,
+"nom": "Gesnes",
+"population": 249
+},
+"53106": {
+"lat": 48.3722,
+"lon": -0.1644,
+"nom": "Gesvres",
+"population": 539
+},
+"53107": {
+"lat": 48.4209,
+"lon": -0.7969,
+"nom": "Gorron",
+"population": 2440
+},
+"53108": {
+"lat": 48.0768,
+"lon": -1.027,
+"nom": "La Gravelle",
+"population": 557
+},
+"53109": {
+"lat": 48.2871,
+"lon": -0.4766,
+"nom": "Grazay",
+"population": 629
+},
+"53110": {
+"lat": 47.8709,
+"lon": -0.5403,
+"nom": "Grez-en-Bouère",
+"population": 980
+},
+"53111": {
+"lat": 48.3576,
+"lon": -0.6108,
+"nom": "La Haie-Traversaine",
+"population": 468
+},
+"53112": {
+"lat": 48.3767,
+"lon": -0.3525,
+"nom": "Le Ham",
+"population": 338
+},
+"53113": {
+"lat": 48.2534,
+"lon": -0.4274,
+"nom": "Hambers",
+"population": 624
+},
+"53114": {
+"lat": 48.3365,
+"lon": -0.4091,
+"nom": "Hardanges",
+"population": 169
+},
+"53115": {
+"lat": 48.4221,
+"lon": -0.8638,
+"nom": "Hercé",
+"population": 297
+},
+"53116": {
+"lat": 48.3878,
+"lon": -0.4628,
+"nom": "Le Horps",
+"population": 716
+},
+"53117": {
+"lat": 47.9124,
+"lon": -0.7452,
+"nom": "Houssay",
+"population": 493
+},
+"53118": {
+"lat": 48.473,
+"lon": -0.5424,
+"nom": "Le Housseau-Brétignolles",
+"population": 231
+},
+"53119": {
+"lat": 48.0147,
+"lon": -0.7704,
+"nom": "L'Huisserie",
+"population": 4672
+},
+"53120": {
+"lat": 48.2237,
+"lon": -0.2986,
+"nom": "Izé",
+"population": 464
+},
+"53121": {
+"lat": 48.4229,
+"lon": -0.3257,
+"nom": "Javron-les-Chapelles",
+"population": 1314
+},
+"53122": {
+"lat": 48.2442,
+"lon": -0.4941,
+"nom": "Jublains",
+"population": 747
+},
+"53123": {
+"lat": 48.2342,
+"lon": -1.028,
+"nom": "Juvigné",
+"population": 1327
+},
+"53124": {
+"lat": 47.8212,
+"lon": -0.8273,
+"nom": "Prée-d'Anjou",
+"population": 1381
+},
+"53125": {
+"lat": 48.4811,
+"lon": -1.0365,
+"nom": "Landivy",
+"population": 1094
+},
+"53126": {
+"lat": 48.3492,
+"lon": -1.003,
+"nom": "Larchamp",
+"population": 1001
+},
+"53127": {
+"lat": 48.446,
+"lon": -0.5059,
+"nom": "Lassay-les-Châteaux",
+"population": 2247
+},
+"53128": {
+"lat": 47.9478,
+"lon": -1.0691,
+"nom": "Laubrières",
+"population": 324
+},
+"53129": {
+"lat": 48.1363,
+"lon": -1.0084,
+"nom": "Launay-Villiers",
+"population": 350
+},
+"53130": {
+"lat": 48.0578,
+"lon": -0.7692,
+"nom": "Laval",
+"population": 49400
+},
+"53131": {
+"lat": 48.4519,
+"lon": -0.7933,
+"nom": "Lesbois",
+"population": 179
+},
+"53132": {
+"lat": 48.416,
+"lon": -0.899,
+"nom": "Levaré",
+"population": 269
+},
+"53133": {
+"lat": 48.5331,
+"lon": -0.2096,
+"nom": "Lignières-Orgères",
+"population": 719
+},
+"53134": {
+"lat": 48.1126,
+"lon": -0.4613,
+"nom": "Livet",
+"population": 191
+},
+"53135": {
+"lat": 47.8906,
+"lon": -0.995,
+"nom": "Livré-la-Touche",
+"population": 729
+},
+"53136": {
+"lat": 47.8773,
+"lon": -0.7363,
+"nom": "La Roche-Neuville",
+"population": 1240
+},
+"53137": {
+"lat": 48.062,
+"lon": -0.942,
+"nom": "Loiron-Ruillé",
+"population": 2758
+},
+"53139": {
+"lat": 48.3343,
+"lon": -0.3541,
+"nom": "Loupfougères",
+"population": 408
+},
+"53140": {
+"lat": 48.1256,
+"lon": -0.7119,
+"nom": "Louverné",
+"population": 4344
+},
+"53141": {
+"lat": 48.0544,
+"lon": -0.6347,
+"nom": "Louvigné",
+"population": 1193
+},
+"53142": {
+"lat": 48.4699,
+"lon": -0.3713,
+"nom": "Madré",
+"population": 280
+},
+"53143": {
+"lat": 47.9677,
+"lon": -0.6574,
+"nom": "Maisoncelles-du-Maine",
+"population": 506
+},
+"53144": {
+"lat": 48.3271,
+"lon": -0.4821,
+"nom": "Marcillé-la-Ville",
+"population": 758
+},
+"53145": {
+"lat": 47.8544,
+"lon": -0.801,
+"nom": "Marigné-Peuton",
+"population": 543
+},
+"53146": {
+"lat": 48.2014,
+"lon": -0.6611,
+"nom": "Martigné-sur-Mayenne",
+"population": 1902
+},
+"53147": {
+"lat": 48.3066,
+"lon": -0.614,
+"nom": "Mayenne",
+"population": 12883
+},
+"53148": {
+"lat": 47.8026,
+"lon": -0.8678,
+"nom": "Mée",
+"population": 226
+},
+"53150": {
+"lat": 47.7707,
+"lon": -0.6863,
+"nom": "Ménil",
+"population": 923
+},
+"53151": {
+"lat": 47.9549,
+"lon": -1.0187,
+"nom": "Méral",
+"population": 1053
+},
+"53152": {
+"lat": 47.9451,
+"lon": -0.5604,
+"nom": "Meslay-du-Maine",
+"population": 2779
+},
+"53153": {
+"lat": 48.2013,
+"lon": -0.4547,
+"nom": "Mézangers",
+"population": 627
+},
+"53154": {
+"lat": 48.3821,
+"lon": -0.9872,
+"nom": "Montaudin",
+"population": 879
+},
+"53155": {
+"lat": 48.2894,
+"lon": -0.8928,
+"nom": "Montenay",
+"population": 1291
+},
+"53156": {
+"lat": 48.1714,
+"lon": -0.7233,
+"nom": "Montflours",
+"population": 247
+},
+"53157": {
+"lat": 48.0126,
+"lon": -0.8144,
+"nom": "Montigné-le-Brillant",
+"population": 1366
+},
+"53158": {
+"lat": 48.0056,
+"lon": -0.9384,
+"nom": "Montjean",
+"population": 1020
+},
+"53160": {
+"lat": 48.386,
+"lon": -0.5333,
+"nom": "Montreuil-Poulay",
+"population": 373
+},
+"53161": {
+"lat": 48.1636,
+"lon": -0.5575,
+"nom": "Montsûrs",
+"population": 3192
+},
+"53162": {
+"lat": 48.2662,
+"lon": -0.6228,
+"nom": "Moulay",
+"population": 973
+},
+"53163": {
+"lat": 48.1702,
+"lon": -0.474,
+"nom": "Neau",
+"population": 750
+},
+"53164": {
+"lat": 48.4939,
+"lon": -0.3227,
+"nom": "Neuilly-le-Vendin",
+"population": 352
+},
+"53165": {
+"lat": 47.846,
+"lon": -1.0003,
+"nom": "Niafles",
+"population": 344
+},
+"53168": {
+"lat": 47.9808,
+"lon": -0.7781,
+"nom": "Nuillé-sur-Vicoin",
+"population": 1247
+},
+"53169": {
+"lat": 48.1196,
+"lon": -0.933,
+"nom": "Olivet",
+"population": 404
+},
+"53170": {
+"lat": 48.3673,
+"lon": -0.6724,
+"nom": "Oisseau",
+"population": 1136
+},
+"53172": {
+"lat": 47.9552,
+"lon": -0.7336,
+"nom": "Origné",
+"population": 390
+},
+"53173": {
+"lat": 48.5056,
+"lon": -0.2955,
+"nom": "La Pallu",
+"population": 171
+},
+"53174": {
+"lat": 48.3246,
+"lon": -0.6477,
+"nom": "Parigné-sur-Braye",
+"population": 848
+},
+"53175": {
+"lat": 48.0085,
+"lon": -0.6607,
+"nom": "Parné-sur-Roc",
+"population": 1378
+},
+"53176": {
+"lat": 48.4198,
+"lon": -0.6969,
+"nom": "Le Pas",
+"population": 517
+},
+"53177": {
+"lat": 48.3227,
+"lon": -1.0322,
+"nom": "La Pellerine",
+"population": 297
+},
+"53178": {
+"lat": 47.8905,
+"lon": -0.8084,
+"nom": "Peuton",
+"population": 222
+},
+"53179": {
+"lat": 48.267,
+"lon": -0.7767,
+"nom": "Placé",
+"population": 359
+},
+"53180": {
+"lat": 47.832,
+"lon": -0.8999,
+"nom": "Pommerieux",
+"population": 667
+},
+"53181": {
+"lat": 48.4368,
+"lon": -1.0628,
+"nom": "Pontmain",
+"population": 809
+},
+"53182": {
+"lat": 48.124,
+"lon": -0.9662,
+"nom": "Port-Brillet",
+"population": 1827
+},
+"53184": {
+"lat": 47.9392,
+"lon": -0.4681,
+"nom": "Préaux",
+"population": 158
+},
+"53185": {
+"lat": 48.4529,
+"lon": -0.1993,
+"nom": "Pré-en-Pail-Saint-Samson",
+"population": 2273
+},
+"53186": {
+"lat": 47.924,
+"lon": -0.8042,
+"nom": "Quelaines-Saint-Gault",
+"population": 2152
+},
+"53187": {
+"lat": 48.4438,
+"lon": -0.0702,
+"nom": "Ravigny",
+"population": 232
+},
+"53188": {
+"lat": 47.7846,
+"lon": -1.0363,
+"nom": "Renazé",
+"population": 2504
+},
+"53189": {
+"lat": 48.4885,
+"lon": -0.5066,
+"nom": "Rennes-en-Grenouilles",
+"population": 112
+},
+"53190": {
+"lat": 48.3802,
+"lon": -0.4134,
+"nom": "Le Ribay",
+"population": 463
+},
+"53191": {
+"lat": 47.8932,
+"lon": -1.1072,
+"nom": "La Roë",
+"population": 248
+},
+"53192": {
+"lat": 47.8383,
+"lon": -1.1858,
+"nom": "La Rouaudière",
+"population": 320
+},
+"53193": {
+"lat": 47.9044,
+"lon": -0.6249,
+"nom": "Ruillé-Froid-Fonds",
+"population": 583
+},
+"53195": {
+"lat": 48.1795,
+"lon": -0.7038,
+"nom": "Sacé",
+"population": 472
+},
+"53196": {
+"lat": 48.4575,
+"lon": -0.2966,
+"nom": "Saint-Aignan-de-Couptrain",
+"population": 349
+},
+"53197": {
+"lat": 47.8469,
+"lon": -1.1487,
+"nom": "Saint-Aignan-sur-Roë",
+"population": 949
+},
+"53198": {
+"lat": 48.3142,
+"lon": -0.1886,
+"nom": "Saint-Aubin-du-Désert",
+"population": 227
+},
+"53199": {
+"lat": 48.4465,
+"lon": -0.8387,
+"nom": "Saint-Aubin-Fosse-Louvain",
+"population": 209
+},
+"53200": {
+"lat": 48.2871,
+"lon": -0.6514,
+"nom": "Saint-Baudelle",
+"population": 1189
+},
+"53201": {
+"lat": 48.0739,
+"lon": -0.8462,
+"nom": "Saint-Berthevin",
+"population": 7479
+},
+"53202": {
+"lat": 48.4084,
+"lon": -0.9539,
+"nom": "Saint-Berthevin-la-Tannière",
+"population": 308
+},
+"53203": {
+"lat": 47.8612,
+"lon": -0.4388,
+"nom": "Saint-Brice",
+"population": 517
+},
+"53204": {
+"lat": 48.4916,
+"lon": -0.2495,
+"nom": "Saint-Calais-du-Désert",
+"population": 396
+},
+"53206": {
+"lat": 47.9204,
+"lon": -0.574,
+"nom": "Saint-Charles-la-Forêt",
+"population": 231
+},
+"53208": {
+"lat": 48.4369,
+"lon": -0.2518,
+"nom": "Saint-Cyr-en-Pail",
+"population": 500
+},
+"53209": {
+"lat": 48.0401,
+"lon": -1.0041,
+"nom": "Saint-Cyr-le-Gravelais",
+"population": 567
+},
+"53210": {
+"lat": 47.79,
+"lon": -0.4412,
+"nom": "Saint-Denis-d'Anjou",
+"population": 1495
+},
+"53211": {
+"lat": 48.3449,
+"lon": -0.8738,
+"nom": "Saint-Denis-de-Gastines",
+"population": 1463
+},
+"53212": {
+"lat": 47.9807,
+"lon": -0.5224,
+"nom": "Saint-Denis-du-Maine",
+"population": 449
+},
+"53213": {
+"lat": 48.4037,
+"lon": -1.0408,
+"nom": "Saint-Ellier-du-Maine",
+"population": 508
+},
+"53214": {
+"lat": 47.7876,
+"lon": -1.1578,
+"nom": "Saint-Erblon",
+"population": 153
+},
+"53216": {
+"lat": 48.3472,
+"lon": -0.5799,
+"nom": "Saint-Fraimbault-de-Prières",
+"population": 926
+},
+"53218": {
+"lat": 48.202,
+"lon": -0.3768,
+"nom": "Sainte-Gemmes-le-Robert",
+"population": 773
+},
+"53219": {
+"lat": 48.3046,
+"lon": -0.7165,
+"nom": "Saint-Georges-Buttavent",
+"population": 1367
+},
+"53220": {
+"lat": 48.0338,
+"lon": -0.5186,
+"nom": "Saint-Georges-le-Fléchard",
+"population": 373
+},
+"53221": {
+"lat": 48.1779,
+"lon": -0.2974,
+"nom": "Saint-Georges-sur-Erve",
+"population": 393
+},
+"53222": {
+"lat": 48.2232,
+"lon": -0.7361,
+"nom": "Saint-Germain-d'Anxure",
+"population": 354
+},
+"53223": {
+"lat": 48.2653,
+"lon": -0.1887,
+"nom": "Saint-Germain-de-Coulamer",
+"population": 329
+},
+"53224": {
+"lat": 48.1398,
+"lon": -0.8126,
+"nom": "Saint-Germain-le-Fouilloux",
+"population": 1172
+},
+"53225": {
+"lat": 48.2094,
+"lon": -0.8293,
+"nom": "Saint-Germain-le-Guillaume",
+"population": 507
+},
+"53226": {
+"lat": 48.2236,
+"lon": -0.9235,
+"nom": "Saint-Hilaire-du-Maine",
+"population": 797
+},
+"53228": {
+"lat": 48.048,
+"lon": -0.3608,
+"nom": "Blandouet-Saint Jean",
+"population": 554
+},
+"53229": {
+"lat": 48.1422,
+"lon": -0.7452,
+"nom": "Saint-Jean-sur-Mayenne",
+"population": 1732
+},
+"53230": {
+"lat": 48.4826,
+"lon": -0.4095,
+"nom": "Saint-Julien-du-Terroux",
+"population": 258
+},
+"53232": {
+"lat": 48.0847,
+"lon": -0.4495,
+"nom": "Saint-Léger",
+"population": 312
+},
+"53233": {
+"lat": 47.8823,
+"lon": -0.4225,
+"nom": "Saint-Loup-du-Dorat",
+"population": 338
+},
+"53234": {
+"lat": 48.387,
+"lon": -0.5855,
+"nom": "Saint-Loup-du-Gast",
+"population": 313
+},
+"53235": {
+"lat": 48.4674,
+"lon": -0.4846,
+"nom": "Sainte-Marie-du-Bois",
+"population": 226
+},
+"53236": {
+"lat": 48.2955,
+"lon": -0.1819,
+"nom": "Saint-Mars-du-Désert",
+"population": 162
+},
+"53237": {
+"lat": 48.3855,
+"lon": -0.707,
+"nom": "Saint-Mars-sur-Colmont",
+"population": 440
+},
+"53238": {
+"lat": 48.4319,
+"lon": -1.0095,
+"nom": "Saint-Mars-sur-la-Futaie",
+"population": 522
+},
+"53240": {
+"lat": 47.8143,
+"lon": -1.0294,
+"nom": "Saint-Martin-du-Limet",
+"population": 420
+},
+"53242": {
+"lat": 47.87,
+"lon": -1.1277,
+"nom": "Saint-Michel-de-la-Roë",
+"population": 252
+},
+"53243": {
+"lat": 48.141,
+"lon": -0.8991,
+"nom": "Saint-Ouën-des-Toits",
+"population": 1785
+},
+"53245": {
+"lat": 48.2894,
+"lon": -1.0295,
+"nom": "Saint-Pierre-des-Landes",
+"population": 923
+},
+"53246": {
+"lat": 48.4,
+"lon": -0.1175,
+"nom": "Saint-Pierre-des-Nids",
+"population": 1748
+},
+"53247": {
+"lat": 48.1083,
+"lon": -1.0188,
+"nom": "Saint-Pierre-la-Cour",
+"population": 2320
+},
+"53248": {
+"lat": 48.0112,
+"lon": -0.4098,
+"nom": "Saint-Pierre-sur-Erve",
+"population": 130
+},
+"53249": {
+"lat": 48.2169,
+"lon": -0.2144,
+"nom": "Vimartin-sur-Orthe",
+"population": 1100
+},
+"53250": {
+"lat": 47.9646,
+"lon": -1.0472,
+"nom": "Saint-Poix",
+"population": 383
+},
+"53251": {
+"lat": 47.7766,
+"lon": -0.8838,
+"nom": "Saint-Quentin-les-Anges",
+"population": 472
+},
+"53253": {
+"lat": 47.8135,
+"lon": -1.0915,
+"nom": "Saint-Saturnin-du-Limet",
+"population": 515
+},
+"53255": {
+"lat": 48.0917,
+"lon": -0.3821,
+"nom": "Sainte-Suzanne-et-Chammes",
+"population": 1175
+},
+"53256": {
+"lat": 48.2595,
+"lon": -0.2594,
+"nom": "Saint-Thomas-de-Courceriers",
+"population": 166
+},
+"53257": {
+"lat": 47.9769,
+"lon": -0.4103,
+"nom": "Saulges",
+"population": 329
+},
+"53258": {
+"lat": 47.8446,
+"lon": -1.0591,
+"nom": "La Selle-Craonnaise",
+"population": 895
+},
+"53259": {
+"lat": 47.8045,
+"lon": -1.2007,
+"nom": "Senonnes",
+"population": 392
+},
+"53260": {
+"lat": 47.8835,
+"lon": -0.8526,
+"nom": "Simplé",
+"population": 380
+},
+"53261": {
+"lat": 48.4689,
+"lon": -0.6708,
+"nom": "Soucé",
+"population": 139
+},
+"53262": {
+"lat": 48.0634,
+"lon": -0.5608,
+"nom": "Soulgé-sur-Ouette",
+"population": 1063
+},
+"53263": {
+"lat": 48.4943,
+"lon": -0.4554,
+"nom": "Thubœuf",
+"population": 271
+},
+"53264": {
+"lat": 48.0074,
+"lon": -0.3584,
+"nom": "Thorigné-en-Charnie",
+"population": 191
+},
+"53265": {
+"lat": 48.0981,
+"lon": -0.2733,
+"nom": "Torcé-Viviers-en-Charnie",
+"population": 768
+},
+"53266": {
+"lat": 48.2798,
+"lon": -0.3111,
+"nom": "Trans",
+"population": 231
+},
+"53267": {
+"lat": 48.0503,
+"lon": -0.474,
+"nom": "Vaiges",
+"population": 1178
+},
+"53269": {
+"lat": 48.2961,
+"lon": -0.825,
+"nom": "Vautorte",
+"population": 607
+},
+"53270": {
+"lat": 48.4482,
+"lon": -0.877,
+"nom": "Vieuvy",
+"population": 112
+},
+"53271": {
+"lat": 48.3379,
+"lon": -0.2918,
+"nom": "Villaines-la-Juhel",
+"population": 2671
+},
+"53272": {
+"lat": 48.4027,
+"lon": -0.26,
+"nom": "Villepail",
+"population": 192
+},
+"53273": {
+"lat": 47.9214,
+"lon": -0.6753,
+"nom": "Villiers-Charlemagne",
+"population": 1109
+},
+"53276": {
+"lat": 48.1361,
+"lon": -0.2905,
+"nom": "Voutré",
+"population": 893
+},
+"61001": {
+"lat": 48.431,
+"lon": 0.0923,
+"nom": "Alençon",
+"population": 25490
+},
+"61002": {
+"lat": 48.6975,
+"lon": 0.1242,
+"nom": "Almenêches",
+"population": 638
+},
+"61005": {
+"lat": 48.3398,
+"lon": 0.5661,
+"nom": "Appenai-sous-Bellême",
+"population": 275
+},
+"61006": {
+"lat": 48.7263,
+"lon": -0.013,
+"nom": "Argentan",
+"population": 13527
+},
+"61007": {
+"lat": 48.7934,
+"lon": -0.4621,
+"nom": "Athis-Val de Rouvre",
+"population": 4201
+},
+"61008": {
+"lat": 48.7312,
+"lon": 0.5479,
+"nom": "Aube",
+"population": 1254
+},
+"61010": {
+"lat": 48.8531,
+"lon": 0.2219,
+"nom": "Aubry-le-Panthou",
+"population": 133
+},
+"61011": {
+"lat": 48.7794,
+"lon": -0.5534,
+"nom": "Aubusson",
+"population": 391
+},
+"61012": {
+"lat": 48.6964,
+"lon": 0.5521,
+"nom": "Auguaise",
+"population": 196
+},
+"61013": {
+"lat": 48.5448,
+"lon": 0.2957,
+"nom": "Aunay-les-Bois",
+"population": 138
+},
+"61014": {
+"lat": 48.7189,
+"lon": 0.0532,
+"nom": "Aunou-le-Faucon",
+"population": 246
+},
+"61015": {
+"lat": 48.608,
+"lon": 0.2387,
+"nom": "Aunou-sur-Orne",
+"population": 283
+},
+"61018": {
+"lat": 48.9359,
+"lon": 0.3178,
+"nom": "Avernes-Saint-Gourgon",
+"population": 71
+},
+"61020": {
+"lat": 48.6734,
+"lon": -0.1012,
+"nom": "Avoine",
+"population": 219
+},
+"61021": {
+"lat": 48.5367,
+"lon": -0.6177,
+"nom": "Avrilly",
+"population": 92
+},
+"61023": {
+"lat": 48.8129,
+"lon": -0.0223,
+"nom": "Bailleul",
+"population": 609
+},
+"61024": {
+"lat": 48.6657,
+"lon": -0.5537,
+"nom": "Banvou",
+"population": 630
+},
+"61026": {
+"lat": 48.4737,
+"lon": 0.3449,
+"nom": "Barville",
+"population": 193
+},
+"61028": {
+"lat": 48.8271,
+"lon": -0.2674,
+"nom": "Bazoches-au-Houlme",
+"population": 449
+},
+"61029": {
+"lat": 48.5509,
+"lon": 0.4644,
+"nom": "Bazoches-sur-Hoëne",
+"population": 827
+},
+"61030": {
+"lat": 48.7856,
+"lon": -0.598,
+"nom": "La Bazoque",
+"population": 269
+},
+"61032": {
+"lat": 48.758,
+"lon": 0.5125,
+"nom": "Beaufai",
+"population": 314
+},
+"61034": {
+"lat": 48.6801,
+"lon": 0.7341,
+"nom": "Beaulieu",
+"population": 212
+},
+"61035": {
+"lat": 48.6213,
+"lon": -0.3178,
+"nom": "Beauvain",
+"population": 258
+},
+"61036": {
+"lat": 48.6117,
+"lon": 0.1089,
+"nom": "Belfonds",
+"population": 212
+},
+"61037": {
+"lat": 48.4208,
+"lon": 0.4843,
+"nom": "Bellavilliers",
+"population": 142
+},
+"61038": {
+"lat": 48.3719,
+"lon": 0.5638,
+"nom": "Bellême",
+"population": 1457
+},
+"61039": {
+"lat": 48.6182,
+"lon": -0.0173,
+"nom": "La Bellière",
+"population": 125
+},
+"61040": {
+"lat": 48.6912,
+"lon": -0.4416,
+"nom": "Bellou-en-Houlme",
+"population": 1024
+},
+"61041": {
+"lat": 48.2676,
+"lon": 0.5549,
+"nom": "Bellou-le-Trichard",
+"population": 195
+},
+"61043": {
+"lat": 48.3517,
+"lon": 0.7411,
+"nom": "Berd'huis",
+"population": 1097
+},
+"61044": {
+"lat": 48.8512,
+"lon": -0.4813,
+"nom": "Berjou",
+"population": 417
+},
+"61046": {
+"lat": 48.4909,
+"lon": 0.7484,
+"nom": "Bizou",
+"population": 142
+},
+"61048": {
+"lat": 48.5148,
+"lon": 0.4535,
+"nom": "Boëcé",
+"population": 125
+},
+"61049": {
+"lat": 48.6879,
+"lon": 0.0592,
+"nom": "Boissei-la-Lande",
+"population": 108
+},
+"61050": {
+"lat": 48.4567,
+"lon": 0.6962,
+"nom": "Cour-Maugis sur Huisne",
+"population": 583
+},
+"61051": {
+"lat": 48.5696,
+"lon": 0.2687,
+"nom": "Boitron",
+"population": 349
+},
+"61052": {
+"lat": 48.6751,
+"lon": 0.5652,
+"nom": "Bonnefoi",
+"population": 187
+},
+"61053": {
+"lat": 48.661,
+"lon": 0.5432,
+"nom": "Bonsmoulins",
+"population": 232
+},
+"61054": {
+"lat": 48.9149,
+"lon": 0.3128,
+"nom": "Le Bosc-Renoult",
+"population": 262
+},
+"61055": {
+"lat": 48.6306,
+"lon": -0.0935,
+"nom": "Boucé",
+"population": 570
+},
+"61056": {
+"lat": 48.5587,
+"lon": 0.0978,
+"nom": "Le Bouillon",
+"population": 167
+},
+"61060": {
+"lat": 48.7167,
+"lon": 0.5426,
+"nom": "Brethel",
+"population": 133
+},
+"61061": {
+"lat": 48.4388,
+"lon": 0.9055,
+"nom": "Bretoncelles",
+"population": 1455
+},
+"61062": {
+"lat": 48.8334,
+"lon": -0.0802,
+"nom": "Brieux",
+"population": 88
+},
+"61063": {
+"lat": 48.7084,
+"lon": -0.3852,
+"nom": "Briouze",
+"population": 1512
+},
+"61064": {
+"lat": 48.6582,
+"lon": 0.3238,
+"nom": "Brullemail",
+"population": 90
+},
+"61066": {
+"lat": 48.5048,
+"lon": 0.402,
+"nom": "Buré",
+"population": 98
+},
+"61067": {
+"lat": 48.557,
+"lon": 0.3974,
+"nom": "Bures",
+"population": 166
+},
+"61068": {
+"lat": 48.5404,
+"lon": 0.204,
+"nom": "Bursard",
+"population": 199
+},
+"61069": {
+"lat": 48.8577,
+"lon": -0.4475,
+"nom": "Cahan",
+"population": 161
+},
+"61070": {
+"lat": 48.8025,
+"lon": -0.6013,
+"nom": "Caligny",
+"population": 845
+},
+"61071": {
+"lat": 48.8924,
+"lon": 0.1701,
+"nom": "Camembert",
+"population": 168
+},
+"61072": {
+"lat": 48.9485,
+"lon": 0.2534,
+"nom": "Canapville",
+"population": 226
+},
+"61074": {
+"lat": 48.5688,
+"lon": -0.1603,
+"nom": "Carrouges",
+"population": 623
+},
+"61075": {
+"lat": 48.4892,
+"lon": -0.6321,
+"nom": "Ceaucé",
+"population": 1165
+},
+"61076": {
+"lat": 48.5962,
+"lon": 0.0087,
+"nom": "Le Cercueil",
+"population": 145
+},
+"61077": {
+"lat": 48.4451,
+"lon": 0.1314,
+"nom": "Cerisé",
+"population": 844
+},
+"61078": {
+"lat": 48.7841,
+"lon": -0.6256,
+"nom": "Cerisy-Belle-Étoile",
+"population": 693
+},
+"61079": {
+"lat": 48.2209,
+"lon": 0.7563,
+"nom": "Ceton",
+"population": 1734
+},
+"61080": {
+"lat": 48.5614,
+"lon": -0.1099,
+"nom": "Chahains",
+"population": 81
+},
+"61081": {
+"lat": 48.6597,
+"lon": 0.2124,
+"nom": "Chailloué",
+"population": 890
+},
+"61082": {
+"lat": 48.5895,
+"lon": 0.3128,
+"nom": "Le Chalange",
+"population": 86
+},
+"61084": {
+"lat": 48.7993,
+"lon": -0.2288,
+"nom": "Champcerie",
+"population": 177
+},
+"61085": {
+"lat": 48.6008,
+"lon": -0.2071,
+"nom": "Le Champ-de-la-Pierre",
+"population": 28
+},
+"61086": {
+"lat": 48.8904,
+"lon": 0.1333,
+"nom": "Les Champeaux",
+"population": 96
+},
+"61087": {
+"lat": 48.5743,
+"lon": 0.4458,
+"nom": "Champeaux-sur-Sarthe",
+"population": 159
+},
+"61088": {
+"lat": 48.7276,
+"lon": 0.3232,
+"nom": "Champ-Haut",
+"population": 41
+},
+"61089": {
+"lat": 48.8649,
+"lon": 0.1662,
+"nom": "Champosoult",
+"population": 105
+},
+"61091": {
+"lat": 48.6066,
+"lon": -0.5254,
+"nom": "Champsecret",
+"population": 963
+},
+"61092": {
+"lat": 48.7424,
+"lon": 0.7444,
+"nom": "Chandai",
+"population": 672
+},
+"61093": {
+"lat": 48.7242,
+"lon": -0.6733,
+"nom": "Chanu",
+"population": 1243
+},
+"61094": {
+"lat": 48.7039,
+"lon": -0.5921,
+"nom": "La Chapelle-au-Moine",
+"population": 586
+},
+"61095": {
+"lat": 48.7139,
+"lon": -0.6231,
+"nom": "La Chapelle-Biche",
+"population": 525
+},
+"61096": {
+"lat": 48.5352,
+"lon": -0.4434,
+"nom": "Rives d'Andaine",
+"population": 2844
+},
+"61097": {
+"lat": 48.4836,
+"lon": 0.6583,
+"nom": "La Chapelle-Montligeon",
+"population": 509
+},
+"61098": {
+"lat": 48.5692,
+"lon": 0.1493,
+"nom": "La Chapelle-près-Sées",
+"population": 492
+},
+"61099": {
+"lat": 48.3177,
+"lon": 0.5893,
+"nom": "La Chapelle-Souëf",
+"population": 246
+},
+"61100": {
+"lat": 48.7114,
+"lon": 0.6123,
+"nom": "La Chapelle-Viel",
+"population": 289
+},
+"61101": {
+"lat": 48.672,
+"lon": 0.1322,
+"nom": "Le Château-d'Almenêches",
+"population": 182
+},
+"61102": {
+"lat": 48.6747,
+"lon": -0.5811,
+"nom": "Le Châtellier",
+"population": 401
+},
+"61103": {
+"lat": 48.8472,
+"lon": 0.3341,
+"nom": "Chaumont",
+"population": 165
+},
+"61104": {
+"lat": 48.6007,
+"lon": -0.2668,
+"nom": "La Chaux",
+"population": 53
+},
+"61105": {
+"lat": 48.3618,
+"lon": 0.4528,
+"nom": "Chemilli",
+"population": 170
+},
+"61107": {
+"lat": 48.5115,
+"lon": -0.1343,
+"nom": "Ciral",
+"population": 409
+},
+"61108": {
+"lat": 48.7746,
+"lon": 0.3572,
+"nom": "Cisai-Saint-Aubin",
+"population": 184
+},
+"61111": {
+"lat": 48.4746,
+"lon": 0.047,
+"nom": "Colombiers",
+"population": 336
+},
+"61113": {
+"lat": 48.4617,
+"lon": 0.5854,
+"nom": "Comblot",
+"population": 58
+},
+"61114": {
+"lat": 48.7874,
+"lon": -0.0958,
+"nom": "Commeaux",
+"population": 146
+},
+"61116": {
+"lat": 48.384,
+"lon": 0.8714,
+"nom": "Sablons sur Huisne",
+"population": 1976
+},
+"61117": {
+"lat": 48.4316,
+"lon": 0.0319,
+"nom": "Condé-sur-Sarthe",
+"population": 2494
+},
+"61118": {
+"lat": 48.4577,
+"lon": 0.6445,
+"nom": "Corbon",
+"population": 111
+},
+"61120": {
+"lat": 48.848,
+"lon": 0.1399,
+"nom": "Coudehard",
+"population": 77
+},
+"61121": {
+"lat": 48.4795,
+"lon": 0.4634,
+"nom": "Coulimer",
+"population": 285
+},
+"61122": {
+"lat": 48.7664,
+"lon": 0.3024,
+"nom": "Coulmer",
+"population": 81
+},
+"61123": {
+"lat": 48.8328,
+"lon": 0.0166,
+"nom": "Coulonces",
+"population": 209
+},
+"61124": {
+"lat": 48.6375,
+"lon": -0.4635,
+"nom": "La Coulonche",
+"population": 497
+},
+"61126": {
+"lat": 48.5284,
+"lon": 0.3915,
+"nom": "Coulonges-sur-Sarthe",
+"population": 480
+},
+"61129": {
+"lat": 48.4786,
+"lon": 0.6159,
+"nom": "Courgeon",
+"population": 350
+},
+"61130": {
+"lat": 48.5069,
+"lon": 0.4829,
+"nom": "Courgeoût",
+"population": 458
+},
+"61133": {
+"lat": 48.6267,
+"lon": 0.3504,
+"nom": "Courtomer",
+"population": 731
+},
+"61137": {
+"lat": 48.7437,
+"lon": -0.3712,
+"nom": "Craménil",
+"population": 131
+},
+"61138": {
+"lat": 48.7609,
+"lon": 0.2663,
+"nom": "Croisilles",
+"population": 184
+},
+"61139": {
+"lat": 48.9241,
+"lon": 0.1459,
+"nom": "Crouttes",
+"population": 306
+},
+"61140": {
+"lat": 48.6937,
+"lon": 0.6599,
+"nom": "Crulai",
+"population": 797
+},
+"61141": {
+"lat": 48.4723,
+"lon": 0.0026,
+"nom": "Cuissai",
+"population": 436
+},
+"61142": {
+"lat": 48.3582,
+"lon": 0.6179,
+"nom": "Dame-Marie",
+"population": 167
+},
+"61143": {
+"lat": 48.4519,
+"lon": 0.0699,
+"nom": "Damigny",
+"population": 2446
+},
+"61145": {
+"lat": 48.5866,
+"lon": -0.6554,
+"nom": "Domfront en Poiraie",
+"population": 4113
+},
+"61146": {
+"lat": 48.6356,
+"lon": -0.5557,
+"nom": "Dompierre",
+"population": 380
+},
+"61148": {
+"lat": 48.7397,
+"lon": -0.4444,
+"nom": "Durcet",
+"population": 286
+},
+"61149": {
+"lat": 48.7229,
+"lon": -0.4922,
+"nom": "Échalou",
+"population": 319
+},
+"61150": {
+"lat": 48.7352,
+"lon": 0.3949,
+"nom": "Échauffour",
+"population": 717
+},
+"61151": {
+"lat": 48.7208,
+"lon": 0.5749,
+"nom": "Écorcei",
+"population": 367
+},
+"61152": {
+"lat": 48.8715,
+"lon": 0.0891,
+"nom": "Écorches",
+"population": 101
+},
+"61153": {
+"lat": 48.7232,
+"lon": -0.1316,
+"nom": "Écouché-les-Vallées",
+"population": 2193
+},
+"61156": {
+"lat": 48.5388,
+"lon": 0.2471,
+"nom": "Essay",
+"population": 556
+},
+"61158": {
+"lat": 48.6691,
+"lon": -0.2898,
+"nom": "Faverolles",
+"population": 130
+},
+"61159": {
+"lat": 48.6637,
+"lon": 0.411,
+"nom": "Fay",
+"population": 69
+},
+"61160": {
+"lat": 48.5423,
+"lon": 0.648,
+"nom": "Feings",
+"population": 194
+},
+"61162": {
+"lat": 48.6781,
+"lon": 0.5072,
+"nom": "La Ferrière-au-Doyen",
+"population": 157
+},
+"61163": {
+"lat": 48.6527,
+"lon": -0.5069,
+"nom": "La Ferrière-aux-Étangs",
+"population": 1506
+},
+"61164": {
+"lat": 48.573,
+"lon": 0.0736,
+"nom": "La Ferrière-Béchet",
+"population": 245
+},
+"61165": {
+"lat": 48.4143,
+"lon": -0.0345,
+"nom": "La Ferrière-Bochard",
+"population": 709
+},
+"61166": {
+"lat": 48.6534,
+"lon": 0.3819,
+"nom": "Ferrières-la-Verrerie",
+"population": 161
+},
+"61167": {
+"lat": 48.8436,
+"lon": 0.4951,
+"nom": "La Ferté-en-Ouche",
+"population": 2938
+},
+"61168": {
+"lat": 48.5688,
+"lon": -0.3592,
+"nom": "La Ferté Macé",
+"population": 5071
+},
+"61169": {
+"lat": 48.7389,
+"lon": -0.5603,
+"nom": "Flers",
+"population": 14432
+},
+"61170": {
+"lat": 48.6803,
+"lon": -0.0458,
+"nom": "Fleuré",
+"population": 203
+},
+"61171": {
+"lat": 48.8618,
+"lon": 0.0017,
+"nom": "Fontaine-les-Bassets",
+"population": 114
+},
+"61176": {
+"lat": 48.6371,
+"lon": -0.0615,
+"nom": "Francheville",
+"population": 130
+},
+"61178": {
+"lat": 48.8343,
+"lon": 0.2279,
+"nom": "La Fresnaie-Fayel",
+"population": 50
+},
+"61180": {
+"lat": 48.8747,
+"lon": 0.2052,
+"nom": "Fresnay-le-Samson",
+"population": 108
+},
+"61181": {
+"lat": 48.7895,
+"lon": 0.3118,
+"nom": "Gacé",
+"population": 1766
+},
+"61182": {
+"lat": 48.4724,
+"lon": -0.0852,
+"nom": "Gandelain",
+"population": 408
+},
+"61183": {
+"lat": 48.6262,
+"lon": 0.2899,
+"nom": "Gâprée",
+"population": 142
+},
+"61187": {
+"lat": 48.6623,
+"lon": 0.5822,
+"nom": "Les Genettes",
+"population": 160
+},
+"61189": {
+"lat": 48.7638,
+"lon": -0.2117,
+"nom": "Giel-Courteilles",
+"population": 488
+},
+"61190": {
+"lat": 48.7447,
+"lon": 0.2093,
+"nom": "Ginai",
+"population": 74
+},
+"61193": {
+"lat": 48.8145,
+"lon": 0.4919,
+"nom": "La Gonfrière",
+"population": 271
+},
+"61194": {
+"lat": 48.7509,
+"lon": -0.1194,
+"nom": "Monts-sur-Orne",
+"population": 874
+},
+"61195": {
+"lat": 48.6446,
+"lon": -0.3253,
+"nom": "Le Grais",
+"population": 208
+},
+"61196": {
+"lat": 48.3841,
+"lon": 0.5039,
+"nom": "Belforêt-en-Perche",
+"population": 1474
+},
+"61197": {
+"lat": 48.8361,
+"lon": -0.0188,
+"nom": "Guêprei",
+"population": 153
+},
+"61198": {
+"lat": 48.8967,
+"lon": 0.2179,
+"nom": "Guerquesalles",
+"population": 122
+},
+"61199": {
+"lat": 48.7862,
+"lon": -0.1761,
+"nom": "Habloville",
+"population": 336
+},
+"61202": {
+"lat": 48.4807,
+"lon": 0.2057,
+"nom": "Hauterive",
+"population": 457
+},
+"61203": {
+"lat": 48.3994,
+"lon": 0.0353,
+"nom": "Héloup",
+"population": 899
+},
+"61206": {
+"lat": 48.6032,
+"lon": 0.7373,
+"nom": "L'Hôme-Chamondot",
+"population": 266
+},
+"61207": {
+"lat": 48.3142,
+"lon": 0.5129,
+"nom": "Igé",
+"population": 585
+},
+"61208": {
+"lat": 48.6721,
+"lon": 0.6883,
+"nom": "Irai",
+"population": 603
+},
+"61209": {
+"lat": 48.5854,
+"lon": -0.2356,
+"nom": "Joué-du-Bois",
+"population": 382
+},
+"61210": {
+"lat": 48.6829,
+"lon": -0.1462,
+"nom": "Joué-du-Plain",
+"population": 233
+},
+"61211": {
+"lat": 48.5269,
+"lon": -0.5205,
+"nom": "Juvigny Val d'Andaine",
+"population": 2094
+},
+"61212": {
+"lat": 48.7247,
+"lon": 0.024,
+"nom": "Juvigny-sur-Orne",
+"population": 106
+},
+"61213": {
+"lat": 48.4694,
+"lon": -0.1249,
+"nom": "Lalacelle",
+"population": 263
+},
+"61214": {
+"lat": 48.7566,
+"lon": 0.6118,
+"nom": "L'Aigle",
+"population": 7663
+},
+"61215": {
+"lat": 48.5369,
+"lon": 0.3669,
+"nom": "Laleu",
+"population": 362
+},
+"61216": {
+"lat": 48.5852,
+"lon": -0.0535,
+"nom": "La Lande-de-Goult",
+"population": 182
+},
+"61217": {
+"lat": 48.7021,
+"lon": -0.2499,
+"nom": "La Lande-de-Lougé",
+"population": 57
+},
+"61218": {
+"lat": 48.7529,
+"lon": -0.5988,
+"nom": "La Lande-Patry",
+"population": 1730
+},
+"61219": {
+"lat": 48.8271,
+"lon": -0.4311,
+"nom": "La Lande-Saint-Siméon",
+"population": 166
+},
+"61221": {
+"lat": 48.7429,
+"lon": -0.4753,
+"nom": "Landigou",
+"population": 417
+},
+"61222": {
+"lat": 48.7507,
+"lon": -0.654,
+"nom": "Landisacq",
+"population": 765
+},
+"61224": {
+"lat": 48.4939,
+"lon": 0.1658,
+"nom": "Larré",
+"population": 459
+},
+"61225": {
+"lat": 48.7395,
+"lon": 0.3031,
+"nom": "Lignères",
+"population": 32
+},
+"61227": {
+"lat": 48.6756,
+"lon": -0.345,
+"nom": "Lignou",
+"population": 136
+},
+"61228": {
+"lat": 48.5182,
+"lon": -0.0135,
+"nom": "L'Orée-d'Écouves",
+"population": 709
+},
+"61229": {
+"lat": 48.5048,
+"lon": 0.5841,
+"nom": "Loisail",
+"population": 135
+},
+"61230": {
+"lat": 48.5419,
+"lon": 0.8033,
+"nom": "Longny les Villages",
+"population": 2811
+},
+"61232": {
+"lat": 48.6547,
+"lon": -0.7082,
+"nom": "Lonlay-l'Abbaye",
+"population": 1123
+},
+"61233": {
+"lat": 48.6527,
+"lon": -0.3506,
+"nom": "Lonlay-le-Tesson",
+"population": 229
+},
+"61234": {
+"lat": 48.4537,
+"lon": 0.0379,
+"nom": "Lonrai",
+"population": 1062
+},
+"61237": {
+"lat": 48.7014,
+"lon": -0.2187,
+"nom": "Lougé-sur-Maire",
+"population": 312
+},
+"61238": {
+"lat": 48.8684,
+"lon": 0.0267,
+"nom": "Louvières-en-Auge",
+"population": 90
+},
+"61240": {
+"lat": 48.6479,
+"lon": 0.1372,
+"nom": "Macé",
+"population": 460
+},
+"61241": {
+"lat": 48.4712,
+"lon": 0.8952,
+"nom": "La Madeleine-Bouvet",
+"population": 400
+},
+"61242": {
+"lat": 48.5039,
+"lon": 0.8128,
+"nom": "Le Mage",
+"population": 231
+},
+"61243": {
+"lat": 48.5685,
+"lon": -0.3217,
+"nom": "Magny-le-Désert",
+"population": 1391
+},
+"61244": {
+"lat": 48.6597,
+"lon": 0.4392,
+"nom": "Mahéru",
+"population": 278
+},
+"61248": {
+"lat": 48.5124,
+"lon": -0.8179,
+"nom": "Mantilly",
+"population": 508
+},
+"61251": {
+"lat": 48.5232,
+"lon": 0.3176,
+"nom": "Marchemaisons",
+"population": 162
+},
+"61252": {
+"lat": 48.8283,
+"lon": 0.2651,
+"nom": "Mardilly",
+"population": 131
+},
+"61255": {
+"lat": 48.44,
+"lon": 0.6071,
+"nom": "Mauves-sur-Huisne",
+"population": 533
+},
+"61256": {
+"lat": 48.6729,
+"lon": 0.0806,
+"nom": "Médavy",
+"population": 152
+},
+"61257": {
+"lat": 48.5085,
+"lon": -0.3808,
+"nom": "Méhoudin",
+"population": 121
+},
+"61258": {
+"lat": 48.5116,
+"lon": 0.3536,
+"nom": "Le Mêle-sur-Sarthe",
+"population": 659
+},
+"61259": {
+"lat": 48.7068,
+"lon": 0.511,
+"nom": "Le Ménil-Bérard",
+"population": 67
+},
+"61260": {
+"lat": 48.6645,
+"lon": -0.3974,
+"nom": "Le Ménil-de-Briouze",
+"population": 541
+},
+"61261": {
+"lat": 48.482,
+"lon": 0.2396,
+"nom": "Le Ménil-Broût",
+"population": 177
+},
+"61262": {
+"lat": 48.7636,
+"lon": -0.7924,
+"nom": "Le Ménil-Ciboult",
+"population": 126
+},
+"61263": {
+"lat": 48.5043,
+"lon": 0.1844,
+"nom": "Ménil-Erreux",
+"population": 204
+},
+"61264": {
+"lat": 48.7331,
+"lon": 0.2673,
+"nom": "Ménil-Froger",
+"population": 63
+},
+"61265": {
+"lat": 48.754,
+"lon": -0.2961,
+"nom": "Ménil-Gondouin",
+"population": 156
+},
+"61266": {
+"lat": 48.5797,
+"lon": 0.2937,
+"nom": "Le Ménil-Guyon",
+"population": 84
+},
+"61267": {
+"lat": 48.8268,
+"lon": -0.319,
+"nom": "Ménil-Hermei",
+"population": 208
+},
+"61268": {
+"lat": 48.8031,
+"lon": 0.2344,
+"nom": "Ménil-Hubert-en-Exmes",
+"population": 126
+},
+"61269": {
+"lat": 48.8518,
+"lon": -0.4141,
+"nom": "Ménil-Hubert-sur-Orne",
+"population": 472
+},
+"61271": {
+"lat": 48.614,
+"lon": -0.124,
+"nom": "Le Ménil-Scelleur",
+"population": 92
+},
+"61272": {
+"lat": 48.7445,
+"lon": 0.2958,
+"nom": "Le Ménil-Vicomte",
+"population": 29
+},
+"61273": {
+"lat": 48.8466,
+"lon": -0.3173,
+"nom": "Ménil-Vin",
+"population": 51
+},
+"61274": {
+"lat": 48.5165,
+"lon": 0.9289,
+"nom": "Les Menus",
+"population": 244
+},
+"61275": {
+"lat": 48.695,
+"lon": 0.2669,
+"nom": "Merlerault-le-Pin",
+"population": 1429
+},
+"61276": {
+"lat": 48.8492,
+"lon": -0.0481,
+"nom": "Merri",
+"population": 149
+},
+"61277": {
+"lat": 48.5218,
+"lon": 0.4385,
+"nom": "La Mesnière",
+"population": 276
+},
+"61278": {
+"lat": 48.713,
+"lon": -0.536,
+"nom": "Messei",
+"population": 1827
+},
+"61279": {
+"lat": 48.4127,
+"lon": -0.0043,
+"nom": "Mieuxcé",
+"population": 617
+},
+"61281": {
+"lat": 48.8347,
+"lon": -0.6736,
+"nom": "Moncy",
+"population": 261
+},
+"61283": {
+"lat": 48.812,
+"lon": -0.0845,
+"nom": "Montabard",
+"population": 287
+},
+"61284": {
+"lat": 48.5819,
+"lon": 0.3348,
+"nom": "Montchevrel",
+"population": 228
+},
+"61286": {
+"lat": 48.4071,
+"lon": 0.4028,
+"nom": "Montgaudry",
+"population": 108
+},
+"61287": {
+"lat": 48.8134,
+"lon": -0.5726,
+"nom": "Montilly-sur-Noireau",
+"population": 723
+},
+"61288": {
+"lat": 48.6307,
+"lon": 0.031,
+"nom": "Montmerrei",
+"population": 560
+},
+"61289": {
+"lat": 48.8357,
+"lon": 0.1537,
+"nom": "Mont-Ormel",
+"population": 50
+},
+"61290": {
+"lat": 48.6813,
+"lon": -0.266,
+"nom": "Montreuil-au-Houlme",
+"population": 125
+},
+"61291": {
+"lat": 48.8844,
+"lon": 0.0325,
+"nom": "Montreuil-la-Cambe",
+"population": 80
+},
+"61292": {
+"lat": 48.8006,
+"lon": -0.6787,
+"nom": "Montsecret-Clairefougère",
+"population": 667
+},
+"61293": {
+"lat": 48.5189,
+"lon": 0.5642,
+"nom": "Mortagne-au-Perche",
+"population": 3898
+},
+"61294": {
+"lat": 48.6242,
+"lon": 0.0745,
+"nom": "Mortrée",
+"population": 1115
+},
+"61295": {
+"lat": 48.5671,
+"lon": -0.2695,
+"nom": "La Motte-Fouquet",
+"population": 156
+},
+"61297": {
+"lat": 48.6522,
+"lon": 0.4767,
+"nom": "Moulins-la-Marche",
+"population": 710
+},
+"61298": {
+"lat": 48.7534,
+"lon": -0.0707,
+"nom": "Moulins-sur-Orne",
+"population": 306
+},
+"61300": {
+"lat": 48.4804,
+"lon": 0.8624,
+"nom": "Moutiers-au-Perche",
+"population": 366
+},
+"61301": {
+"lat": 48.562,
+"lon": 0.1948,
+"nom": "Neauphe-sous-Essai",
+"population": 210
+},
+"61302": {
+"lat": 48.8513,
+"lon": 0.0913,
+"nom": "Neauphe-sur-Dive",
+"population": 131
+},
+"61303": {
+"lat": 48.8294,
+"lon": -0.1189,
+"nom": "Nécy",
+"population": 533
+},
+"61304": {
+"lat": 48.505,
+"lon": 0.2186,
+"nom": "Neuilly-le-Bisson",
+"population": 276
+},
+"61307": {
+"lat": 48.8635,
+"lon": 0.2871,
+"nom": "Neuville-sur-Touques",
+"population": 229
+},
+"61308": {
+"lat": 48.8231,
+"lon": -0.1901,
+"nom": "Neuvy-au-Houlme",
+"population": 195
+},
+"61309": {
+"lat": 48.3585,
+"lon": 0.6958,
+"nom": "Perche en Nocé",
+"population": 1956
+},
+"61314": {
+"lat": 48.7843,
+"lon": -0.0673,
+"nom": "Occagnes",
+"population": 671
+},
+"61316": {
+"lat": 48.8551,
+"lon": -0.0251,
+"nom": "Ommoy",
+"population": 117
+},
+"61317": {
+"lat": 48.7484,
+"lon": 0.3522,
+"nom": "Orgères",
+"population": 180
+},
+"61319": {
+"lat": 48.3333,
+"lon": 0.4196,
+"nom": "Origny-le-Roux",
+"population": 251
+},
+"61321": {
+"lat": 48.4478,
+"lon": -0.0078,
+"nom": "Pacé",
+"population": 404
+},
+"61322": {
+"lat": 48.4797,
+"lon": 0.5058,
+"nom": "Parfondeval",
+"population": 102
+},
+"61323": {
+"lat": 48.4932,
+"lon": 0.9265,
+"nom": "Le Pas-Saint-l'Homer",
+"population": 129
+},
+"61324": {
+"lat": 48.4886,
+"lon": -0.7687,
+"nom": "Passais Villages",
+"population": 1160
+},
+"61326": {
+"lat": 48.5753,
+"lon": -0.5469,
+"nom": "Perrou",
+"population": 299
+},
+"61327": {
+"lat": 48.442,
+"lon": 0.4062,
+"nom": "Pervenchères",
+"population": 344
+},
+"61328": {
+"lat": 48.7461,
+"lon": 0.1386,
+"nom": "Le Pin-au-Haras",
+"population": 243
+},
+"61329": {
+"lat": 48.4433,
+"lon": 0.5494,
+"nom": "Le Pin-la-Garenne",
+"population": 618
+},
+"61330": {
+"lat": 48.687,
+"lon": 0.376,
+"nom": "Planches",
+"population": 180
+},
+"61331": {
+"lat": 48.6027,
+"lon": 0.3944,
+"nom": "Le Plantis",
+"population": 125
+},
+"61332": {
+"lat": 48.697,
+"lon": -0.35,
+"nom": "Pointel",
+"population": 301
+},
+"61333": {
+"lat": 48.9307,
+"lon": 0.2613,
+"nom": "Pontchardon",
+"population": 192
+},
+"61336": {
+"lat": 48.2797,
+"lon": 0.5183,
+"nom": "Pouvrai",
+"population": 103
+},
+"61339": {
+"lat": 48.7711,
+"lon": -0.2889,
+"nom": "Putanges-le-Lac",
+"population": 2093
+},
+"61341": {
+"lat": 48.5101,
+"lon": 0.1057,
+"nom": "Écouves",
+"population": 1663
+},
+"61342": {
+"lat": 48.7552,
+"lon": 0.5604,
+"nom": "Rai",
+"population": 1430
+},
+"61344": {
+"lat": 48.6424,
+"lon": -0.2196,
+"nom": "Rânes",
+"population": 1036
+},
+"61345": {
+"lat": 48.4405,
+"lon": 0.7644,
+"nom": "Rémalard en Perche",
+"population": 1866
+},
+"61346": {
+"lat": 48.9182,
+"lon": 0.0946,
+"nom": "Le Renouard",
+"population": 203
+},
+"61347": {
+"lat": 48.7907,
+"lon": 0.276,
+"nom": "Résenlieu",
+"population": 171
+},
+"61348": {
+"lat": 48.4808,
+"lon": 0.5595,
+"nom": "Réveillon",
+"population": 349
+},
+"61349": {
+"lat": 48.7897,
+"lon": -0.1416,
+"nom": "Ri",
+"population": 155
+},
+"61350": {
+"lat": 48.4892,
+"lon": -0.0699,
+"nom": "La Roche-Mabile",
+"population": 164
+},
+"61351": {
+"lat": 48.8797,
+"lon": 0.2361,
+"nom": "Roiville",
+"population": 133
+},
+"61352": {
+"lat": 48.8103,
+"lon": -0.1347,
+"nom": "Rônai",
+"population": 182
+},
+"61357": {
+"lat": 48.5476,
+"lon": -0.079,
+"nom": "Rouperroux",
+"population": 174
+},
+"61358": {
+"lat": 48.7415,
+"lon": 0.0246,
+"nom": "Sai",
+"population": 230
+},
+"61360": {
+"lat": 48.6194,
+"lon": 0.4304,
+"nom": "Saint-Agnan-sur-Sarthe",
+"population": 87
+},
+"61361": {
+"lat": 48.7327,
+"lon": -0.3243,
+"nom": "Saint-André-de-Briouze",
+"population": 178
+},
+"61362": {
+"lat": 48.6882,
+"lon": -0.5275,
+"nom": "Saint-André-de-Messei",
+"population": 518
+},
+"61363": {
+"lat": 48.6416,
+"lon": 0.5285,
+"nom": "Saint-Aquilin-de-Corbion",
+"population": 60
+},
+"61365": {
+"lat": 48.5404,
+"lon": 0.3413,
+"nom": "Saint-Aubin-d'Appenai",
+"population": 441
+},
+"61366": {
+"lat": 48.9495,
+"lon": 0.3691,
+"nom": "Saint-Aubin-de-Bonneval",
+"population": 131
+},
+"61367": {
+"lat": 48.6096,
+"lon": 0.4512,
+"nom": "Saint-Aubin-de-Courteraie",
+"population": 129
+},
+"61369": {
+"lat": 48.6443,
+"lon": -0.6196,
+"nom": "Saint-Bômer-les-Forges",
+"population": 1023
+},
+"61370": {
+"lat": 48.5486,
+"lon": -0.6398,
+"nom": "Saint-Brice",
+"population": 150
+},
+"61371": {
+"lat": 48.6793,
+"lon": -0.1932,
+"nom": "Saint-Brice-sous-Rânes",
+"population": 142
+},
+"61372": {
+"lat": 48.3872,
+"lon": -0.0391,
+"nom": "Saint-Céneri-le-Gérei",
+"population": 110
+},
+"61373": {
+"lat": 48.5911,
+"lon": 0.5241,
+"nom": "Sainte-Céronne-lès-Mortagne",
+"population": 251
+},
+"61374": {
+"lat": 48.7439,
+"lon": -0.8303,
+"nom": "Saint-Christophe-de-Chaulieu",
+"population": 84
+},
+"61375": {
+"lat": 48.6765,
+"lon": 0.0084,
+"nom": "Boischampré",
+"population": 1169
+},
+"61376": {
+"lat": 48.6875,
+"lon": -0.6229,
+"nom": "Saint-Clair-de-Halouze",
+"population": 812
+},
+"61379": {
+"lat": 48.3164,
+"lon": 0.6428,
+"nom": "Saint-Cyr-la-Rosière",
+"population": 231
+},
+"61381": {
+"lat": 48.4706,
+"lon": 0.5317,
+"nom": "Saint-Denis-sur-Huisne",
+"population": 59
+},
+"61382": {
+"lat": 48.4563,
+"lon": -0.0346,
+"nom": "Saint-Denis-sur-Sarthon",
+"population": 1055
+},
+"61384": {
+"lat": 48.5263,
+"lon": -0.1008,
+"nom": "Saint-Ellier-les-Bois",
+"population": 254
+},
+"61385": {
+"lat": 48.8139,
+"lon": 0.3134,
+"nom": "Saint-Evroult-de-Montfort",
+"population": 370
+},
+"61386": {
+"lat": 48.7829,
+"lon": 0.4457,
+"nom": "Saint-Evroult-Notre-Dame-du-Bois",
+"population": 440
+},
+"61387": {
+"lat": 48.4987,
+"lon": -0.7165,
+"nom": "Saint-Fraimbault",
+"population": 545
+},
+"61388": {
+"lat": 48.3224,
+"lon": 0.452,
+"nom": "Saint-Fulgent-des-Ormes",
+"population": 172
+},
+"61389": {
+"lat": 48.7082,
+"lon": 0.4443,
+"nom": "Sainte-Gauburge-Sainte-Colombe",
+"population": 1006
+},
+"61390": {
+"lat": 48.6271,
+"lon": -0.2657,
+"nom": "Saint-Georges-d'Annebecq",
+"population": 163
+},
+"61391": {
+"lat": 48.7705,
+"lon": -0.5655,
+"nom": "Saint-Georges-des-Groseillers",
+"population": 3173
+},
+"61392": {
+"lat": 48.93,
+"lon": 0.3809,
+"nom": "Saint-Germain-d'Aunay",
+"population": 116
+},
+"61393": {
+"lat": 48.7267,
+"lon": 0.2338,
+"nom": "Saint-Germain-de-Clairefeuille",
+"population": 132
+},
+"61394": {
+"lat": 48.2729,
+"lon": 0.5943,
+"nom": "Saint-Germain-de-la-Coudre",
+"population": 831
+},
+"61395": {
+"lat": 48.4066,
+"lon": 0.8154,
+"nom": "Saint-Germain-des-Grois",
+"population": 203
+},
+"61396": {
+"lat": 48.5867,
+"lon": 0.4656,
+"nom": "Saint-Germain-de-Martigny",
+"population": 78
+},
+"61397": {
+"lat": 48.4178,
+"lon": 0.0587,
+"nom": "Saint-Germain-du-Corbéis",
+"population": 3636
+},
+"61398": {
+"lat": 48.612,
+"lon": 0.3108,
+"nom": "Saint-Germain-le-Vieux",
+"population": 62
+},
+"61399": {
+"lat": 48.9029,
+"lon": 0.0705,
+"nom": "Saint-Gervais-des-Sablons",
+"population": 70
+},
+"61400": {
+"lat": 48.5372,
+"lon": 0.1456,
+"nom": "Saint-Gervais-du-Perron",
+"population": 341
+},
+"61401": {
+"lat": 48.5863,
+"lon": -0.6973,
+"nom": "Saint-Gilles-des-Marais",
+"population": 106
+},
+"61402": {
+"lat": 48.7059,
+"lon": -0.3051,
+"nom": "Saint-Hilaire-de-Briouze",
+"population": 292
+},
+"61404": {
+"lat": 48.5563,
+"lon": 0.5456,
+"nom": "Saint-Hilaire-le-Châtel",
+"population": 667
+},
+"61405": {
+"lat": 48.3119,
+"lon": 0.7495,
+"nom": "Saint-Hilaire-sur-Erre",
+"population": 484
+},
+"61406": {
+"lat": 48.7246,
+"lon": 0.5073,
+"nom": "Saint-Hilaire-sur-Risle",
+"population": 289
+},
+"61407": {
+"lat": 48.8233,
+"lon": -0.4824,
+"nom": "Sainte-Honorine-la-Chardonne",
+"population": 684
+},
+"61408": {
+"lat": 48.7775,
+"lon": -0.3769,
+"nom": "Sainte-Honorine-la-Guillaume",
+"population": 349
+},
+"61411": {
+"lat": 48.448,
+"lon": 0.4816,
+"nom": "Saint-Jouin-de-Blavou",
+"population": 311
+},
+"61412": {
+"lat": 48.4887,
+"lon": 0.372,
+"nom": "Saint-Julien-sur-Sarthe",
+"population": 672
+},
+"61413": {
+"lat": 48.8295,
+"lon": 0.0933,
+"nom": "Saint-Lambert-sur-Dive",
+"population": 134
+},
+"61414": {
+"lat": 48.5101,
+"lon": 0.5335,
+"nom": "Saint-Langis-lès-Mortagne",
+"population": 877
+},
+"61415": {
+"lat": 48.4956,
+"lon": 0.3166,
+"nom": "Saint-Léger-sur-Sarthe",
+"population": 320
+},
+"61416": {
+"lat": 48.6438,
+"lon": 0.2789,
+"nom": "Saint-Léonard-des-Parcs",
+"population": 75
+},
+"61418": {
+"lat": 48.5091,
+"lon": 0.6368,
+"nom": "Saint-Mard-de-Réno",
+"population": 386
+},
+"61419": {
+"lat": 48.5937,
+"lon": -0.1515,
+"nom": "Sainte-Marguerite-de-Carrouges",
+"population": 210
+},
+"61420": {
+"lat": 48.6276,
+"lon": -0.1435,
+"nom": "Sainte-Marie-la-Robert",
+"population": 86
+},
+"61421": {
+"lat": 48.5514,
+"lon": -0.7366,
+"nom": "Saint-Mars-d'Égrenne",
+"population": 630
+},
+"61422": {
+"lat": 48.6735,
+"lon": 0.6026,
+"nom": "Les Aspres",
+"population": 625
+},
+"61423": {
+"lat": 48.7947,
+"lon": 0.6689,
+"nom": "Saint-Martin-d'Écublei",
+"population": 625
+},
+"61424": {
+"lat": 48.546,
+"lon": -0.1563,
+"nom": "Saint-Martin-des-Landes",
+"population": 184
+},
+"61425": {
+"lat": 48.6285,
+"lon": 0.489,
+"nom": "Saint-Martin-des-Pézerits",
+"population": 117
+},
+"61426": {
+"lat": 48.37,
+"lon": 0.5466,
+"nom": "Saint-Martin-du-Vieux-Bellême",
+"population": 538
+},
+"61427": {
+"lat": 48.6008,
+"lon": -0.176,
+"nom": "Saint-Martin-l'Aiguillon",
+"population": 186
+},
+"61429": {
+"lat": 48.6394,
+"lon": 0.7597,
+"nom": "Charencey",
+"population": 754
+},
+"61432": {
+"lat": 48.7555,
+"lon": 0.6856,
+"nom": "Saint-Michel-Tubœuf",
+"population": 568
+},
+"61433": {
+"lat": 48.5109,
+"lon": 0.0186,
+"nom": "Saint-Nicolas-des-Bois",
+"population": 285
+},
+"61435": {
+"lat": 48.814,
+"lon": 0.5958,
+"nom": "Saint-Nicolas-de-Sommaire",
+"population": 261
+},
+"61436": {
+"lat": 48.7358,
+"lon": -0.4124,
+"nom": "Sainte-Opportune",
+"population": 244
+},
+"61438": {
+"lat": 48.5972,
+"lon": 0.4881,
+"nom": "Saint-Ouen-de-Sécherouvre",
+"population": 153
+},
+"61439": {
+"lat": 48.5062,
+"lon": -0.3481,
+"nom": "Saint-Ouen-le-Brisoult",
+"population": 128
+},
+"61440": {
+"lat": 48.7364,
+"lon": 0.6736,
+"nom": "Saint-Ouen-sur-Iton",
+"population": 826
+},
+"61442": {
+"lat": 48.5347,
+"lon": -0.2902,
+"nom": "Saint-Patrice-du-Désert",
+"population": 237
+},
+"61443": {
+"lat": 48.737,
+"lon": -0.6289,
+"nom": "Saint-Paul",
+"population": 631
+},
+"61444": {
+"lat": 48.8347,
+"lon": -0.3741,
+"nom": "Saint-Philbert-sur-Orne",
+"population": 111
+},
+"61445": {
+"lat": 48.812,
+"lon": -0.65,
+"nom": "Saint-Pierre-d'Entremont",
+"population": 658
+},
+"61446": {
+"lat": 48.7425,
+"lon": 0.467,
+"nom": "Saint-Pierre-des-Loges",
+"population": 162
+},
+"61447": {
+"lat": 48.8322,
+"lon": -0.5399,
+"nom": "Saint-Pierre-du-Regard",
+"population": 1321
+},
+"61448": {
+"lat": 48.361,
+"lon": 0.8014,
+"nom": "Saint-Pierre-la-Bruyère",
+"population": 423
+},
+"61450": {
+"lat": 48.4799,
+"lon": 0.419,
+"nom": "Saint-Quentin-de-Blavou",
+"population": 80
+},
+"61451": {
+"lat": 48.7824,
+"lon": -0.7499,
+"nom": "Saint-Quentin-les-Chardonnets",
+"population": 322
+},
+"61452": {
+"lat": 48.577,
+"lon": -0.7426,
+"nom": "Saint-Roch-sur-Égrenne",
+"population": 148
+},
+"61453": {
+"lat": 48.5887,
+"lon": -0.1111,
+"nom": "Saint-Sauveur-de-Carrouges",
+"population": 236
+},
+"61454": {
+"lat": 48.5816,
+"lon": 0.3862,
+"nom": "Sainte-Scolasse-sur-Sarthe",
+"population": 582
+},
+"61456": {
+"lat": 48.7784,
+"lon": 0.6806,
+"nom": "Saint-Sulpice-sur-Risle",
+"population": 1583
+},
+"61457": {
+"lat": 48.7869,
+"lon": 0.5634,
+"nom": "Saint-Symphorien-des-Bruyères",
+"population": 494
+},
+"61459": {
+"lat": 48.6883,
+"lon": -0.4867,
+"nom": "Saires-la-Verrerie",
+"population": 295
+},
+"61460": {
+"lat": 48.8868,
+"lon": 0.3196,
+"nom": "Sap-en-Auge",
+"population": 926
+},
+"61461": {
+"lat": 48.8309,
+"lon": 0.3893,
+"nom": "Le Sap-André",
+"population": 125
+},
+"61462": {
+"lat": 48.7157,
+"lon": -0.0336,
+"nom": "Sarceaux",
+"population": 1063
+},
+"61463": {
+"lat": 48.6129,
+"lon": -0.4259,
+"nom": "Les Monts d'Andaine",
+"population": 1684
+},
+"61464": {
+"lat": 48.6075,
+"lon": 0.1645,
+"nom": "Sées",
+"population": 4168
+},
+"61466": {
+"lat": 48.736,
+"lon": -0.5302,
+"nom": "La Selle-la-Forge",
+"population": 1390
+},
+"61467": {
+"lat": 48.473,
+"lon": 0.1578,
+"nom": "Semallé",
+"population": 379
+},
+"61472": {
+"lat": 48.7726,
+"lon": -0.0198,
+"nom": "Sévigny",
+"population": 308
+},
+"61473": {
+"lat": 48.7038,
+"lon": -0.1495,
+"nom": "Sevrai",
+"population": 292
+},
+"61474": {
+"lat": 48.7851,
+"lon": 0.1126,
+"nom": "Gouffern en Auge",
+"population": 3636
+},
+"61475": {
+"lat": 48.6256,
+"lon": 0.5561,
+"nom": "Soligny-la-Trappe",
+"population": 627
+},
+"61476": {
+"lat": 48.3692,
+"lon": 0.4099,
+"nom": "Suré",
+"population": 277
+},
+"61479": {
+"lat": 48.6832,
+"lon": -0.0763,
+"nom": "Tanques",
+"population": 157
+},
+"61480": {
+"lat": 48.566,
+"lon": 0.0108,
+"nom": "Tanville",
+"population": 227
+},
+"61481": {
+"lat": 48.6232,
+"lon": 0.3942,
+"nom": "Tellières-le-Plessis",
+"population": 66
+},
+"61482": {
+"lat": 48.531,
+"lon": -0.4287,
+"nom": "Tessé-Froulay",
+"population": 375
+},
+"61483": {
+"lat": 48.5696,
+"lon": -0.4174,
+"nom": "Bagnoles de l'Orne Normandie",
+"population": 2699
+},
+"61484": {
+"lat": 48.2883,
+"lon": 0.6987,
+"nom": "Val-au-Perche",
+"population": 3336
+},
+"61485": {
+"lat": 48.9055,
+"lon": 0.2619,
+"nom": "Ticheville",
+"population": 200
+},
+"61486": {
+"lat": 48.7283,
+"lon": -0.7337,
+"nom": "Tinchebray-Bocage",
+"population": 4813
+},
+"61487": {
+"lat": 48.5376,
+"lon": -0.6741,
+"nom": "Torchamp",
+"population": 291
+},
+"61488": {
+"lat": 48.7938,
+"lon": 0.4186,
+"nom": "Touquettes",
+"population": 75
+},
+"61490": {
+"lat": 48.81,
+"lon": 0.0477,
+"nom": "Tournai-sur-Dive",
+"population": 295
+},
+"61491": {
+"lat": 48.6065,
+"lon": 0.6321,
+"nom": "Tourouvre au Perche",
+"population": 2955
+},
+"61492": {
+"lat": 48.5988,
+"lon": 0.2737,
+"nom": "Trémont",
+"population": 122
+},
+"61493": {
+"lat": 48.7959,
+"lon": 0.3774,
+"nom": "La Trinité-des-Laitiers",
+"population": 67
+},
+"61494": {
+"lat": 48.8504,
+"lon": 0.0438,
+"nom": "Trun",
+"population": 1165
+},
+"61497": {
+"lat": 48.4659,
+"lon": 0.1157,
+"nom": "Valframbert",
+"population": 1678
+},
+"61498": {
+"lat": 48.3495,
+"lon": 0.4839,
+"nom": "Vaunoise",
+"population": 97
+},
+"61499": {
+"lat": 48.5061,
+"lon": 0.2664,
+"nom": "Les Ventes-de-Bourse",
+"population": 148
+},
+"61500": {
+"lat": 48.6124,
+"lon": 0.6877,
+"nom": "La Ventrouze",
+"population": 120
+},
+"61501": {
+"lat": 48.3937,
+"lon": 0.747,
+"nom": "Verrières",
+"population": 408
+},
+"61502": {
+"lat": 48.46,
+"lon": 0.3724,
+"nom": "Vidai",
+"population": 72
+},
+"61503": {
+"lat": 48.6504,
+"lon": -0.1507,
+"nom": "Vieux-Pont",
+"population": 202
+},
+"61505": {
+"lat": 48.8008,
+"lon": 0.0171,
+"nom": "Villedieu-lès-Bailleul",
+"population": 203
+},
+"61507": {
+"lat": 48.542,
+"lon": 0.5954,
+"nom": "Villiers-sous-Mortagne",
+"population": 235
+},
+"61508": {
+"lat": 48.9254,
+"lon": 0.1954,
+"nom": "Vimoutiers",
+"population": 2978
+},
+"61510": {
+"lat": 48.7149,
+"lon": 0.709,
+"nom": "Vitrai-sous-Laigle",
+"population": 209
+},
+"61512": {
+"lat": 48.7107,
+"lon": -0.271,
+"nom": "Les Yveteaux",
+"population": 101
+}
+}
