@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Effet de masse des grandes villes — Putanges-le-Lac</title>
+<meta name="description" content="Entre les villes autour de Putanges-le-Lac, laquelle attire le plus chaque adresse, selon un modèle qui tient compte de leur taille et du temps de trajet.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Open+Sans:wght@600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="entete">
+  <div class="cadre">
+    <img src="logo.jpg" alt="Logo de la commune de Putanges-le-Lac">
+    <p class="titre-site"><span>Commune de Putanges-le-Lac</span><strong>Les équipements du quotidien</strong></p>
+  </div>
+</header>
+<nav class="onglets" aria-label="Pages">
+  <div class="cadre">
+    <a href="index.html">Cartographie des équipements</a>
+    <a href="effet-de-masse.html" aria-current="page">Effet de masse des grandes villes</a>
+  </div>
+</nav>
+<main class="cadre">
+<h1>Quelle ville attire chaque adresse&nbsp;?</h1>
+<p class="intro">On accepte souvent de faire plus de route pour une ville plus grande, où l'on trouve tout en un seul déplacement : c'est l'effet de masse. Pour chaque adresse, un modèle (une formule simple) partage les déplacements entre Flers, Argentan et Falaise selon leur taille et le temps de trajet. Les parts se lisent entre ces trois villes seulement : le bourg de Putanges n'est pas dans ce calcul (ce qu'on y trouve est sur la page <a href="index.html">Cartographie des équipements</a>).</p>
+<p class="consigne"><b>Mode d'emploi :</b> chaque adresse prend la couleur de la ville qui l'attire le plus, son « premier pôle ». Choisissez une famille de besoins en haut à droite de la carte (sur téléphone, touchez d'abord l'icône), puis survolez ou touchez un point pour voir la part de chaque ville.</p>
+
+<div class="carte-barre">
+  <h2>La carte : la ville qui attire le plus chaque adresse</h2>
+  <div class="carte-actions">
+    <button class="bouton" type="button" data-plein-ecran="carte-masse"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 6V1h5M10 1h5v5M15 10v5h-5M6 15H1v-5" fill="none" stroke="currentColor" stroke-width="2"/></svg>Plein écran</button>
+    <a href="carte_emprise.html" target="_blank" rel="noopener">Ouvrir la carte seule</a>
+  </div>
+</div>
+<div class="carte-cadre" id="carte-masse">
+  <iframe src="carte_emprise.html" title="Carte : premier pôle de chaque adresse selon le modèle, par famille de besoins" allowfullscreen></iframe>
+  <button class="bouton sortir" type="button">Quitter le plein écran</button>
+</div>
+<details class="methode">
+  <summary>Comment le modèle est construit</summary>
+  <div class="contenu">
+    <ol>
+      <li>Pour chaque adresse et chaque ville, on calcule une attirance : la taille de la ville (son nombre d'équipements de la famille) divisée par le carré du temps de trajet en voiture.</li>
+      <li>Exemple : une ville quatre fois plus grosse mais à deux fois plus de route attire autant (4 ÷ 2² = 1). On accepte de faire deux fois plus de route pour une ville quatre fois plus grosse.</li>
+      <li>La part d'une ville est son attirance divisée par la somme des attirances de toutes les villes : pour chaque adresse, les parts font 100 %.</li>
+      <li>Les parts des adresses sont ensuite moyennées par commune déléguée.</li>
+      <li>Le premier pôle d&#x27;une adresse est la ville à laquelle le modèle donne la plus grande part ; c&#x27;est lui qui colore la carte.</li>
+    </ol>
+    <p>C'est le modèle de Huff (David Huff, 1963, <a href="https://en.wikipedia.org/wiki/Huff_model">présentation en anglais</a>), courant pour étudier l'attraction des commerces. Le carré du temps est une valeur habituelle dans les études, pas une mesure faite ici.</p>
+  </div>
+</details>
+
+<section class="plus" aria-labelledby="plus-titre">
+<h2 id="plus-titre">Pour aller plus loin</h2>
+
+<details id="familles">
+  <summary>Ce que compte chaque famille<small>Les équipements comptés pour mesurer la taille de chaque ville.</small></summary>
+  <div class="contenu">
+    <p>La taille d'une ville est son nombre d'équipements dans la famille, d'après la Base permanente des équipements de l'Insee. Chaque équipement compte pour un : un supermarché pèse autant qu'une boulangerie, un hôpital autant qu'un cabinet d'infirmier.</p>
+    <dl class="fam-def"><dt>Commerces</dt><dd>35 sortes : grandes surfaces (supermarché, hypermarché, bricolage), commerces alimentaires (boulangerie, boucherie, épicerie, poissonnerie…), commerces non alimentaires (vêtements, chaussures, meubles, optique, fleuriste, quincaillerie…) et stations-service.</dd><dt>Santé et action sociale</dt><dd>82 sortes : hôpitaux, urgences, maternités, maisons de santé ; médecins, spécialistes, infirmiers, kinésithérapeutes, dentistes ; pharmacies, laboratoires, ambulances ; mais aussi accueil des personnes âgées, des jeunes enfants (crèches, centres de loisirs) et des personnes handicapées.</dd><dt>Sports, loisirs, culture</dt><dd>37 sortes : piscines, salles de sport, terrains de grands jeux, tennis, centres équestres ; baignades, randonnée ; cinémas, bibliothèques, conservatoires, salles de spectacle.</dd><dt>Services aux particuliers</dt><dd>45 sortes : services publics (mairie, France services, gendarmerie, finances publiques, tribunal…), poste et banques, garages, contrôle technique et auto-écoles, artisans du bâtiment (maçon, plombier, électricien…), coiffure, restaurants, vétérinaires, agences immobilières.</dd></dl>
+    <p class="note">Les écoles et le collège ne sont pas dans le modèle : c'est la carte scolaire qui décide où vont les élèves, pas la taille de la ville.</p>
+  </div>
+</details>
+
+<details id="phrases">
+  <summary>Une phrase par commune déléguée<small>Le partage entre les villes pour les commerces, en une phrase.</small></summary>
+  <div class="contenu">
+    <ul class="ph"><li>Pour les 676 adresses du bourg de Putanges, le modèle partage les commerces entre Falaise (38 %), Argentan (34 %) et Flers (28 %) ; Falaise est le premier pôle de 86 % des adresses.</li><li>Pour les habitants de Ménil-Jean (89 adresses), le modèle partage les commerces entre Argentan (44 %), Flers (33 %) et Falaise (23 %) ; Argentan est le premier pôle de 100 % des adresses.</li><li>Pour les habitants des Rotours (105 adresses), le modèle partage les commerces entre Falaise (45 %), Argentan (28 %) et Flers (26 %) ; Falaise est le premier pôle de 100 % des adresses.</li><li>Pour les habitants de Sainte-Croix-sur-Orne (59 adresses), le modèle partage les commerces entre Flers (37 %), Falaise (35 %) et Argentan (28 %) ; Flers est le premier pôle de 56 % des adresses.</li><li>Pour les habitants de La Fresnaye-au-Sauvage (158 adresses), le modèle partage les commerces entre Argentan (42 %), Flers (36 %) et Falaise (22 %) ; Argentan est le premier pôle de 99 % des adresses.</li><li>Pour les habitants de Rabodanges (153 adresses), le modèle partage les commerces entre Falaise (49 %), Flers (26 %) et Argentan (25 %) ; Falaise est le premier pôle de 100 % des adresses.</li><li>Pour les habitants de Saint-Aubert-sur-Orne (111 adresses), le modèle partage les commerces entre Flers (43 %), Falaise (30 %) et Argentan (28 %) ; Flers est le premier pôle de 93 % des adresses.</li><li>Pour les habitants de La Forêt-Auvray (204 adresses), le modèle partage les commerces entre Flers (47 %), Falaise (30 %) et Argentan (23 %) ; Flers est le premier pôle de 99 % des adresses.</li><li>Pour les habitants de Chênedouit (143 adresses), le modèle partage les commerces entre Flers (52 %), Argentan (26 %) et Falaise (22 %) ; Flers est le premier pôle de 100 % des adresses.</li></ul>
+    <details class="methode">
+      <summary>Comment ces phrases sont construites</summary>
+      <div class="contenu">
+        <p>Les pourcentages sont la moyenne des parts données par le modèle aux adresses de la commune déléguée, pour les commerces. Le « premier pôle » d&#x27;une adresse est la ville à laquelle le modèle donne la plus grande part.</p>
+      </div>
+    </details>
+  </div>
+</details>
+
+<details id="parts">
+  <summary>Part de chaque ville, par commune déléguée<small>Le même partage en graphique, famille par famille.</small></summary>
+  <div class="contenu">
+    <div class="choix" role="group" aria-label="Famille de besoins"><button type="button" data-f="commerces" aria-pressed="true">Commerces</button><button type="button" data-f="sante" aria-pressed="false">Santé et action sociale</button><button type="button" data-f="loisirs" aria-pressed="false">Sports, loisirs, culture</button><button type="button" data-f="services" aria-pressed="false">Services aux particuliers</button></div>
+    <img class="graphique" id="emp-img" src="emprise_commerces.png" alt="Part moyenne de chaque ville selon le modèle, par commune déléguée">
+    <details class="methode">
+      <summary>Comment lire ce graphique</summary>
+      <div class="contenu">
+        <p>Chaque barre est une commune déléguée, rangées dans le même ordre que sur la première page. La barre est partagée entre les villes selon la part moyenne que le modèle donne à chacune pour les adresses de la commune déléguée.</p>
+        <p>Une part de 40 % ne veut pas dire que 40 % des habitants y vont : c'est le poids de la ville dans le partage du modèle, une fois mis ensemble sa taille et le temps de trajet.</p>
+      </div>
+    </details>
+  </div>
+</details>
+
+<details id="villes">
+  <summary>Les villes comparées : taille et temps de trajet<small>Nombre d'équipements, habitants, et temps de trajet depuis chaque commune déléguée.</small></summary>
+  <div class="contenu">
+    <div class="scroll"><table class="pol"><thead><tr><th>Ville</th><th class=n>Habitants</th><th class=n>Commerces<small>équipements</small></th><th class=n>Santé et action sociale<small>équipements</small></th><th class=n>Sports, loisirs, culture<small>équipements</small></th><th class=n>Services aux particuliers<small>équipements</small></th><th class=n>Putanges-Pont-Écrepin<small>min</small></th><th class=n>Ménil-Jean<small>min</small></th><th class=n>Les Rotours<small>min</small></th><th class=n>Sainte-Croix-sur-Orne<small>min</small></th><th class=n>La Fresnaye-au-Sauvage<small>min</small></th><th class=n>Rabodanges<small>min</small></th><th class=n>Saint-Aubert-sur-Orne<small>min</small></th><th class=n>La Forêt-Auvray<small>min</small></th><th class=n>Chênedouit<small>min</small></th></tr></thead><tbody><tr><th><i style="background:#ec4647"></i>Falaise</th><td class=n>7 680</td><td class=n>105</td><td class=n>155</td><td class=n>39</td><td class=n>166</td><td class=n>19</td><td class=n>26</td><td class=n>18</td><td class=n>23</td><td class=n>25</td><td class=n>19</td><td class=n>29</td><td class=n>28</td><td class=n>29</td></tr><tr><th><i style="background:#00b894"></i>Argentan</th><td class=n>13 527</td><td class=n>128</td><td class=n>170</td><td class=n>53</td><td class=n>209</td><td class=n>22</td><td class=n>21</td><td class=n>26</td><td class=n>29</td><td class=n>20</td><td class=n>29</td><td class=n>33</td><td class=n>36</td><td class=n>29</td></tr><tr><th><i style="background:#f2a600"></i>Flers</th><td class=n>14 432</td><td class=n>173</td><td class=n>163</td><td class=n>33</td><td class=n>246</td><td class=n>29</td><td class=n>28</td><td class=n>32</td><td class=n>29</td><td class=n>25</td><td class=n>33</td><td class=n>30</td><td class=n>28</td><td class=n>24</td></tr></tbody></table></div>
+    <details class="methode">
+      <summary>Comment lire ce tableau</summary>
+      <div class="contenu">
+        <p>Équipements de la Base permanente des équipements 2025, par famille ; habitants : population municipale. À droite, le temps de trajet médian en voiture depuis chaque commune déléguée vers le centre de la ville : la moitié des adresses en est plus près, l&#x27;autre moitié plus loin.</p>
+      </div>
+    </details>
+  </div>
+</details>
+
+<details id="limites">
+  <summary>Choix, réglages et limites<small>Pourquoi ces villes, ce qui change si l'on modifie les réglages, ce que le modèle ignore.</small></summary>
+  <div class="contenu">
+    <h3>Pourquoi ces villes</h3>
+    <p>Une première version comparait aussi le bourg de Putanges, Caen et une dizaine d&#x27;autres communes. Avec ses milliers d&#x27;équipements, Caen l&#x27;emportait sur le bourg même pour des adresses situées à quelques minutes de celui-ci, ce qui ne correspond pas aux habitudes locales. Le calcul compare donc seulement les trois villes moyennes autour de Putanges-le-Lac : Flers, Argentan et Falaise.</p>
+    <h3>Le résultat dépend-il des réglages&nbsp;?</h3>
+    <p>Le calcul a été refait avec 5 façons de mesurer la taille d&#x27;une ville (le nombre d&#x27;équipements de chacune des quatre familles, ou le nombre d&#x27;habitants) et un exposant du temps allant de 1,5 à 3, soit 20 variantes. Le premier pôle ne change jamais pour Ménil-Jean, La Fresnaye-au-Sauvage et Rabodanges. Il change pour Putanges-Pont-Écrepin (Falaise ou Argentan, 13 variantes sur 20 pour Falaise) ; Les Rotours (Falaise ou Argentan, 19 variantes sur 20 pour Falaise) ; Sainte-Croix-sur-Orne (Falaise ou Flers, 14 variantes sur 20 pour Falaise) ; Saint-Aubert-sur-Orne (Flers, Falaise ou Argentan, 12 variantes sur 20 pour Flers) ; La Forêt-Auvray (Flers ou Falaise, 15 variantes sur 20 pour Flers) ; Chênedouit (Flers ou Argentan, 18 variantes sur 20 pour Flers).</p>
+    <h3>Limites</h3>
+    <p>L'exposant du temps (le « carré ») est une convention : une enquête auprès des habitants permettra de le régler. La taille d'une ville est un compte d'équipements, pas une mesure de leurs prix ou de leur qualité. Le modèle ignore les déplacements contraints, comme le travail ou l'école, qui décident d'une partie des achats.</p>
+    <h3>Sources</h3>
+    <p>Insee, Base permanente des équipements 2025 et gammes d'équipements 2025 ; Base Adresse Nationale ; geo.api.gouv.fr (population et centre des communes) ; temps de trajet en voiture calculés avec OSRM sur le réseau routier OpenStreetMap au 5 décembre 2026 (date de l'extrait téléchargé).</p>
+  </div>
+</details>
+</section>
+<script>
+document.querySelectorAll('.choix button').forEach(function (b) {
+  b.addEventListener('click', function () {
+    document.querySelectorAll('.choix button').forEach(function (x) { x.setAttribute('aria-pressed', 'false'); });
+    b.setAttribute('aria-pressed', 'true');
+    document.getElementById('emp-img').src = 'emprise_' + b.getAttribute('data-f') + '.png';
+  });
+});
+</script>
+
+</main>
+<footer class="pied">
+  <div class="cadre">
+    <p>Document de travail, pour réfléchir ensemble : il décrit des distances et un modèle, il ne tranche aucune question. Page mise à jour le 10 décembre 2026.</p>
+    <p>Le calcul est reproductible : <a href="https://github.com/Alice-Po/bassins-vie-putanges">code et données sur GitHub</a>.</p>
+  </div>
+</footer>
+<script>
+// Plein écran : agrandit le cadre de la carte ; à défaut (iPhone), ouvre la carte seule.
+document.querySelectorAll('[data-plein-ecran]').forEach(function (b) {
+  var cadre = document.getElementById(b.getAttribute('data-plein-ecran'));
+  var seule = cadre.querySelector('iframe').getAttribute('src');
+  b.addEventListener('click', function () {
+    var f = cadre.requestFullscreen || cadre.webkitRequestFullscreen;
+    if (!f) { window.open(seule, '_blank'); return; }
+    var p = f.call(cadre);
+    if (p && p.catch) p.catch(function () { window.open(seule, '_blank'); });
+  });
+});
+document.querySelectorAll('.sortir').forEach(function (b) {
+  b.addEventListener('click', function () {
+    (document.exitFullscreen || document.webkitExitFullscreen).call(document);
+  });
+});
+// Un lien vers #section ouvre l'accordéon correspondant.
+function ouvrir() {
+  var d = location.hash && document.getElementById(location.hash.slice(1));
+  if (d && d.tagName === 'DETAILS') d.open = true;
+}
+window.addEventListener('hashchange', ouvrir); ouvrir();
+</script>
+</body>
+</html>

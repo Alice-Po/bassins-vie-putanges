@@ -1,0 +1,105 @@
+<h1>Quelle ville attire chaque adresse&nbsp;?</h1>
+<p class="intro">On accepte souvent de faire plus de route pour une ville plus grande, où l'on trouve tout en un seul déplacement : c'est l'effet de masse. Pour chaque adresse, un modèle (une formule simple) partage les déplacements entre {{VILLES}} selon leur taille et le temps de trajet. {{PERIMETRE}}</p>
+<p class="consigne"><b>Mode d'emploi :</b> chaque adresse prend la couleur de la ville qui l'attire le plus, son « premier pôle ». Choisissez une famille de besoins en haut à droite de la carte (sur téléphone, touchez d'abord l'icône), puis survolez ou touchez un point pour voir la part de chaque ville.</p>
+
+<div class="carte-barre">
+  <h2>La carte : la ville qui attire le plus chaque adresse</h2>
+  <div class="carte-actions">
+    <button class="bouton" type="button" data-plein-ecran="carte-masse"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 6V1h5M10 1h5v5M15 10v5h-5M6 15H1v-5" fill="none" stroke="currentColor" stroke-width="2"/></svg>Plein écran</button>
+    <a href="carte_emprise.html" target="_blank" rel="noopener">Ouvrir la carte seule</a>
+  </div>
+</div>
+<div class="carte-cadre" id="carte-masse">
+  <iframe src="carte_emprise.html" title="Carte : premier pôle de chaque adresse selon le modèle, par famille de besoins" allowfullscreen></iframe>
+  <button class="bouton sortir" type="button">Quitter le plein écran</button>
+</div>
+<details class="methode">
+  <summary>Comment le modèle est construit</summary>
+  <div class="contenu">
+    <ol>
+      <li>Pour chaque adresse et chaque ville, on calcule une attirance : la taille de la ville (son nombre d'équipements de la famille) divisée par le carré du temps de trajet en voiture.</li>
+      <li>Exemple : une ville quatre fois plus grosse mais à deux fois plus de route attire autant (4 ÷ 2² = 1). On accepte de faire deux fois plus de route pour une ville quatre fois plus grosse.</li>
+      <li>La part d'une ville est son attirance divisée par la somme des attirances de toutes les villes : pour chaque adresse, les parts font 100 %.</li>
+      <li>Les parts des adresses sont ensuite moyennées par commune déléguée.</li>
+      <li>{{LIGNE5}}</li>
+    </ol>
+    <p>C'est le modèle de Huff (David Huff, 1963, <a href="https://en.wikipedia.org/wiki/Huff_model">présentation en anglais</a>), courant pour étudier l'attraction des commerces. Le carré du temps est une valeur habituelle dans les études, pas une mesure faite ici.</p>
+  </div>
+</details>
+
+<section class="plus" aria-labelledby="plus-titre">
+<h2 id="plus-titre">Pour aller plus loin</h2>
+
+<details id="familles">
+  <summary>Ce que compte chaque famille<small>Les équipements comptés pour mesurer la taille de chaque ville.</small></summary>
+  <div class="contenu">
+    <p>La taille d'une ville est son nombre d'équipements dans la famille, d'après la Base permanente des équipements de l'Insee. Chaque équipement compte pour un : un supermarché pèse autant qu'une boulangerie, un hôpital autant qu'un cabinet d'infirmier.</p>
+    <dl class="fam-def">{{FAM_DEF}}</dl>
+    <p class="note">Les écoles et le collège ne sont pas dans le modèle : c'est la carte scolaire qui décide où vont les élèves, pas la taille de la ville.</p>
+  </div>
+</details>
+
+<details id="phrases">
+  <summary>Une phrase par commune déléguée<small>Le partage entre les villes pour les commerces, en une phrase.</small></summary>
+  <div class="contenu">
+    <ul class="ph">{{PHRASES}}</ul>
+    <details class="methode">
+      <summary>Comment ces phrases sont construites</summary>
+      <div class="contenu">
+        <p>Les pourcentages sont la moyenne des parts données par le modèle aux adresses de la commune déléguée, pour les commerces. {{NOTE_PHR}}</p>
+      </div>
+    </details>
+  </div>
+</details>
+
+<details id="parts">
+  <summary>Part de chaque ville, par commune déléguée<small>Le même partage en graphique, famille par famille.</small></summary>
+  <div class="contenu">
+    <div class="choix" role="group" aria-label="Famille de besoins">{{BOUTONS}}</div>
+    <img class="graphique" id="emp-img" src="{{IMG_DEFAUT}}" alt="Part moyenne de chaque ville selon le modèle, par commune déléguée">
+    <details class="methode">
+      <summary>Comment lire ce graphique</summary>
+      <div class="contenu">
+        <p>Chaque barre est une commune déléguée, rangées dans le même ordre que sur la première page. La barre est partagée entre les villes selon la part moyenne que le modèle donne à chacune pour les adresses de la commune déléguée.</p>
+        <p>Une part de 40 % ne veut pas dire que 40 % des habitants y vont : c'est le poids de la ville dans le partage du modèle, une fois mis ensemble sa taille et le temps de trajet.</p>
+      </div>
+    </details>
+  </div>
+</details>
+
+<details id="villes">
+  <summary>Les villes comparées : taille et temps de trajet<small>Nombre d'équipements, habitants, et temps de trajet depuis chaque commune déléguée.</small></summary>
+  <div class="contenu">
+    <div class="scroll"><table class="pol"><thead><tr>{{POL_TETE}}</tr></thead><tbody>{{POL_LIGNES}}</tbody></table></div>
+    <details class="methode">
+      <summary>Comment lire ce tableau</summary>
+      <div class="contenu">
+        <p>{{NOTE_POLES}}</p>
+      </div>
+    </details>
+  </div>
+</details>
+
+<details id="limites">
+  <summary>Choix, réglages et limites<small>Pourquoi ces villes, ce qui change si l'on modifie les réglages, ce que le modèle ignore.</small></summary>
+  <div class="contenu">
+    <h3>Pourquoi ces villes</h3>
+    <p>{{CHOIX_POLES}}</p>
+    <h3>Le résultat dépend-il des réglages&nbsp;?</h3>
+    <p>{{SENS}}</p>
+    <h3>Limites</h3>
+    <p>L'exposant du temps (le « carré ») est une convention : une enquête auprès des habitants permettra de le régler. La taille d'une ville est un compte d'équipements, pas une mesure de leurs prix ou de leur qualité. Le modèle ignore les déplacements contraints, comme le travail ou l'école, qui décident d'une partie des achats.</p>
+    <h3>Sources</h3>
+    <p>Insee, Base permanente des équipements 2025 et gammes d'équipements 2025 ; Base Adresse Nationale ; geo.api.gouv.fr (population et centre des communes) ; temps de trajet en voiture calculés avec OSRM sur le réseau routier OpenStreetMap au 5 décembre 2026 (date de l'extrait téléchargé).</p>
+  </div>
+</details>
+</section>
+<script>
+document.querySelectorAll('.choix button').forEach(function (b) {
+  b.addEventListener('click', function () {
+    document.querySelectorAll('.choix button').forEach(function (x) { x.setAttribute('aria-pressed', 'false'); });
+    b.setAttribute('aria-pressed', 'true');
+    document.getElementById('emp-img').src = 'emprise_' + b.getAttribute('data-f') + '.png';
+  });
+});
+</script>

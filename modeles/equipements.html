@@ -1,0 +1,109 @@
+<h1>Où se trouvent les équipements les plus proches des habitants&nbsp;?</h1>
+<p class="intro">Pour chacune des {{NB_ADRESSES}} adresses de la commune et 20 besoins du quotidien (médecin, boulangerie, école, poste…), la carte montre où se trouve l'équipement le plus proche par la route : au bourg de Putanges, dans la commune déléguée elle-même, ou ailleurs. C'est la règle de l'Insee pour ses « bassins de vie » : elle décrit des distances, pas les trajets réels des habitants.</p>
+<p class="consigne"><b>Mode d'emploi :</b> choisissez un besoin dans la liste en haut à droite de la carte (sur téléphone, touchez d'abord l'icône), puis survolez ou touchez un point.</p>
+
+<div class="carte-barre">
+  <h2>La carte, besoin par besoin</h2>
+  <div class="carte-actions">
+    <button class="bouton" type="button" data-plein-ecran="carte-equipements"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 6V1h5M10 1h5v5M15 10v5h-5M6 15H1v-5" fill="none" stroke="currentColor" stroke-width="2"/></svg>Plein écran</button>
+    <a href="carte.html" target="_blank" rel="noopener">Ouvrir la carte seule</a>
+  </div>
+</div>
+<div class="carte-cadre" id="carte-equipements">
+  <iframe src="carte.html" title="Carte : commune de l'équipement le plus proche de chaque adresse, besoin par besoin" allowfullscreen></iframe>
+  <button class="bouton sortir" type="button">Quitter le plein écran</button>
+</div>
+<details class="methode">
+  <summary>Comment cette carte est faite</summary>
+  <div class="contenu">
+    <ul>
+      <li><b>Petits points</b> : les adresses de la Base Adresse Nationale (un point par numéro de rue), habitées à l'année ou non. Leur couleur est celle de la commune où se trouve l'équipement le plus proche.</li>
+      <li><b>Gros points cerclés</b> : les équipements, d'après la Base permanente des équipements de l'Insee (l'inventaire national des commerces, services et écoles) au 1er janvier 2025, avec quelques corrections locales (voir « Sources et limites »).</li>
+      <li><b>« Le plus proche »</b> : le plus court en temps de trajet en voiture, calculé sur le réseau routier OpenStreetMap au 5 décembre 2026 (date de l'extrait téléchargé).</li>
+      <li><b>Parti pris</b> : on suppose que chacun va au plus près. La carte ne tient compte ni des horaires, ni des prix, ni des habitudes, ni des trajets vers le travail.</li>
+    </ul>
+  </div>
+</details>
+
+<section class="plus" aria-labelledby="plus-titre">
+<h2 id="plus-titre">Pour aller plus loin</h2>
+
+<details id="familles">
+  <summary>Par famille de besoins<small>Combien de besoins trouvent leur équipement le plus proche dans Putanges-le-Lac, famille par famille.</small></summary>
+  <div class="contenu">
+    <p class="note">Plus la case est bleue, plus la famille est couverte dans Putanges-le-Lac. Survolez une case pour voir les besoins qui sont hors de la commune.</p>
+    <div class="scroll ajuste"><table class="fam"><thead><tr>{{FAM_TETE}}</tr></thead><tbody>{{FAM_LIGNES}}</tbody></table></div>
+    <details class="methode">
+      <summary>Comment lire ce tableau</summary>
+      <div class="contenu">
+        <p>Chaque case compte les besoins dont l'équipement le plus proche est dans Putanges-le-Lac (au bourg ou dans la commune déléguée elle-même) pour la majorité des adresses de la commune déléguée.</p>
+        <p>Pourquoi regrouper : la santé compte 5 besoins sur 20. Dans un total unique, elle pèserait à elle seule le quart du score. Par famille, chaque domaine se lit à part.</p>
+        <dl class="fam-def">{{FAMILLES_LISTE}}</dl>
+      </div>
+    </details>
+  </div>
+</details>
+
+<details id="ensemble">
+  <summary>Vue d'ensemble, sur les 20 besoins<small>Pour chaque commune déléguée, où se trouve l'équipement le plus proche, en moyenne.</small></summary>
+  <div class="contenu">
+    <img class="graphique" src="synthese.png" alt="Part moyenne des adresses selon le lieu de l'équipement le plus proche, par commune déléguée">
+    <details class="methode">
+      <summary>Comment lire ce graphique</summary>
+      <div class="contenu">
+        <p>Chaque barre partage les 20 besoins selon le lieu de l'équipement le plus proche : dans la commune déléguée, au bourg de Putanges, dans une autre commune déléguée, ou hors de Putanges-le-Lac. C'est une moyenne sur toutes les adresses de la commune déléguée.</p>
+        <p>Sous le nom : le nombre d'adresses, et le temps médian pour rejoindre l'équipement le plus proche, tous besoins confondus (la moitié des trajets est plus courte, l'autre moitié plus longue).</p>
+        <p>Parti pris : chaque besoin pèse autant. Une station-service compte comme une pharmacie. Pour comparer domaine par domaine, le tableau par famille est plus juste.</p>
+      </div>
+    </details>
+  </div>
+</details>
+
+<details id="phrases">
+  <summary>Une phrase par commune déléguée<small>Le résultat en une phrase, avec le nombre d'adresses concernées.</small></summary>
+  <div class="contenu">
+    <ul class="ph">{{PHRASES}}</ul>
+    <details class="methode">
+      <summary>Comment ces phrases sont construites</summary>
+      <div class="contenu">
+        <p>Un besoin est compté « dans le bourg », « sur place » ou « hors de Putanges-le-Lac » selon le lieu de l'équipement le plus proche pour la majorité des adresses de la commune déléguée. Le temps médian est celui du graphique de la vue d'ensemble.</p>
+      </div>
+    </details>
+  </div>
+</details>
+
+<details id="detail">
+  <summary>Le détail, besoin par besoin<small>Pour chaque besoin et chaque commune déléguée, la commune de l'équipement le plus proche.</small></summary>
+  <div class="contenu">
+    <div class="leg">{{LEGENDE}}</div>
+    <div class="scroll"><table><thead><tr><th>Besoin</th>{{TETE}}</tr></thead><tbody>{{LIGNES}}</tbody></table></div>
+    <p class="note"><a href="tableau_destinations.xlsx">Télécharger ce tableau (Excel)</a></p>
+    <details class="methode">
+      <summary>Comment lire ce tableau</summary>
+      <div class="contenu">
+        <p>Chaque case donne la commune de l'équipement le plus proche pour la majorité des adresses, et la part de ces adresses. Survolez une case pour le nombre exact.</p>
+        <p>Une part se lit avec le nombre d'adresses, indiqué sous le nom de la commune déléguée : 50 % de 140 adresses, c'est 70 adresses ; 100 % de 60 adresses, c'est 60. La seconde part est plus forte, mais concerne moins d'adresses.</p>
+      </div>
+    </details>
+  </div>
+</details>
+
+<details id="sources">
+  <summary>Sources et limites<small>D'où viennent les données, et ce que le calcul ne dit pas.</small></summary>
+  <div class="contenu">
+    <h3>Sources</h3>
+    <ul>
+      <li>Équipements : Insee, Base permanente des équipements au 1er janvier 2025 (fichier détaillé, avec la position de chaque équipement).</li>
+      <li>Corrections locales : {{CORRECTIONS}}</li>
+      <li>Adresses : Base Adresse Nationale.</li>
+      <li>Temps de trajet en voiture : calculés avec le logiciel libre OSRM sur le réseau routier OpenStreetMap au 5 décembre 2026 (date de l'extrait téléchargé).</li>
+      <li>Méthode : celle de l'Insee pour ses bassins de vie (l'équipement le plus proche par la route), appliquée aux communes déléguées.</li>
+    </ul>
+    <h3>Limites</h3>
+    <p>Ce calcul dit où se trouve l'équipement le plus proche de chaque adresse, par la route. Il ne dit pas où les habitants vont réellement : c'est l'hypothèse que l'Insee retient pour ses bassins de vie, faute de données de fréquentation.</p>
+    <p>Les équipements viennent de la base de l'Insee au 1er janvier 2025, corrigée localement. Les commerces multiservices et les cafés y sont moins bien recensés que les écoles ou les pharmacies.</p>
+    <p>Chaque adresse compte pour une, qu'elle soit habitée à l'année ou non.</p>
+    <p>Le résultat ne mesure ni l'attachement des habitants à leur bourg, ni la qualité des équipements, ni l'effet d'un futur investissement. Une enquête auprès des habitants pourra le confirmer ou le contredire.</p>
+  </div>
+</details>
+</section>

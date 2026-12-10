@@ -412,6 +412,7 @@ def calcul():
 import html  # noqa: E402
 
 import folium  # noqa: E402
+from outils_carte import cadrer, legende  # noqa: E402
 import matplotlib  # noqa: E402
 
 matplotlib.use("Agg")
@@ -545,10 +546,9 @@ def carte(r):
                 f'text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 3px #fff">{e(c)}</div>'))
                       ).add_to(noms_cd)
     noms_cd.add_to(m)
-    # Cadrage sur les adresses ; dézoomer d'un cran pour voir les pôles.
-    m.fit_bounds([[adr["lat"].min(), adr["lon"].min()], [adr["lat"].max(), adr["lon"].max()]],
-                 padding_top_left=(250, 20), padding_bottom_right=(230, 20))
-    folium.LayerControl(collapsed=False, position="topright").add_to(m)
+    # Cadrage sur les adresses ; dézoomer d'un cran pour voir les pôles. Sur téléphone, la
+    # liste des familles et la légende se replient.
+    cadrer(m, adr["lat"], adr["lon"], marge_gauche=260, marge_droite=250)
     ordre, gris = legende_poles(r)
     pastille = ('<span style="display:inline-block;width:12px;height:12px;border-radius:6px;'
                 'background:{};margin-right:6px;vertical-align:-1px"></span>')
@@ -556,16 +556,11 @@ def carte(r):
     if gris:
         items += (f'<div title="{e(", ".join(gris))}">{pastille.format(GRIS)}Autres pôles '
                   f'<span style="color:{TEXTE_2}">({len(gris)})</span></div>')
-    m.get_root().html.add_child(folium.Element(f"""
-    <style>.lbl,.lbl *{{pointer-events:none !important}}</style>
-    <div style="position:fixed;bottom:48px;left:12px;z-index:9999;background:#fff;
-         padding:10px 12px;border-radius:6px;box-shadow:0 1px 4px rgba(0,0,0,.25);
-         font:12px/1.6 sans-serif;color:{TEXTE}">
-      <div style="font-weight:600;margin-bottom:4px">Premier pôle de l'adresse<br>
-      selon le modèle</div>{items}
-      <div style="color:{TEXTE_2};margin-top:6px;max-width:220px">Petits points : adresses.
-      Gros points cerclés : pôles. Survoler une adresse pour ses trois premiers pôles.</div>
-    </div>"""))
+    m.get_root().html.add_child(folium.Element(
+        "<style>.lbl,.lbl *{pointer-events:none !important}</style>"))
+    legende(m, "Premier pôle de l'adresse selon le modèle", items,
+            "Petits points : adresses. Gros points cerclés : pôles. Survoler ou toucher une "
+            "adresse pour ses trois premiers pôles.")
     f = RESULTATS / "carte_emprise.html"
     m.save(f)
     (PAGE / "carte_emprise.html").write_bytes(f.read_bytes())
@@ -637,14 +632,20 @@ def encre(h):
     return "#fff" if .2126 * r_ + .7152 * g_ + .0722 * b_ < .45 else "#191919"
 
 
-def section(r, phr):
+def en_lettres(n):
+    return {2: "deux", 3: "trois", 4: "quatre", 5: "cinq", 6: "six"}.get(n, str(n))
+
+
+def fragments(r, phr):
+    """Morceaux de texte et de tableau que 06_page.py insère dans modeles/effet_de_masse.html."""
     pal, cds = r["pal"], r["cds"]
+    lib = {n: ("bourg de Putanges" if n == BOURG else n) for n in r["noms"]}
     poles = r["poles"].copy()
     # Tableau des pôles : du plus proche au plus lointain (temps médian sur la commune).
     poles["med"] = np.nanmedian(r["T"], axis=0)
     poles = poles.sort_values("med")
     fam_cols = [(f, [f"equip_{d}" for d in doms]) for f, doms in FAMILLES_EMPRISE.items()]
-    tete = ("<th>Pôle</th><th class=n>Habitants</th>"
+    tete = ("<th>Ville</th><th class=n>Habitants</th>"
             + "".join(f"<th class=n>{e(f)}<small>équipements</small></th>" for f, _ in fam_cols)
             + "".join(f"<th class=n>{e(c)}<small>min</small></th>" for c in cds))
     lignes = ""
@@ -653,133 +654,84 @@ def section(r, phr):
         info = p.communes if p.communes != p.pole else ""
         lignes += (f'<tr><th><i style="background:{pal[p.pole]}"></i>{e(nom)}'
                    + (f"<small>{e(info)}</small>" if info and p.pole != BOURG else "")
-                   + f"</th><td class=n>{p.population:,}</td>".replace(",", " ")
+                   + f"</th><td class=n>{p.population:,}</td>".replace(",", "\u202f")
                    + "".join(f"<td class=n>{sum(getattr(p, c) for c in cols)}</td>"
                              for _, cols in fam_cols)
                    + "".join(f"<td class=n>{r['tmed'].at[c, p.pole]:.0f}</td>" for c in cds)
                    + "</tr>")
     boutons = "".join(
-        f'<button type="button" data-f="{slug(f)}"{" aria-pressed=true" if f == FAMILLE_DEFAUT else ""}>'
-        f"{e(f)}</button>" for f in FAMILLES_EMPRISE)
-    li = "".join(f"<li>{e(p)}</li>" for p in phr)
+        f'<button type="button" data-f="{slug(f)}" '
+        f'aria-pressed="{"true" if f == FAMILLE_DEFAUT else "false"}">{e(f)}</button>'
+        for f in FAMILLES_EMPRISE)
+
+    def liste(xs, mot):
+        xs = list(xs)
+        return xs[0] if len(xs) == 1 else ", ".join(xs[:-1]) + f" {mot} " + xs[-1]
+
     # Sensibilité : premier pôle de chaque commune déléguée selon les variantes.
     s = r["sens"][r["sens"]["beta"].isin(BETAS_SENSIBILITE)]
     stab = s.groupby("commune_deleguee")["pole_dominant"].nunique()
     stables = [c for c in cds if stab[c] == 1]
     nvar = len(s.groupby(["mesure", "famille"]))
-
     nb = len(s.groupby(["mesure", "famille", "beta"]))
-
-    def liste(xs, mot):
-        xs = list(xs)
-        return xs[0] if len(xs) == 1 else ", ".join(xs[:-1]) + f" {mot} " + xs[-1]
     hesite = []
     for c in cds:
         if stab[c] > 1:
             v = s[s["commune_deleguee"] == c]["pole_dominant"].value_counts()
             hesite.append(f"{c} ({liste(v.index, 'ou')}, {v.iloc[0]} variantes sur {nb} "
                           f"pour {v.index[0]})")
-    sens_txt = (f"Le résultat a été recalculé avec {nvar} mesures de la taille (les quatre "
-                f"familles et la population) et un exposant du temps de "
-                f"{fr(BETAS_SENSIBILITE[0], 1)} à {fr(BETAS_SENSIBILITE[-1], 0)}, soit {nb} "
-                f"variantes. "
-                + (f"Le premier pôle ne change jamais pour {liste(stables, 'et')}. "
-                   if stables else "")
-                + (f"Il change pour {' ; '.join(hesite)}." if hesite else ""))
+    sens = (f"Le calcul a été refait avec {nvar} façons de mesurer la taille d'une ville (le "
+            f"nombre d'équipements de chacune des quatre familles, ou le nombre d'habitants) "
+            f"et un exposant du temps allant de {fr(BETAS_SENSIBILITE[0], 1)} à "
+            f"{fr(BETAS_SENSIBILITE[-1], 0)}, soit {nb} variantes. "
+            + (f"Le premier pôle ne change jamais pour {liste(stables, 'et')}. "
+               if stables else "")
+            + (f"Il change pour {' ; '.join(hesite)}." if hesite else ""))
+
+    villes = liste([lib[n] for n in r["noms"]], "et")
+    n_villes = len(r["noms"])
     if r["b"] is None:
-        villes = ", ".join(r["noms"][:-1]) + " et " + r["noms"][-1]
-        intro = (f"Le calcul précédent retient l'équipement le plus proche. Cette section "
-                 f"regarde autre chose : entre les villes moyennes autour, {villes}, laquelle "
-                 f"attire le plus chaque adresse ? On accepte souvent de faire plus de route "
-                 f"vers une ville plus grande, où l'on trouve tout en un seul déplacement. Un "
-                 f"modèle, c'est-à-dire une formule simple appliquée à chaque adresse, partage "
-                 f"les déplacements entre ces villes selon leur taille et le temps de trajet. "
-                 f"Le bourg de Putanges et Caen ne sont pas dans le calcul : les parts se "
-                 f"lisent entre ces {len(r['noms'])} villes seulement, et ne disent pas quelle "
-                 f"part des achats se fait au bourg ou ailleurs. Écoles et collège sont "
-                 f"laissés de côté : c'est la carte scolaire qui décide.")
+        perimetre = (f"Les parts se lisent entre ces {en_lettres(n_villes)} villes seulement : le "
+                     "bourg de Putanges n'est pas dans ce calcul (ce qu'on y trouve est sur la "
+                     'page <a href="index.html">Cartographie des équipements</a>).')
         note_phr = ("Le « premier pôle » d'une adresse est la ville à laquelle le modèle donne "
                     "la plus grande part.")
-        note_poles = (f"Les {len(r['noms'])} villes moyennes autour de Putanges-le-Lac. Équipements "
-                      "de la Base permanente des équipements 2025 ; à droite, temps de trajet "
-                      "médian en voiture depuis chaque commune déléguée.")
         ligne5 = ("Le premier pôle d'une adresse est la ville à laquelle le modèle donne la "
                   "plus grande part ; c'est lui qui colore la carte.")
+        choix = ("Une première version comparait aussi le bourg de Putanges, Caen et une "
+                 "dizaine d'autres communes. Avec ses milliers d'équipements, Caen l'emportait "
+                 "sur le bourg même pour des adresses situées à quelques minutes de celui-ci, ce "
+                 "qui ne correspond pas aux habitudes locales. Le calcul compare donc seulement "
+                 f"les {en_lettres(n_villes)} villes moyennes autour de Putanges-le-Lac : {villes}.")
+        note_poles = ("Équipements de la Base permanente des équipements 2025, par famille ; "
+                      "habitants : population municipale. À droite, le temps de trajet médian en "
+                      "voiture depuis chaque commune déléguée vers le centre de la ville : la "
+                      "moitié des adresses en est plus près, l'autre moitié plus loin.")
     else:
-        intro = ("Le calcul précédent retient l'équipement le plus proche. Mais on accepte "
-                 "souvent de faire plus de route vers une ville plus grande, où l'on trouve tout "
-                 "en un seul déplacement. Cette section estime cet effet avec un modèle, "
-                 "c'est-à-dire une formule simple appliquée à chaque adresse : elle partage les "
-                 "déplacements des habitants entre les villes autour (les « pôles ») selon leur "
-                 "taille et le temps de trajet. Écoles et collège sont laissés de côté : c'est "
-                 "la carte scolaire qui décide.")
+        perimetre = "Le bourg de Putanges est l'une des villes comparées."
         note_phr = ("L'adresse médiane est l'adresse située au milieu de la commune déléguée. "
-                    "Le « premier pôle » est celui auquel le modèle donne la plus grande part.")
-        note_poles = ("Communes à moins de 45 minutes du milieu de Putanges-le-Lac ayant au "
-                      "moins 18 sortes d'équipements de la gamme intermédiaire de l'Insee "
-                      "(banque, supermarché, laboratoire, piscine…) ou au moins 2 000 habitants, "
-                      "plus Briouze, Flers, Argentan et Falaise. Équipements de la Base "
-                      "permanente des équipements 2025 ; à droite, temps de trajet médian en "
-                      "voiture depuis chaque commune déléguée.")
+                    "Le « premier pôle » est la ville à laquelle le modèle donne la plus grande "
+                    "part.")
         ligne5 = ("Le facteur de rattrapage est le nombre par lequel il faudrait multiplier "
                   "les équipements du bourg pour qu'il devienne le premier pôle de l'adresse "
                   "médiane.")
-    return f"""
-<style>
-.emp h3{{font-family:"Red Hat Display",sans-serif;font-size:19px;margin:1.6em 0 .4em}}
-.emp .choix{{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}}
-.emp .choix button{{font:inherit;font-size:14px;padding:5px 12px;border:1px solid #c9c9c9;
-  border-radius:16px;background:#fff;cursor:pointer}}
-.emp .choix button[aria-pressed=true]{{background:#191919;color:#fff;border-color:#191919}}
-.emp table.pol{{min-width:1200px}} .emp table.pol td{{background:#fafafa}}
-.emp table.pol tbody th{{min-width:200px}}
-.emp table.pol th i{{display:inline-block;width:10px;height:10px;border-radius:5px;margin-right:6px}}
-.emp dl.fam-def{{max-width:80ch;margin:.6em 0;font-size:15px}}
-.emp dl.fam-def dt{{font-weight:600;margin-top:.6em}} .emp dl.fam-def dd{{margin:0;color:var(--mute)}}
-.emp ol{{max-width:80ch;padding-left:1.2em}} .emp ol li{{margin:.35em 0}}
-</style>
-<section class="emp">
-<h2>L'effet de masse des villes autour de Putanges-le-Lac</h2>
-<p class="sub">{e(intro)}</p>
-<h3>Une phrase par commune déléguée</h3>
-<p class="note">{e(note_phr)}</p>
-<ul class="ph">{li}</ul>
-<h3>Ce que compte chaque famille</h3>
-<p class="note">La taille d'une ville est son nombre d'équipements dans la famille, d'après la Base permanente des équipements de l'Insee. Chaque équipement compte pour un : un supermarché pèse autant qu'une boulangerie, un hôpital autant qu'un cabinet d'infirmier.</p>
-<dl class="fam-def">{"".join(f"<dt>{e(f)}</dt><dd>{e(FAMILLES_DETAIL[f])}</dd>" for f in FAMILLES_EMPRISE)}</dl>
-<h3>Part de chaque pôle, par commune déléguée</h3>
-<div class="choix" role="group" aria-label="Famille de besoins">{boutons}</div>
-<img id="emp-img" src="emprise_{slug(FAMILLE_DEFAUT)}.png" alt="Part moyenne de chaque pôle selon le modèle, par commune déléguée">
-<p class="note">{e(sens_txt)}</p>
-<h3>La carte : le premier pôle de chaque adresse</h3>
-<p class="note">Une couche par famille de besoins. <a href="carte_emprise.html">Ouvrir la carte en plein écran</a>.</p>
-<iframe class="carte" src="carte_emprise.html" title="Carte du premier pôle de chaque adresse selon le modèle"></iframe>
-<h3>Les pôles retenus</h3>
-<p class="note">{e(note_poles)}</p>
-<div class="scroll"><table class="pol"><thead><tr>{tete}</tr></thead><tbody>{lignes}</tbody></table></div>
-<h3>La méthode en cinq lignes</h3>
-<ol>
-<li>Pour chaque adresse et chaque pôle, on calcule une attirance : la taille du pôle (son nombre d'équipements de la famille) divisée par le carré du temps de trajet en voiture.</li>
-<li>Exemple : un pôle quatre fois plus gros mais à deux fois plus de route attire autant (4 ÷ 2² = 1). On accepte de faire deux fois plus de route pour un pôle quatre fois plus gros.</li>
-<li>La part d'un pôle est son attirance divisée par la somme des attirances de tous les pôles : pour chaque adresse, les parts font 100 %.</li>
-<li>Les parts des adresses sont ensuite moyennées par commune déléguée.</li>
-<li>{e(ligne5)}</li>
-</ol>
-<p class="note">C'est le <a href="https://en.wikipedia.org/wiki/Huff_model">modèle de Huff</a> (David Huff, 1963). L'exposant 2 sur le temps est une valeur courante dans les études, pas une mesure faite ici.</p>
-<h3>Limites</h3>
-<p class="note" style="font-size:15px;color:var(--ink)">L'exposant du temps est une convention : une enquête auprès des habitants permettra de le régler. La taille d'un pôle est un compte d'équipements, pas une mesure de leurs prix ou de leur qualité. Le modèle ignore les déplacements contraints, comme le travail ou l'école, qui décident d'une partie des achats.</p>
-<p class="note">Sources : Insee, Base permanente des équipements 2025 et gammes d'équipements 2025 ; Base Adresse Nationale ; geo.api.gouv.fr (population, centre des communes) ; temps de trajet en voiture calculés avec OSRM sur le réseau routier OpenStreetMap au 5 décembre 2026 (date de l'extrait téléchargé).</p>
-<script>
-document.querySelectorAll('.emp .choix button').forEach(function(b){{
-  b.addEventListener('click',function(){{
-    document.querySelectorAll('.emp .choix button').forEach(function(x){{x.setAttribute('aria-pressed','false')}});
-    b.setAttribute('aria-pressed','true');
-    document.getElementById('emp-img').src='emprise_'+b.dataset.f+'.png';
-  }});
-}});
-</script>
-</section>
-"""
+        choix = ("Communes à moins de 45 minutes du milieu de Putanges-le-Lac ayant au moins "
+                 "18 sortes d'équipements de la gamme intermédiaire de l'Insee (banque, "
+                 "supermarché, laboratoire, piscine…), plus Briouze, Flers, Argentan et "
+                 "Falaise.")
+        note_poles = ("Équipements de la Base permanente des équipements 2025, par famille ; "
+                      "habitants : population municipale. À droite, le temps de trajet médian en "
+                      "voiture depuis chaque commune déléguée.")
+    return {
+        "VILLES": e(villes), "PERIMETRE": perimetre,
+        "PHRASES": "".join(f"<li>{e(x)}</li>" for x in phr),
+        "NOTE_PHR": e(note_phr), "LIGNE5": e(ligne5),
+        "FAM_DEF": "".join(f"<dt>{e(f)}</dt><dd>{e(FAMILLES_DETAIL[f])}</dd>"
+                           for f in FAMILLES_EMPRISE),
+        "BOUTONS": boutons, "IMG_DEFAUT": f"emprise_{slug(FAMILLE_DEFAUT)}.png",
+        "POL_TETE": tete, "POL_LIGNES": lignes, "NOTE_POLES": e(note_poles),
+        "CHOIX_POLES": e(choix), "SENS": e(sens),
+    }
 
 
 def main():
@@ -788,10 +740,12 @@ def main():
     graphiques(r)
     carte(r)
     phr = phrases(r)
-    (RESULTATS / "emprise_section.html").write_text(section(r, phr), encoding="utf-8")
+    (RESULTATS / "emprise_fragments.json").write_text(
+        json.dumps(fragments(r, phr), ensure_ascii=False, indent=1), encoding="utf-8")
+    (RESULTATS / "emprise_section.html").unlink(missing_ok=True)  # ancienne sortie
     print("\n".join(phr))
     print(f"\nÉcrits : {', '.join(f.name for f in [FICHIER_EMPRISE_ADR, FICHIER_EMPRISE_CD, FICHIER_SENSIBILITE, FICHIER_RATTRAPAGE, FICHIER_POLES] if f.exists())},"
-          " carte_emprise.html, emprise_section.html ; page/emprise_*.png. "
+          " carte_emprise.html, emprise_fragments.json ; page/emprise_*.png. "
           "Relancer 06_page.py pour mettre la page à jour.")
 
 

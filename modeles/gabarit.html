@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{TITRE_ONGLET}} — Putanges-le-Lac</title>
+<meta name="description" content="{{DESCRIPTION}}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Open+Sans:wght@600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="entete">
+  <div class="cadre">
+    <img src="logo.jpg" alt="Logo de la commune de Putanges-le-Lac">
+    <p class="titre-site"><span>Commune de Putanges-le-Lac</span><strong>Les équipements du quotidien</strong></p>
+  </div>
+</header>
+<nav class="onglets" aria-label="Pages">
+  <div class="cadre">
+    <a href="index.html"{{ACTIF_EQUIPEMENTS}}>Cartographie des équipements</a>
+    <a href="effet-de-masse.html"{{ACTIF_MASSE}}>Effet de masse des grandes villes</a>
+  </div>
+</nav>
+<main class="cadre">
+{{CONTENU}}
+</main>
+<footer class="pied">
+  <div class="cadre">
+    <p>Document de travail, pour réfléchir ensemble : il décrit des distances et un modèle, il ne tranche aucune question. Page mise à jour le {{DATE}}.</p>
+    <p>Le calcul est reproductible : <a href="https://github.com/Alice-Po/bassins-vie-putanges">code et données sur GitHub</a>.</p>
+  </div>
+</footer>
+<script>
+// Plein écran : agrandit le cadre de la carte ; à défaut (iPhone), ouvre la carte seule.
+document.querySelectorAll('[data-plein-ecran]').forEach(function (b) {
+  var cadre = document.getElementById(b.getAttribute('data-plein-ecran'));
+  var seule = cadre.querySelector('iframe').getAttribute('src');
+  b.addEventListener('click', function () {
+    var f = cadre.requestFullscreen || cadre.webkitRequestFullscreen;
+    if (!f) { window.open(seule, '_blank'); return; }
+    var p = f.call(cadre);
+    if (p && p.catch) p.catch(function () { window.open(seule, '_blank'); });
+  });
+});
+document.querySelectorAll('.sortir').forEach(function (b) {
+  b.addEventListener('click', function () {
+    (document.exitFullscreen || document.webkitExitFullscreen).call(document);
+  });
+});
+// Un lien vers #section ouvre l'accordéon correspondant.
+function ouvrir() {
+  var d = location.hash && document.getElementById(location.hash.slice(1));
+  if (d && d.tagName === 'DETAILS') d.open = true;
+}
+window.addEventListener('hashchange', ouvrir); ouvrir();
+</script>
+</body>
+</html>

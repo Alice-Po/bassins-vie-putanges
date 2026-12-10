@@ -1,0 +1,161 @@
+/* Charte graphique de Putanges-le-Lac, version sobre pour un site de consultation.
+   Couleurs : bleu institutionnel, vert, pêche, vert clair, turquoise.
+   Typographies : Nunito (texte), Open Sans gras (titres).
+   Les couleurs des cartes et des graphiques restent celles des données. */
+:root {
+  color-scheme: light;
+  --bleu: #2f4375;
+  --vert: #0e8282;
+  --vert-fonce: #0a6b6b;
+  --peche: #fdc6b1;
+  --vert-clair: #bdf5c4;
+  --turquoise: #58c9cf;
+  --encre: #1f2633;
+  --gris: #5a6270;
+  --trait: #d6e3e3;
+  --fond-doux: #f3f8f8;
+}
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; background: #fff; color: var(--encre);
+  font: 17px/1.6 "Nunito", system-ui, sans-serif; overflow-x: clip;
+}
+a { color: var(--vert-fonce); }
+a:hover { color: var(--bleu); }
+h1, h2, h3, summary, .titre-site, .onglets a {
+  font-family: "Open Sans", system-ui, sans-serif;
+}
+
+/* --- En-tête -------------------------------------------------------------- */
+.entete { background: #fff; }
+.entete .cadre { display: flex; align-items: center; gap: 18px; padding-top: 14px; padding-bottom: 14px; }
+.entete img { height: 64px; width: auto; display: block; }
+.titre-site { margin: 0; line-height: 1.2; }
+.titre-site span { display: block; font-size: 13px; font-weight: 700; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--vert); }
+.titre-site strong { display: block; font-size: clamp(18px, 2.4vw, 24px); font-weight: 700; color: var(--bleu); }
+
+/* Bandeau vert des onglets, trait vert clair sous l'onglet actif. */
+.onglets { background: var(--vert); }
+.onglets .cadre { display: flex; flex-wrap: wrap; gap: 4px 28px; }
+.onglets a {
+  display: inline-block; padding: 14px 2px 11px; color: #fff; text-decoration: none;
+  font-weight: 600; font-size: 16px; border-bottom: 3px solid transparent; opacity: .85;
+}
+.onglets a:hover { opacity: 1; border-bottom-color: rgba(189, 245, 196, .6); }
+.onglets a[aria-current="page"] { opacity: 1; font-weight: 700; border-bottom-color: var(--vert-clair); }
+
+/* --- Mise en page ----------------------------------------------------------- */
+.cadre { max-width: 1240px; margin: 0 auto; padding-left: max(4vw, 16px); padding-right: max(4vw, 16px); }
+main.cadre { padding-top: clamp(22px, 3.5vw, 40px); padding-bottom: 48px; }
+h1 { color: var(--bleu); font-size: clamp(26px, 3.4vw, 36px); line-height: 1.15; margin: 0 0 14px;
+  text-wrap: balance; }
+h1::after { content: ""; display: block; width: 72px; height: 6px; background: var(--peche);
+  margin-top: 14px; }
+.intro { max-width: 72ch; font-size: 18px; margin: 0 0 8px; }
+.intro + .intro { margin-top: 10px; }
+.consigne { max-width: 72ch; color: var(--gris); font-size: 15px; margin: 12px 0 0; }
+.consigne b { color: var(--encre); }
+
+/* --- Carte -------------------------------------------------------------------- */
+.carte-barre { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end;
+  gap: 8px 16px; margin: 26px 0 8px; }
+.carte-barre h2 { margin: 0; font-size: 20px; color: var(--bleu); }
+.carte-actions { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; font-size: 15px; }
+.bouton {
+  font: 600 15px/1 "Open Sans", system-ui, sans-serif; color: #fff; background: var(--vert);
+  border: 0; border-radius: 4px; padding: 10px 14px; cursor: pointer; display: inline-flex;
+  align-items: center; gap: 8px;
+}
+.bouton:hover { background: var(--vert-fonce); }
+.bouton:focus-visible, summary:focus-visible, .onglets a:focus-visible, .choix button:focus-visible {
+  outline: 3px solid var(--turquoise); outline-offset: 2px;
+}
+.bouton svg { width: 16px; height: 16px; }
+.carte-cadre { position: relative; border: 1px solid var(--trait); border-radius: 6px; overflow: hidden;
+  background: #eef3f3; }
+.carte-cadre iframe { display: block; width: 100%; height: clamp(440px, 74vh, 820px); border: 0; }
+.carte-cadre .sortir { display: none; position: absolute; top: 12px; left: 50%; transform: translateX(-50%);
+  z-index: 2; box-shadow: 0 1px 6px rgba(0, 0, 0, .3); }
+.carte-cadre:fullscreen { border: 0; border-radius: 0; background: #fff; }
+.carte-cadre:fullscreen iframe { height: 100vh; }
+.carte-cadre:fullscreen .sortir { display: inline-flex; }
+.carte-cadre:-webkit-full-screen iframe { height: 100vh; }
+.carte-cadre:-webkit-full-screen .sortir { display: inline-flex; }
+
+/* --- Accordéons --------------------------------------------------------------- */
+.plus { margin-top: 30px; }
+.plus > h2 { font-size: 15px; font-weight: 700; color: var(--gris); text-transform: uppercase;
+  letter-spacing: .06em; margin: 0 0 6px; }
+details { border-top: 1px solid var(--trait); }
+details:last-of-type { border-bottom: 1px solid var(--trait); }
+summary {
+  list-style: none; cursor: pointer; padding: 16px 40px 16px 0; position: relative;
+  font-weight: 700; font-size: 18px; color: var(--bleu);
+}
+summary::-webkit-details-marker { display: none; }
+summary::after {
+  content: ""; position: absolute; right: 8px; top: 50%; width: 10px; height: 10px;
+  border-right: 2.5px solid var(--vert); border-bottom: 2.5px solid var(--vert);
+  transform: translateY(-70%) rotate(45deg); transition: transform .15s;
+}
+details[open] > summary::after { transform: translateY(-30%) rotate(-135deg); }
+summary:hover { color: var(--vert-fonce); }
+summary small { display: block; font: 400 15px/1.4 "Nunito", system-ui, sans-serif; color: var(--gris); margin-top: 2px; }
+details > .contenu { padding: 2px 0 26px; }
+details.methode { border: 0; margin-top: 10px; }
+details.methode > summary { font-size: 16px; color: var(--vert-fonce); padding: 10px 32px 10px 0; }
+details.methode > .contenu { background: var(--fond-doux); border-left: 4px solid var(--vert-clair);
+  padding: 14px 18px; border-radius: 0 4px 4px 0; }
+.contenu p, .contenu li, .contenu dd { max-width: 78ch; }
+.note { font-size: 15px; color: var(--gris); }
+.comment { margin-top: 14px; }
+.comment h3 { font-size: 15px; color: var(--vert-fonce); margin: 14px 0 4px; }
+.comment p, .comment li { font-size: 15px; }
+ul.ph { padding-left: 1.1em; } ul.ph li { margin: .5em 0; }
+img.graphique { width: 100%; max-width: 1000px; height: auto; display: block; border: 1px solid var(--trait);
+  border-radius: 6px; }
+
+/* --- Tableaux ------------------------------------------------------------------- */
+.scroll { overflow-x: auto; border: 1px solid var(--trait); border-radius: 6px; }
+.scroll.ajuste { width: fit-content; max-width: 100%; }
+table { border-collapse: separate; border-spacing: 2px; font-size: 13px; min-width: 1100px; }
+th { text-align: left; font-weight: 700; padding: 6px 8px; background: var(--fond-doux); vertical-align: bottom; }
+td { padding: 6px 8px; border-radius: 3px; }
+tbody th { position: sticky; left: 0; background: var(--fond-doux); }
+th small { display: block; font-weight: 400; color: var(--gris); }
+table.fam { min-width: 640px; font-size: 14px; }
+table.pol { min-width: 900px; font-size: 14px; } table.pol td { background: #fafafa; }
+table.pol tbody th { min-width: 140px; }
+table.pol th i { display: inline-block; width: 10px; height: 10px; border-radius: 5px; margin-right: 6px; }
+.n { text-align: center; }
+.leg { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 10px 0; font-size: 14px; }
+.leg i { display: inline-block; width: 12px; height: 12px; border-radius: 6px; margin-right: 6px; vertical-align: -1px; }
+dl.fam-def { margin: .4em 0; }
+dl.fam-def dt { font-weight: 700; margin-top: .7em; }
+dl.fam-def dd { margin: 0; color: var(--gris); }
+.choix { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 10px; }
+.choix button { font: inherit; font-size: 15px; padding: 5px 14px; border: 1px solid #b9cccc;
+  border-radius: 16px; background: #fff; color: var(--encre); cursor: pointer; }
+.choix button[aria-pressed="true"] { background: var(--vert); color: #fff; border-color: var(--vert); }
+
+/* --- Pied de page ------------------------------------------------------------- */
+.pied { border-top: 2px solid var(--vert); margin-top: 8px; }
+.pied .cadre { padding-top: 16px; padding-bottom: 28px; font-size: 14px; color: var(--gris); }
+.pied p { margin: 4px 0; max-width: 90ch; }
+
+@media (max-width: 640px) {
+  body { font-size: 16px; }
+  .entete .cadre { gap: 12px; padding-top: 10px; padding-bottom: 10px; }
+  .entete img { height: 44px; }
+  .titre-site span { font-size: 11px; }
+  /* Onglets côte à côte, sur deux lignes si besoin. */
+  .onglets .cadre { display: grid; grid-template-columns: 1fr 1fr; gap: 0 14px; }
+  .onglets a { font-size: 14px; line-height: 1.25; padding: 11px 0 8px; }
+  h1 { font-size: 25px; }
+  h1::after { margin-top: 10px; }
+  .intro { font-size: 17px; }
+  .carte-cadre iframe { height: 70vh; }
+  summary { font-size: 17px; }
+}

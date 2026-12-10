@@ -65,8 +65,10 @@ bassins_vie_cd/
 ├── 03_osrm_matrice.py        matrice des temps de trajet routiers (OSRM)
 ├── 04_affectation.py         équipement le plus proche et indicateurs
 ├── 05_cartes.py              carte, graphique, tableau coloré, phrases
-├── 06_page.py                page de consultation (facultatif)
-├── modeles/page.html         modèle HTML de la page
+├── 06_page.py                site de consultation, deux onglets (facultatif)
+├── 07_emprise.py             effet de masse des villes (modèle de Huff)
+├── outils_carte.py           réglages communs aux deux cartes (légende, téléphone)
+├── modeles/                  gabarit du site, contenu des onglets, style, logo
 ├── vercel.json               mise en ligne du dossier page/ sur Vercel
 ├── requirements.txt
 ├── data/
@@ -104,7 +106,7 @@ quelques minutes, une fois le réseau routier préparé.
 | 3 | voir ci-dessous, puis `python 03_osrm_matrice.py` | réseau : 40 s ; matrice : 2 min 40 | Temps et distances routiers de chaque adresse vers chaque équipement (1 698 × 2 408). |
 | 4 | `python 04_affectation.py` | 1 s | Équipement le plus proche par adresse et par besoin, destinations majoritaires, flux, pôle théorique. |
 | 5 | `python 05_cartes.py` | 4 s | Carte interactive, graphique de synthèse, tableau Excel coloré, phrases de restitution. |
-| 6 | `python 06_page.py` | 1 s | Facultatif : page de consultation dans `page/` (à partir du modèle `modeles/page.html`). |
+| 6 | `python 06_page.py` | 1 s | Facultatif : site de consultation dans `page/`, deux onglets (voir « Le site »). |
 
 ### Étape 3 : le serveur OSRM
 
@@ -135,13 +137,43 @@ L'image utilisée est `osrm/osrm-backend` (Docker Hub, OSRM 5.26). Celle du guid
 `ghcr.io/project-osrm/osrm-backend`, s'utilise de la même façon. Le profil
 `car.lua` donne les vitesses réglementaires OSM, sans trafic.
 
+### Le site (`06_page.py`, dossier `modeles/`)
+
+Deux onglets, aux couleurs de la charte graphique de Putanges-le-Lac (bleu
+#2f4375, vert #0e8282, pêche, vert clair ; Nunito pour le texte, Open Sans pour
+les titres) :
+
+- `index.html`, **Cartographie des équipements** (étapes 4 et 5) ;
+- `effet-de-masse.html`, **Effet de masse des grandes villes** (étape 7 ; l'onglet
+  n'est pas écrit si l'étape 7 n'a pas tourné).
+
+Chaque onglet suit le même ordre : titre-question, introduction courte, mode
+d'emploi, **la carte** (bouton « Plein écran » ; sur iPhone, où le plein écran
+d'une page n'existe pas, le bouton ouvre la carte seule), un encadré « Comment
+… » sous la carte, puis « Pour aller plus loin » : des accordéons fermés, chacun
+avec son propre encadré de méthode et de partis pris.
+
+| Fichier | Rôle |
+|---|---|
+| `modeles/gabarit.html` | en-tête (logo), onglets, pied de page, script du plein écran |
+| `modeles/equipements.html` | contenu de l'onglet 1 ; champs `{{…}}` remplis par `06_page.py` |
+| `modeles/effet_de_masse.html` | contenu de l'onglet 2 ; champs remplis avec `resultats/emprise_fragments.json` (écrit par `07_emprise.py`) |
+| `modeles/style.css`, `modeles/logo_putanges.jpg` | copiés dans `page/` |
+| `outils_carte.py` | légende repliable et liste des couches réduite à une icône sur téléphone, pour les deux cartes |
+
+Les textes fixes se corrigent dans les modèles ; les textes qui dépendent des
+résultats (phrases, tableaux, liste des corrections locales) sont produits par les
+scripts. `06_page.py` s'arrête si un champ `{{…}}` reste vide.
+
+Version précédente du site (une seule page) : branche `avant-onglets` sur GitHub,
+commit b4aaba8.
+
 ### Mise en ligne (GitHub et Vercel)
 
-Le dossier `page/` est un site statique autonome (`index.html`, `carte.html`,
-`synthese.png`). `vercel.json` demande à Vercel de le servir tel quel, sans étape
-de construction. Après chaque mise à jour : relancer `05_cartes.py` puis
-`06_page.py`, valider (commit) et pousser ; Vercel republie à chaque poussée sur
-la branche principale.
+Le dossier `page/` est un site statique autonome. `vercel.json` demande à Vercel
+de le servir tel quel, sans étape de construction. Après chaque mise à jour :
+relancer `05_cartes.py` (et `07_emprise.py`) puis `06_page.py`, valider (commit)
+et pousser ; Vercel republie à chaque poussée sur la branche principale.
 
 Première mise en ligne : sur vercel.com, « Add New… > Project », importer le
 dépôt GitHub, laisser les réglages par défaut (Vercel lit `vercel.json`), puis
@@ -271,6 +303,9 @@ Choix faits en construisant la chaîne, à connaître pour la défendre :
    majoritaire quelque part, passent donc en gris ; leur nom reste écrit en
    toutes lettres dans le tableau. Retirer une commune de `COMMUNES_REPERES` rend
    sa couleur à la suivante (Saint-Pierre-du-Bû, puis Bazoches-au-Houlme).
+   À égalité (Flers et Argentan ne sont la destination d'aucune adresse), l'ordre
+   est alphabétique : sans cela, les deux couleurs s'échangeaient d'un lancement à
+   l'autre, sur les deux cartes (corrigé le 10/12).
 7. **Le contrôle OSM (`02b_controle_osm.py`) n'est pas écrit.** osmnx est installé ;
    à faire si l'on veut une seconde source pour relire les équipements.
 
@@ -470,7 +505,7 @@ de trajet t : P(i,j) = (A_j^α / t_ij^β) / Σ_k (A_k^α / t_ik^β), avec α = 1
 ```bash
 python 07_emprise.py candidats   # liste des pôles candidats -> resultats/poles_candidats.csv
 python 07_emprise.py             # modèle, avec les pôles de data/poles.csv
-python 06_page.py                # insère la section dans la page
+python 06_page.py                # écrit l'onglet « Effet de masse des grandes villes »
 ```
 
 - **Pôles retenus : Flers, Argentan, Falaise** (`data/poles.csv`, décision du 6/12).
@@ -497,7 +532,8 @@ python 06_page.py                # insère la section dans la page
   handicapées.
 - **Sorties** (`resultats/`) : `emprise_adresses.csv`, `emprise_cd.csv`,
   `emprise_sensibilite.csv` (β de 1,5 à 3, plus 5 et 10 en contrôle), `poles.csv`,
-  `carte_emprise.html`, `emprise_section.html` ; graphiques `page/emprise_*.png`.
+  `carte_emprise.html`, `emprise_fragments.json` (textes et tableaux de l'onglet) ;
+  graphiques `page/emprise_*.png`.
 - **Calibration** : déposer `data/enquete_frequentation.csv` (colonnes
   `commune_deleguee, pole, part_declaree`, modèle dans
   `data/enquete_frequentation_EXEMPLE.csv`) ; β est cherché de 0,5 à 5 par pas de

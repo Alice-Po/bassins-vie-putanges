@@ -18,6 +18,7 @@ import matplotlib.pyplot as plt  # noqa: E402
 from openpyxl import load_workbook  # noqa: E402
 from openpyxl.styles import Alignment, Font, PatternFill  # noqa: E402
 
+from outils_carte import cadrer, legende  # noqa: E402
 from config import (BESOINS, CHEF_LIEU, COMMUNES_REPERES, FICHIER_ADRESSES,  # noqa: E402
                     FICHIER_AFFECTATION, FICHIER_DUREES, FICHIER_EQUIPEMENTS,
                     FICHIER_FAMILLES, FICHIER_POLE, FICHIER_SYNTHESE, FICHIER_TABLEAU,
@@ -54,7 +55,7 @@ def construire_palette(aff, syn, adr):
     cds = set(adr["commune_deleguee"])
     def cle(d):
         return (d != BOURG, d not in cds, d not in COMMUNES_REPERES,
-                -victoires.get(d, 0), -freq.get(d, 0))
+                -victoires.get(d, 0), -freq.get(d, 0), d)  # nom en dernier : ordre stable
     ordre = sorted(set(freq.index) | set(COMMUNES_REPERES), key=cle)
     palette, libres = {}, iter(TEINTES[1:])
     for d in ordre:
@@ -135,12 +136,9 @@ def carte(aff, adr, palette, ordre, reperes):
         ).add_to(noms)
     noms.add_to(m)
 
-    # Cadrage initial : toutes les adresses et les équipements des communes repères.
-    lats = list(adr["lat"]) + list(reperes["lat"])
-    lons = list(adr["lon"]) + list(reperes["lon"])
-    m.fit_bounds([[min(lats), min(lons)], [max(lats), max(lons)]],
-                 padding_top_left=(290, 30), padding_bottom_right=(300, 30))
-    folium.LayerControl(collapsed=False, position="topright").add_to(m)
+    # Cadrage initial sur les adresses (dézoomer pour voir les villes autour) ;
+    # sur téléphone, la liste des besoins et la légende se replient.
+    cadrer(m, adr["lat"], adr["lon"], marge_gauche=280, marge_droite=310)
 
     # Légende : couleur de chaque commune de destination, identique sur toutes les couches.
     lignes = [d for d in ordre if palette[d] != GRIS_AUTRES]
@@ -154,16 +152,9 @@ def carte(aff, adr, palette, ordre, reperes):
                   f'width:12px;height:12px;border-radius:6px;background:{GRIS_AUTRES};'
                   f'margin-right:6px;vertical-align:-1px"></span>{AUTRES} '
                   f'<span style="color:{TEXTE_2}">({len(reste)})</span></div>')
-    legende = f"""
-    <div style="position:fixed;bottom:48px;left:12px;z-index:9999;background:#fff;
-         padding:10px 12px;border-radius:6px;box-shadow:0 1px 4px rgba(0,0,0,.25);
-         font:12px/1.6 sans-serif;color:{TEXTE}">
-      <div style="font-weight:600;margin-bottom:4px">Commune de l'équipement le plus proche</div>
-      {items}
-      <div style="color:{TEXTE_2};margin-top:6px;max-width:230px">Petits points : adresses.
-      Gros points cerclés : équipements. Survoler pour le détail.</div>
-    </div>"""
-    m.get_root().html.add_child(folium.Element(legende))
+    legende(m, "Commune de l'équipement le plus proche", items,
+            "Petits points : adresses. Gros points cerclés : équipements. "
+            "Survoler ou toucher un point pour le détail.")
     f = RESULTATS / "carte_bassins_de_vie.html"
     m.save(f)
     return f
