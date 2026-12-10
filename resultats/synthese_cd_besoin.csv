@@ -6,7 +6,7 @@ Chênedouit,Boucherie,143,Athis-Val de Rouvre,0.874,hors commune,0.0,0.0,0.0,1.0
 Chênedouit,Poste,143,Sainte-Honorine-la-Guillaume,0.979,hors commune,0.0,0.021,0.0,0.979,5.3,4.7
 Chênedouit,Banque,143,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,10.3,9.8
 Chênedouit,France services,143,Putanges-Pont-Écrepin,0.566,bourg,0.0,0.566,0.0,0.434,8.8,8.4
-Chênedouit,Station-service,143,Briouze,1.0,hors commune,0.0,0.0,0.0,1.0,10.6,8.8
+Chênedouit,Station-service,143,Putanges-Pont-Écrepin,0.566,bourg,0.0,0.566,0.0,0.434,9.1,8.7
 Chênedouit,Garage,143,Sainte-Honorine-la-Guillaume,0.825,hors commune,0.0,0.021,0.0,0.979,4.3,4.1
 Chênedouit,Coiffure,143,Athis-Val de Rouvre,0.713,hors commune,0.0,0.042,0.0,0.958,7.4,7.0
 Chênedouit,Médecin généraliste,143,Putanges-Pont-Écrepin,0.524,bourg,0.0,0.524,0.0,0.476,9.4,8.6
@@ -26,7 +26,7 @@ La Forêt-Auvray,Boucherie,204,Athis-Val de Rouvre,0.98,hors commune,0.0,0.0,0.0
 La Forêt-Auvray,Poste,204,Sainte-Honorine-la-Guillaume,0.868,hors commune,0.0,0.0,0.0,1.0,7.9,4.9
 La Forêt-Auvray,Banque,204,Putanges-Pont-Écrepin,0.907,bourg,0.0,0.907,0.0,0.093,16.0,14.4
 La Forêt-Auvray,France services,204,Putanges-Pont-Écrepin,0.848,bourg,0.0,0.848,0.0,0.152,15.0,13.5
-La Forêt-Auvray,Station-service,204,Briouze,0.882,hors commune,0.0,0.0,0.0,1.0,17.9,14.6
+La Forêt-Auvray,Station-service,204,Putanges-Pont-Écrepin,0.931,bourg,0.0,0.931,0.0,0.069,15.4,14.1
 La Forêt-Auvray,Garage,204,Sainte-Honorine-la-Guillaume,0.814,hors commune,0.0,0.0,0.0,1.0,6.7,4.2
 La Forêt-Auvray,Coiffure,204,Athis-Val de Rouvre,0.98,hors commune,0.0,0.0,0.0,1.0,9.8,6.6
 La Forêt-Auvray,Médecin généraliste,204,Putanges-Pont-Écrepin,0.784,bourg,0.0,0.784,0.0,0.216,15.7,13.7
@@ -46,7 +46,7 @@ La Fresnaye-au-Sauvage,Boucherie,158,Briouze,1.0,hors commune,0.0,0.0,0.0,1.0,11
 La Fresnaye-au-Sauvage,Poste,158,Putanges-Pont-Écrepin,0.987,bourg,0.0,0.987,0.0,0.013,5.6,4.6
 La Fresnaye-au-Sauvage,Banque,158,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,6.6,5.3
 La Fresnaye-au-Sauvage,France services,158,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,5.6,4.6
-La Fresnaye-au-Sauvage,Station-service,158,Briouze,0.994,hors commune,0.0,0.0,0.0,1.0,10.8,10.4
+La Fresnaye-au-Sauvage,Station-service,158,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,4.8,4.1
 La Fresnaye-au-Sauvage,Garage,158,Putanges-Pont-Écrepin,0.715,bourg,0.0,0.715,0.0,0.285,4.9,4.3
 La Fresnaye-au-Sauvage,Coiffure,158,Ménil-Jean,0.722,autre commune déléguée,0.0,0.278,0.722,0.0,5.6,3.3
 La Fresnaye-au-Sauvage,Médecin généraliste,158,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,6.3,5.0
@@ -66,7 +66,7 @@ Les Rotours,Boucherie,105,Saint-Pierre-du-Bû,0.762,hors commune,0.0,0.0,0.0,1.0
 Les Rotours,Poste,105,Putanges-Pont-Écrepin,0.733,bourg,0.0,0.733,0.0,0.267,6.5,4.5
 Les Rotours,Banque,105,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,5.8,4.5
 Les Rotours,France services,105,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,7.1,5.2
-Les Rotours,Station-service,105,Falaise,0.81,hors commune,0.0,0.0,0.0,1.0,14.3,13.1
+Les Rotours,Station-service,105,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,7.4,5.6
 Les Rotours,Garage,105,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,5.6,4.1
 Les Rotours,Coiffure,105,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,5.6,4.4
 Les Rotours,Médecin généraliste,105,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,5.9,4.6
@@ -86,7 +86,7 @@ Ménil-Jean,Boucherie,89,Briouze,0.989,hors commune,0.0,0.0,0.0,1.0,13.7,12.7
 Ménil-Jean,Poste,89,Putanges-Pont-Écrepin,0.966,bourg,0.0,0.966,0.0,0.034,6.9,5.5
 Ménil-Jean,Banque,89,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,7.9,6.2
 Ménil-Jean,France services,89,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,6.9,5.6
-Ménil-Jean,Station-service,89,Briouze,0.764,hors commune,0.0,0.0,0.0,1.0,12.9,11.9
+Ménil-Jean,Station-service,89,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,6.1,5.1
 Ménil-Jean,Garage,89,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,6.6,5.3
 Ménil-Jean,Coiffure,89,Ménil-Jean,0.989,sur place,0.989,0.011,0.0,0.0,2.0,1.1
 Ménil-Jean,Médecin généraliste,89,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,7.6,5.9
@@ -106,7 +106,7 @@ Putanges-Pont-Écrepin,Boucherie,676,Saint-Pierre-du-Bû,0.673,hors commune,0.0,
 Putanges-Pont-Écrepin,Poste,676,Putanges-Pont-Écrepin,0.997,sur place,0.997,0.0,0.0,0.003,2.2,1.2
 Putanges-Pont-Écrepin,Banque,676,Putanges-Pont-Écrepin,1.0,sur place,1.0,0.0,0.0,0.0,1.5,0.8
 Putanges-Pont-Écrepin,France services,676,Putanges-Pont-Écrepin,1.0,sur place,1.0,0.0,0.0,0.0,2.2,1.2
-Putanges-Pont-Écrepin,Station-service,676,Briouze,0.605,hors commune,0.0,0.0,0.0,1.0,13.9,13.9
+Putanges-Pont-Écrepin,Station-service,676,Putanges-Pont-Écrepin,1.0,sur place,1.0,0.0,0.0,0.0,2.5,1.5
 Putanges-Pont-Écrepin,Garage,676,Putanges-Pont-Écrepin,1.0,sur place,1.0,0.0,0.0,0.0,1.4,0.7
 Putanges-Pont-Écrepin,Coiffure,676,Putanges-Pont-Écrepin,1.0,sur place,1.0,0.0,0.0,0.0,1.3,0.6
 Putanges-Pont-Écrepin,Médecin généraliste,676,Putanges-Pont-Écrepin,1.0,sur place,1.0,0.0,0.0,0.0,1.6,0.8
@@ -126,7 +126,7 @@ Rabodanges,Boucherie,153,Saint-Pierre-du-Bû,0.987,hors commune,0.0,0.0,0.0,1.0,
 Rabodanges,Poste,153,Bazoches-au-Houlme,1.0,hors commune,0.0,0.0,0.0,1.0,7.0,4.8
 Rabodanges,Banque,153,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,9.7,7.0
 Rabodanges,France services,153,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,10.8,7.8
-Rabodanges,Station-service,153,Falaise,1.0,hors commune,0.0,0.0,0.0,1.0,14.8,13.0
+Rabodanges,Station-service,153,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,11.1,8.1
 Rabodanges,Garage,153,Ménil-Hermei,0.974,hors commune,0.0,0.026,0.0,0.974,6.5,5.3
 Rabodanges,Coiffure,153,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,9.5,6.9
 Rabodanges,Médecin généraliste,153,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,9.8,7.1
@@ -146,7 +146,7 @@ Saint-Aubert-sur-Orne,Boucherie,111,Athis-Val de Rouvre,0.982,hors commune,0.0,0
 Saint-Aubert-sur-Orne,Poste,111,Sainte-Honorine-la-Guillaume,0.928,hors commune,0.0,0.054,0.0,0.946,9.2,6.6
 Saint-Aubert-sur-Orne,Banque,111,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,13.0,11.1
 Saint-Aubert-sur-Orne,France services,111,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,12.1,10.4
-Saint-Aubert-sur-Orne,Station-service,111,Briouze,0.982,hors commune,0.0,0.0,0.0,1.0,16.7,12.8
+Saint-Aubert-sur-Orne,Station-service,111,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,12.4,10.7
 Saint-Aubert-sur-Orne,Garage,111,Sainte-Honorine-la-Guillaume,0.937,hors commune,0.0,0.045,0.0,0.955,8.5,6.3
 Saint-Aubert-sur-Orne,Coiffure,111,Athis-Val de Rouvre,0.928,hors commune,0.0,0.072,0.0,0.928,11.3,9.1
 Saint-Aubert-sur-Orne,Médecin généraliste,111,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,12.8,10.8
@@ -166,7 +166,7 @@ Sainte-Croix-sur-Orne,Boucherie,59,Athis-Val de Rouvre,1.0,hors commune,0.0,0.0,
 Sainte-Croix-sur-Orne,Poste,59,Putanges-Pont-Écrepin,0.881,bourg,0.0,0.881,0.0,0.119,7.3,5.5
 Sainte-Croix-sur-Orne,Banque,59,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,8.3,6.0
 Sainte-Croix-sur-Orne,France services,59,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,7.3,5.5
-Sainte-Croix-sur-Orne,Station-service,59,Briouze,1.0,hors commune,0.0,0.0,0.0,1.0,15.3,11.6
+Sainte-Croix-sur-Orne,Station-service,59,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,7.6,5.8
 Sainte-Croix-sur-Orne,Garage,59,Putanges-Pont-Écrepin,0.881,bourg,0.0,0.881,0.0,0.119,7.6,5.6
 Sainte-Croix-sur-Orne,Coiffure,59,Putanges-Pont-Écrepin,0.966,bourg,0.0,0.966,0.0,0.034,8.0,5.8
 Sainte-Croix-sur-Orne,Médecin généraliste,59,Putanges-Pont-Écrepin,1.0,bourg,0.0,1.0,0.0,0.0,8.0,5.8

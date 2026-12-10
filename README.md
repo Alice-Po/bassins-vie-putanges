@@ -420,23 +420,24 @@ note méthodologique de l'Insee sur les bassins de vie.
 
 ---
 
-## Résultats (6 décembre 2026)
+## Résultats (10 décembre 2026)
 
-**Provisoires** : BPE 2025 corrigée par une couche locale de 8 lignes (U Utile
+**Provisoires** : BPE 2025 corrigée par une couche locale de 9 lignes (U Utile
 reclassé supérette ; Épicerie du Lac et Cinq de Trèfle fermés, sans effet sur le
-calcul ; cinq marchés). Rien n'a encore été relu par les maires délégués.
+calcul ; cinq marchés ; station-service du 36 avenue du 18 Juin au bourg, absente
+de la BPE, ajoutée le 10/12). Rien n'a encore été relu par les maires délégués.
 
 | Commune déléguée | Adresses | Sur place | Bourg | Autre CD | Hors commune | Pôle théorique | Temps médian |
 |---|---:|---:|---:|---:|---:|---|---:|
-| Putanges-Pont-Écrepin | 676 | 16 | – | 0 | 4 | Briouze (3) | 2 min |
-| Les Rotours | 105 | 0 | 16 | 0 | 4 | bourg | 7 min |
-| Sainte-Croix-sur-Orne | 59 | 0 | 16 | 0 | 4 | bourg | 8 min |
-| La Fresnaye-au-Sauvage | 158 | 0 | 15 | 1 | 4 | bourg | 6 min |
-| Ménil-Jean | 89 | 1 | 15 | 0 | 4 | bourg | 8 min |
-| Rabodanges | 153 | 0 | 12 | 0 | 8 | bourg | 10 min |
-| La Forêt-Auvray | 204 | 0 | 9 | 0 | 11 | bourg | 14 min |
-| Saint-Aubert-sur-Orne | 111 | 0 | 10 | 0 | 10 | bourg | 12 min |
-| Chênedouit | 143 | 0 | 6 | 0 | 14 | Briouze (7) | 9 min |
+| Putanges-Pont-Écrepin | 676 | 17 | – | 0 | 3 | Briouze (2) | 2 min |
+| Les Rotours | 105 | 0 | 17 | 0 | 3 | bourg | 7 min |
+| Sainte-Croix-sur-Orne | 59 | 0 | 17 | 0 | 3 | bourg | 8 min |
+| La Fresnaye-au-Sauvage | 158 | 0 | 16 | 1 | 3 | bourg | 6 min |
+| Ménil-Jean | 89 | 1 | 16 | 0 | 3 | bourg | 8 min |
+| Rabodanges | 153 | 0 | 13 | 0 | 7 | bourg | 10 min |
+| La Forêt-Auvray | 204 | 0 | 10 | 0 | 10 | bourg | 14 min |
+| Saint-Aubert-sur-Orne | 111 | 0 | 11 | 0 | 9 | bourg | 12 min |
+| Chênedouit | 143 | 0 | 7 | 0 | 13 | bourg (7, contre 6 à Briouze ; Briouze avant le 10/12) | 9 min |
 
 Nombre de besoins sur 20, selon la destination majoritaire des adresses.
 Temps médian : sur toutes les adresses et tous les besoins.
@@ -450,15 +451,15 @@ tableau par famille corrige cet effet.
 
 | Commune déléguée | Adresses | Santé (5) | Enfance et école (4) | Commerces du quotidien (8) | Services et démarches (3) |
 |---|---:|---:|---:|---:|---:|
-| Putanges-Pont-Écrepin | 676 | 5 | 3 | 5 | 3 |
-| Les Rotours | 105 | 5 | 3 | 5 | 3 |
-| Sainte-Croix-sur-Orne | 59 | 5 | 3 | 5 | 3 |
-| La Fresnaye-au-Sauvage | 158 | 5 | 3 | 5 | 3 |
-| Ménil-Jean | 89 | 5 | 3 | 5 | 3 |
-| Rabodanges | 153 | 5 | 1 | 4 | 2 |
-| Saint-Aubert-sur-Orne | 111 | 5 | 1 | 2 | 2 |
-| La Forêt-Auvray | 204 | 5 | 1 | 1 | 2 |
-| Chênedouit | 143 | 4 | 0 | 0 | 2 |
+| Putanges-Pont-Écrepin | 676 | 5 | 3 | 6 | 3 |
+| Les Rotours | 105 | 5 | 3 | 6 | 3 |
+| Sainte-Croix-sur-Orne | 59 | 5 | 3 | 6 | 3 |
+| La Fresnaye-au-Sauvage | 158 | 5 | 3 | 6 | 3 |
+| Ménil-Jean | 89 | 5 | 3 | 6 | 3 |
+| Rabodanges | 153 | 5 | 1 | 5 | 2 |
+| Saint-Aubert-sur-Orne | 111 | 5 | 1 | 3 | 2 |
+| La Forêt-Auvray | 204 | 5 | 1 | 2 | 2 |
+| Chênedouit | 143 | 4 | 0 | 1 | 2 |
 
 Enfance et école : accueil du jeune enfant, école maternelle, école
 élémentaire, collège. Commerces du quotidien : boulangerie, épicerie,
@@ -479,7 +480,8 @@ comme 100 % sur 153.
   plupart des communes déléguées, Falaise pour Les Rotours (59 % des adresses)
   et Rabodanges (75 %). Depuis le bourg : 14 min de temps médian.
 - Pour le bourg et ses voisines proches, restent hors commune : supermarché,
-  boucherie, station-service, accueil du jeune enfant.
+  boucherie, accueil du jeune enfant (la station-service est au bourg depuis
+  l'ajout du 10/12).
 - Chênedouit reste tourné vers l'extérieur ; Briouze est son pôle théorique
   (7 besoins contre 6 au bourg).
 
